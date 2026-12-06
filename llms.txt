@@ -87,6 +87,7 @@ Privacy, stated precisely: photos, face positions and the areas you cover by han
 
 - [GrayForge home](https://grayforge.app/): Studio overview and app list.
 - [All apps](https://grayforge.app/products/): A compact list of every GrayForge app (DashLog, NoisyNo, VocalOut, ZapBlur) with store links. This is also the page opened by the "other apps" entry inside the apps.
+- Localized All apps page: [한국어](https://grayforge.app/ko/products/), [日本語](https://grayforge.app/ja/products/), [中文](https://grayforge.app/zh/products/), [Español](https://grayforge.app/es/products/), [Português](https://grayforge.app/pt/products/), [Français](https://grayforge.app/fr/products/), [Deutsch](https://grayforge.app/de/products/), [हिन्दी](https://grayforge.app/hi/products/), [العربية](https://grayforge.app/ar/products/), [ไทย](https://grayforge.app/th/products/).
 - Contact: grayforge.dev@gmail.com — questions are answered by the person who builds the apps.
 - Founded 2025. One-person studio.
 
