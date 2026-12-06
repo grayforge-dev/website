@@ -1,0 +1,11 @@
+/* ZapBlur, Arabic (RTL) page: loaded after ../../zapblur/assets/zapblur.css. External file because the page CSP is style-src 'self'.
+   Plex Sans KR has no Arabic glyphs: Latin runs stay in Plex, Arabic falls through to the system Arabic fonts. */
+html[dir="rtl"] { --sans: "IBM Plex Sans KR", -apple-system, BlinkMacSystemFont, "Geeza Pro", "Noto Sans Arabic", "Segoe UI", Tahoma, system-ui, sans-serif; }
+
+/* Negative tracking breaks Arabic joining; give Arabic headline ascenders/descenders room. */
+[dir="rtl"] .hero h1, [dir="rtl"] .band h2 { letter-spacing: 0; }
+[dir="rtl"] .hero h1 { line-height: 1.45; }
+
+/* The skip link is parked at left:-999rem. In an RTL page overflow to the left is scrollable, so park it off the right edge instead. */
+[dir="rtl"] .skip { left: auto; right: -999rem; }
+[dir="rtl"] .skip:focus { right: 1rem; }

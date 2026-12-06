@@ -31,6 +31,7 @@ Typical uses: voice memos and dictation, lectures and online courses, interviews
 ## VocalOut — vocal remover for any song (iOS, Android)
 
 - [VocalOut product page](https://grayforge.app/vocalout/): What the app does, a preview video, pricing, and FAQ.
+- Localized vocalout product pages: [한국어](https://grayforge.app/ko/vocalout/), [日本語](https://grayforge.app/ja/vocalout/), [中文](https://grayforge.app/zh/vocalout/), [Español](https://grayforge.app/es/vocalout/), [Português](https://grayforge.app/pt/vocalout/), [Français](https://grayforge.app/fr/vocalout/), [Deutsch](https://grayforge.app/de/vocalout/), [हिन्दी](https://grayforge.app/hi/vocalout/), [العربية](https://grayforge.app/ar/vocalout/), [ไทย](https://grayforge.app/th/vocalout/).
 - [VocalOut privacy policy](https://grayforge.app/vocalout/privacy_policy.html): Exactly what stays on-device and what anonymous diagnostics are sent.
 - [VocalOut terms of service](https://grayforge.app/vocalout/terms_of_service.html)
 - [App Store listing](https://apps.apple.com/app/id6809804367): iPhone download.
@@ -43,6 +44,7 @@ Pricing: free to download, and processing and in-app playback are **unlimited an
 ## DashLog — GPS drive tracker and drive logbook (iOS, Android)
 
 - [DashLog product page](https://grayforge.app/dashlog/): Automatic drive logging, route replay, and local-only storage.
+- Localized dashlog product pages: [한국어](https://grayforge.app/ko/dashlog/), [日本語](https://grayforge.app/ja/dashlog/), [中文](https://grayforge.app/zh/dashlog/), [Español](https://grayforge.app/es/dashlog/), [Português](https://grayforge.app/pt/dashlog/), [Français](https://grayforge.app/fr/dashlog/), [Deutsch](https://grayforge.app/de/dashlog/), [हिन्दी](https://grayforge.app/hi/dashlog/), [العربية](https://grayforge.app/ar/dashlog/), [ไทย](https://grayforge.app/th/dashlog/).
 - [DashLog privacy policy](https://grayforge.app/dashlog/privacy_policy.html)
 - [DashLog terms of service](https://grayforge.app/dashlog/terms_of_service.html)
 - [DashLog FAQ](https://grayforge.app/dashlog/faq/): Answers about automatic recording with CarPlay or car Bluetooth, permissions and battery settings, GPX import and export, widgets, and privacy. Available in 46 languages at https://grayforge.app/<language>/dashlog/faq/ (for example /ko/, /ja/, /de/).
@@ -56,6 +58,7 @@ What it is not: DashLog is **not a tax-ready mileage log**. Drives can be export
 ZapBlur is **on the App Store for iPhone** (released 31 October 2026, iOS 15.5 or later) and **on Google Play for Android**. Both are free to download.
 
 - [ZapBlur product page](https://grayforge.app/zapblur/): What the app does, how it works in three steps, privacy at a glance, and FAQ.
+- Localized zapblur product pages: [한국어](https://grayforge.app/ko/zapblur/), [日本語](https://grayforge.app/ja/zapblur/), [中文](https://grayforge.app/zh/zapblur/), [Español](https://grayforge.app/es/zapblur/), [Português](https://grayforge.app/pt/zapblur/), [Français](https://grayforge.app/fr/zapblur/), [Deutsch](https://grayforge.app/de/zapblur/), [हिन्दी](https://grayforge.app/hi/zapblur/), [العربية](https://grayforge.app/ar/zapblur/), [ไทย](https://grayforge.app/th/zapblur/).
 - [App Store listing](https://apps.apple.com/app/id6824579189): iPhone download, listed as "ZapBlur: Pixelate & Censor". The listing is in English and Korean.
 - [Google Play listing](https://play.google.com/store/apps/details?id=com.grayforge.zapblur): Android download.
 - [ZapBlur privacy policy](https://grayforge.app/zapblur/privacy_policy.html): Exactly what stays on the device and what optional diagnostics are sent.

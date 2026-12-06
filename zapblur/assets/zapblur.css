@@ -79,10 +79,15 @@ a {
 /* header */
 .site-header .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 3.5rem; gap: 1rem; }
 .wordmark { font-family: var(--mono); font-weight: 500; font-size: 1.25rem; letter-spacing: -0.01em; color: var(--text); text-decoration: none; display: inline-flex; align-items: center; min-height: 3.5rem; }
-.lang { display: flex; align-items: center; }
-.lang a { display: inline-flex; align-items: center; min-height: 3.5rem; padding: 0 0.5rem; font-size: 0.9375rem; }
+.lang { display: flex; align-items: center; flex-wrap: wrap; justify-content: flex-end; flex: 1 1 auto; }
+.lang a { display: inline-flex; align-items: center; min-height: 2.75rem; padding: 0 0.5rem; font-size: 0.9375rem; white-space: nowrap; }
 .lang a[aria-current="page"] { color: var(--text); font-weight: 600; text-decoration: none; }
 .lang .sep { color: var(--text-2); }
+@media (max-width: 40rem) {
+  .site-header .wrap { flex-wrap: wrap; row-gap: 0; }
+  .lang { flex: 1 0 100%; flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; scrollbar-width: none; margin: 0 -0.5rem; }
+  .lang::-webkit-scrollbar { display: none; }
+}
 
 /* hero */
 .hero { padding: 2.5rem 0 3rem; }

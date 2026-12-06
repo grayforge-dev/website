@@ -1,0 +1,1828 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Primary SEO -->
+  <title>DashLog — registro automático de trayectos GPS para iPhone y Android</title>
+  <meta name="description" content="Graba tus trayectos automáticamente con CarPlay o el Bluetooth del coche. Reproduce rutas GPS, revisa la distancia y la velocidad, y exporta en GPX o CSV. Sin cuenta." />
+  <meta name="keywords" content="app para registrar viajes en coche, registro de trayectos, registro de trayectos GPS, diario de trayectos, registro automático de trayectos, grabar trayectos automáticamente, registro de trayectos con CarPlay, registro de viajes por Bluetooth, reproducir rutas, app para viajes por carretera, rastreador de rutas, estadísticas de viajes, diario de conducción, exportar GPX, registro de rutas en moto, medidor de velocidad GPS" />
+  <meta name="author" content="DashLog" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://grayforge.app/es/dashlog/" />
+  <link rel="alternate" hreflang="en" href="https://grayforge.app/dashlog/" />
+  <link rel="alternate" hreflang="ko" href="https://grayforge.app/ko/dashlog/" />
+  <link rel="alternate" hreflang="ja" href="https://grayforge.app/ja/dashlog/" />
+  <link rel="alternate" hreflang="zh" href="https://grayforge.app/zh/dashlog/" />
+  <link rel="alternate" hreflang="es" href="https://grayforge.app/es/dashlog/" />
+  <link rel="alternate" hreflang="pt" href="https://grayforge.app/pt/dashlog/" />
+  <link rel="alternate" hreflang="fr" href="https://grayforge.app/fr/dashlog/" />
+  <link rel="alternate" hreflang="de" href="https://grayforge.app/de/dashlog/" />
+  <link rel="alternate" hreflang="hi" href="https://grayforge.app/hi/dashlog/" />
+  <link rel="alternate" hreflang="ar" href="https://grayforge.app/ar/dashlog/" />
+  <link rel="alternate" hreflang="th" href="https://grayforge.app/th/dashlog/" />
+  <link rel="alternate" hreflang="x-default" href="https://grayforge.app/dashlog/" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="../../dashlog/favicon.ico" />
+  <link rel="icon" type="image/png" sizes="32x32" href="../../dashlog/assets/icons/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="64x64" href="../../dashlog/assets/icons/favicon-64.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../../dashlog/assets/icons/favicon-180.png" />
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://grayforge.app/es/dashlog/" />
+  <meta property="og:title" content="DashLog — registro automático de trayectos GPS para iPhone y Android" />
+  <meta property="og:description" content="Graba tus trayectos automáticamente con CarPlay o el Bluetooth del coche. Reproduce rutas GPS, revisa la distancia y la velocidad, y exporta en GPX o CSV. Sin cuenta." />
+  <meta property="og:image" content="https://grayforge.app/dashlog/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:video" content="https://grayforge.app/dashlog/assets/preview/dashlog-preview-iphone.mp4" />
+  <meta property="og:video:secure_url" content="https://grayforge.app/dashlog/assets/preview/dashlog-preview-iphone.mp4" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ko_KR" />
+  <meta property="og:locale:alternate" content="ja_JP" />
+  <meta property="og:locale:alternate" content="zh_CN" />
+  <meta property="og:locale:alternate" content="pt_BR" />
+  <meta property="og:locale:alternate" content="fr_FR" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:locale:alternate" content="hi_IN" />
+  <meta property="og:locale:alternate" content="ar_AR" />
+  <meta property="og:locale:alternate" content="th_TH" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:url" content="https://grayforge.app/es/dashlog/" />
+  <meta name="twitter:title" content="DashLog — registro automático de trayectos GPS para iPhone y Android" />
+  <meta name="twitter:description" content="Graba tus trayectos automáticamente con CarPlay o el Bluetooth del coche. Reproduce rutas GPS, revisa la distancia y la velocidad, y exporta en GPX o CSV. Sin cuenta." />
+  <meta name="twitter:image" content="https://grayforge.app/dashlog/og-image.png" />
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "MobileApplication",
+        "@id": "https://grayforge.app/dashlog/#app",
+        "name": "DashLog: registro de trayectos GPS",
+        "alternateName": "DashLog",
+        "url": "https://grayforge.app/dashlog/",
+        "image": "https://grayforge.app/dashlog/og-image.png",
+        "description": "DashLog es un registro de trayectos GPS que guarda la ruta, la distancia, el tiempo, la velocidad, la altitud y las estadísticas de conducción automáticamente cuando el teléfono se conecta a CarPlay o al Bluetooth del coche, o con un solo toque. Los registros se quedan en el dispositivo y no hace falta cuenta.",
+        "applicationCategory": "TravelApplication",
+        "operatingSystem": [
+          "iOS",
+          "Android"
+        ],
+        "isAccessibleForFree": true,
+        "featureList": [
+          "Grabación automática con CarPlay o el Bluetooth del coche tras una configuración inicial única",
+          "Inicio y parada manual con un solo toque",
+          "Registro de ruta, distancia, tiempo, velocidad y altitud",
+          "Historial de trayectos y repetición de rutas",
+          "Estadísticas de conducción diarias, semanales, mensuales, anuales y de todo el tiempo",
+          "Exportación en GPX y CSV, importación de GPX",
+          "Temas claro y oscuro",
+          "Almacenamiento local de los datos",
+          "Sin cuenta",
+          "Sin suscripción"
+        ],
+        "publisher": {
+          "@type": "Organization",
+          "@id": "https://grayforge.app/#organization",
+          "name": "GrayForge",
+          "url": "https://grayforge.app/"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "downloadUrl": [
+          "https://apps.apple.com/app/id6769706684",
+          "https://play.google.com/store/apps/details?id=com.grayforge.dashlog"
+        ],
+        "sameAs": [
+          "https://apps.apple.com/app/id6769706684",
+          "https://play.google.com/store/apps/details?id=com.grayforge.dashlog"
+        ]
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://grayforge.app/es/dashlog/#webpage",
+        "url": "https://grayforge.app/es/dashlog/",
+        "name": "DashLog — registro automático de trayectos GPS para iPhone y Android",
+        "description": "Graba tus trayectos automáticamente con CarPlay o el Bluetooth del coche. Reproduce rutas GPS, revisa la distancia y la velocidad, y exporta en GPX o CSV. Sin cuenta.",
+        "dateModified": "2026-11-11",
+        "about": {
+          "@id": "https://grayforge.app/dashlog/#app"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "@id": "https://grayforge.app/#organization",
+          "name": "GrayForge",
+          "url": "https://grayforge.app/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://grayforge.app/assets/grayforge-logo-512.png",
+            "width": 512,
+            "height": 512
+          }
+        },
+        "inLanguage": "es",
+        "isPartOf": {
+          "@id": "https://grayforge.app/#website"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://grayforge.app/es/dashlog/#faq",
+        "inLanguage": "es",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Qué es DashLog?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "DashLog es una app gratuita para iOS y Android que registra tus viajes en coche por GPS y los guarda en un registro de trayectos. Graba la ruta, la distancia, la velocidad y las estadísticas automáticamente cuando tu teléfono se conecta a CarPlay o al Bluetooth de tu coche, o cuando tocas Iniciar trayecto."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿DashLog requiere una cuenta?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. DashLog no requiere cuenta ni registro. Puedes abrir la app y empezar a grabar un trayecto."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Qué datos registra DashLog?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "En cada trayecto grabado, DashLog guarda la ruta GPS, la distancia, la duración, la velocidad, la altitud y las estadísticas relacionadas con el trayecto."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Dónde guarda DashLog los registros de trayectos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Los registros de trayectos se guardan localmente en tu dispositivo. Consulta la Política de privacidad de DashLog para más detalles sobre los datos de la app y los diagnósticos."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿DashLog graba los trayectos automáticamente?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí, tras una configuración inicial única. La grabación empieza cuando tu teléfono se conecta a CarPlay o al Bluetooth de tu coche y se detiene cuando se desconecta. En iPhone lo configuras una vez como una automatización de Atajos (la app incluye una guía); en Android vinculas una vez el Bluetooth de tu coche en la app. El acceso a la ubicación debe estar en Siempre. También puedes iniciar y detener un trayecto tú mismo con un solo toque."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Puedo exportar mis trayectos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí. Exporta un trayecto en GPX o CSV, o exporta un periodo completo (hoy, esta semana, este mes, el mes pasado o este año) como un solo informe. También puedes importar archivos GPX de otras apps."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿DashLog está disponible para iPhone y Android?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí. DashLog está disponible tanto en App Store como en Google Play."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿DashLog requiere suscripción?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Actualmente, DashLog es gratis para descargar y usar, sin suscripción."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "@id": "https://grayforge.app/es/dashlog/#breadcrumbs",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "GrayForge",
+        "item": "https://grayforge.app/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "DashLog",
+        "item": "https://grayforge.app/es/dashlog/"
+      }
+    ]
+  }
+  </script>
+
+  <!-- Preconnect -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=optional" rel="stylesheet" />
+
+  <style>
+    /* ===== RESET & BASE ===== */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    /* === DashLog Design System v1 — 앱(lib/core/theme/app_colors.dart)과 동기화 === */
+    :root {
+      --bg:         #050B14;            /* AppColors.bgPrimary */
+      --bg2:        #0A1220;            /* AppColors.bgSecondary */
+      --surface1:   #0D1624;            /* AppColors.surface1 */
+      --surface2:   #111C2B;            /* AppColors.surface2 */
+      --card:       rgba(255,255,255,0.03);
+      --border:     #223149;            /* AppColors.strokeSubtle */
+      --border-2:   #2D4261;            /* AppColors.strokeStrong */
+      --brand:      #1E6FFF;            /* AppColors.brandBlue500 */
+      --brand-l:    #3D8BFF;            /* AppColors.brandBlue400 */
+      --brand-glow: rgba(77,178,255,0.28); /* AppColors.brandBlueGlow */
+      --accent:     #FF6A1A;            /* AppColors.accentOrange500 */
+      --accent-l:   #FF8A3D;            /* AppColors.accentOrange400 */
+      --green:      #31D158;            /* AppColors.successGreen */
+      --amber:      #FF6A1A;            /* 앱 alias: amber → accentOrange */
+      --red:        #FF4D4F;            /* AppColors.dangerRed */
+      --txt:        #F5F7FB;            /* AppColors.textPrimary */
+      --txt2:       #A7B3C7;            /* AppColors.textSecondary */
+      --txt3:       #6D7B92;            /* AppColors.textTertiary */
+      --radius:     16px;
+      --radius-lg:  24px;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    /* fixed nav(64px) 아래로 앵커 점프 시 섹션 제목이 가려지지 않도록 여유 */
+    section[id], [id="download"], [id="support"] { scroll-margin-top: 84px; }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: var(--bg);
+      color: var(--txt);
+      line-height: 1.6;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; display: block; }
+
+    /* ===== NOISE TEXTURE OVERLAY ===== */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0.6;
+    }
+
+    /* ===== NAVBAR ===== */
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 5%;
+      height: 64px;
+      background: rgba(5,11,20,0.78);   /* var(--bg) 의 0.78 alpha */
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 1.15rem;
+      letter-spacing: -0.02em;
+    }
+
+    .nav-logo .dot {
+      width: 28px; height: 28px;
+      border-radius: 8px;
+      overflow: hidden;
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 4px 14px rgba(77,178,255,0.18);
+    }
+    .nav-logo .dot img { width: 100%; height: 100%; object-fit: cover; }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: var(--txt2);
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover { color: var(--txt); }
+
+    .nav-cta {
+      background: var(--brand);
+      color: #fff !important;
+      padding: 8px 18px;
+      border-radius: 10px;
+      font-size: 0.875rem;
+      font-weight: 600;
+      transition: opacity 0.2s, transform 0.2s !important;
+    }
+
+    .nav-cta:hover { opacity: 0.88; transform: translateY(-1px); }
+
+    /* ===== HERO ===== */
+    .hero {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 120px 5% 80px;
+      overflow: hidden;
+    }
+
+    /* Radial glow blobs */
+    .hero-glow {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(120px);
+      pointer-events: none;
+    }
+
+    .hero-glow-1 {
+      width: 600px; height: 600px;
+      background: rgba(30,111,255,0.18);
+      top: -100px; left: 50%;
+      transform: translateX(-50%);
+    }
+
+    .hero-glow-2 {
+      width: 400px; height: 400px;
+      background: rgba(49,209,88,0.08);   /* AppColors.successGreen */
+      bottom: 80px; right: -60px;
+    }
+
+    .hero-glow-3 {
+      width: 300px; height: 300px;
+      background: rgba(255,106,26,0.07);  /* AppColors.accentOrange500 */
+      top: 200px; left: -80px;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(30,111,255,0.12);
+      border: 1px solid rgba(30,111,255,0.3);
+      border-radius: 100px;
+      padding: 6px 14px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--brand-l);
+      margin-bottom: 28px;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+
+    .hero-badge .pulse {
+      width: 7px; height: 7px;
+      background: var(--green);
+      border-radius: 50%;
+      animation: pulse 2s ease-in-out infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.5; transform: scale(0.8); }
+    }
+
+    .hero h1 {
+      font-size: clamp(2.5rem, 6vw, 5rem);
+      font-weight: 900;
+      letter-spacing: -0.04em;
+      line-height: 1.08;
+      max-width: 820px;
+      margin: 0 auto 20px;
+    }
+
+    .hero h1 .gradient {
+      background: linear-gradient(135deg, var(--brand-l) 0%, #a78bfa 50%, var(--brand) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .hero-sub {
+      font-size: clamp(1rem, 2vw, 1.25rem);
+      color: var(--txt2);
+      max-width: 520px;
+      margin: 0 auto 48px;
+      font-weight: 400;
+    }
+
+    .hero-cta-group {
+      display: flex;
+      gap: 14px;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-bottom: 72px;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--brand);
+      color: #fff;
+      padding: 14px 28px;
+      border-radius: var(--radius);
+      font-size: 1rem;
+      font-weight: 700;
+      transition: transform 0.2s, box-shadow 0.2s;
+      box-shadow: 0 0 40px rgba(30,111,255,0.4);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 0 60px rgba(30,111,255,0.55);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--card);
+      color: var(--txt);
+      padding: 14px 28px;
+      border-radius: var(--radius);
+      font-size: 1rem;
+      font-weight: 600;
+      border: 1px solid var(--border);
+      transition: background 0.2s, transform 0.2s;
+    }
+
+    .btn-secondary:hover {
+      background: rgba(255,255,255,0.07);
+      transform: translateY(-2px);
+    }
+
+    /* Hero phone mockup */
+    .hero-mockup-wrap {
+      position: relative;
+      display: inline-block;
+    }
+
+    .hero-mockup-glow {
+      position: absolute;
+      inset: -60px;
+      background: radial-gradient(ellipse at center, rgba(30,111,255,0.22) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    /* 15 s preview film (the App Store app preview, re-encoded for the web) */
+    .hero-video {
+      position: relative;
+      width: 320px;
+      max-width: 100%;
+      margin: 0 auto;
+      aspect-ratio: 886 / 1920;
+      border-radius: 28px;
+      overflow: hidden;
+      background: var(--bg);
+      border: 1px solid rgba(255,255,255,0.12);
+      box-shadow:
+        0 0 0 1px rgba(0,0,0,0.5),
+        0 40px 100px rgba(0,0,0,0.6);
+    }
+
+    .hero-video video {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
+    }
+
+    /* Animated phone screen content */
+    .phone-status {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 20px 6px;
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--txt);
+    }
+
+    .phone-hud {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 8px 16px 16px;
+      gap: 12px;
+    }
+
+    .hud-speed {
+      font-size: 72px;
+      font-weight: 900;
+      letter-spacing: -0.04em;
+      line-height: 1;
+      color: var(--txt);
+    }
+
+    .hud-unit {
+      font-size: 14px;
+      color: var(--txt2);
+      margin-top: -8px;
+      font-weight: 500;
+    }
+
+    .hud-stats {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      width: 100%;
+    }
+
+    .hud-stat {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 12px;
+    }
+
+    .hud-stat-label {
+      font-size: 9px;
+      color: var(--txt3);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      font-weight: 600;
+    }
+
+    .hud-stat-val {
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-top: 2px;
+    }
+
+    .hud-map {
+      width: 100%;
+      border-radius: 12px;
+      background: #0e1117;
+      border: 1px solid var(--border);
+      height: 80px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .map-polyline {
+      position: absolute;
+      inset: 0;
+    }
+
+    .hud-btn {
+      width: 56px; height: 56px;
+      background: var(--red);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 18px;
+      box-shadow: 0 0 24px rgba(239,68,68,0.5);
+    }
+
+    /* GPS status dot */
+    .gps-dot {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 9px;
+      font-weight: 600;
+      color: var(--green);
+    }
+
+    .gps-dot::before {
+      content: '';
+      width: 6px; height: 6px;
+      background: var(--green);
+      border-radius: 50%;
+      animation: pulse 2s infinite;
+    }
+
+    /* ===== SECTION SHARED ===== */
+    section {
+      position: relative;
+      padding: 100px 5%;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .section-label {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--brand-l);
+      margin-bottom: 12px;
+    }
+
+    .section-title {
+      font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.15;
+      margin-bottom: 16px;
+    }
+
+    .section-sub {
+      font-size: 1.1rem;
+      color: var(--txt2);
+      max-width: 560px;
+      margin-bottom: 64px;
+    }
+
+    /* ===== TRUST BAR ===== */
+    .trust-bar {
+      padding: 28px 5%;
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 48px;
+      flex-wrap: wrap;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .trust-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .trust-num {
+      font-size: 1.6rem;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      color: var(--txt);
+    }
+
+    .trust-label {
+      font-size: 0.8rem;
+      color: var(--txt2);
+      font-weight: 500;
+    }
+
+    .trust-divider {
+      width: 1px;
+      height: 40px;
+      background: var(--border);
+    }
+
+    /* ===== FEATURES GRID — zigzag layout ===== */
+    .features-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .feature-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 40px;
+      display: grid;
+      grid-template-columns: 220px 1fr;
+      gap: 56px;
+      align-items: center;
+      transition: border-color 0.3s, transform 0.3s;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .feature-card:nth-child(even) {
+      grid-template-columns: 1fr 220px;
+    }
+
+    .feature-card:nth-child(even) .feat-phone {
+      order: 2;
+    }
+
+    .feature-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(30,111,255,0.4), transparent);
+      opacity: 0;
+      transition: opacity 0.3s;
+    }
+
+    .feature-card:hover {
+      border-color: rgba(30,111,255,0.3);
+      transform: translateY(-4px);
+    }
+
+    .feature-card:hover::before { opacity: 1; }
+
+    .feature-icon {
+      width: 44px; height: 44px;
+      border-radius: 12px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 20px;
+      margin-bottom: 16px;
+    }
+
+    /* 앱 컬러 토큰과 일치 — purple은 brand blue로 통일 (앱에 purple 없음) */
+    .feature-icon.purple { background: rgba(30,111,255,0.14); border: 1px solid rgba(61,139,255,0.20); }
+    .feature-icon.green  { background: rgba(49,209,88,0.12); border: 1px solid rgba(49,209,88,0.20); }
+    .feature-icon.amber  { background: rgba(255,106,26,0.14); border: 1px solid rgba(255,138,61,0.22); }
+    .feature-icon.red    { background: rgba(255,77,79,0.12); border: 1px solid rgba(255,77,79,0.22); }
+
+    .feature-card h3 {
+      font-size: 1.35rem;
+      font-weight: 800;
+      margin-bottom: 12px;
+      letter-spacing: -0.02em;
+      line-height: 1.25;
+    }
+
+    .feature-card p {
+      font-size: 0.95rem;
+      color: var(--txt2);
+      line-height: 1.7;
+    }
+
+    /* Mini phone preview inside feature card */
+    .feat-phone {
+      width: 220px;
+      background: #13131f;
+      border-radius: 28px;
+      border: 1.5px solid rgba(255,255,255,0.12);
+      padding: 8px;
+      box-shadow:
+        0 0 0 1px rgba(0,0,0,0.4),
+        0 24px 60px rgba(0,0,0,0.55),
+        inset 0 1px 0 rgba(255,255,255,0.07);
+      aspect-ratio: 393/852;
+      overflow: hidden;
+    }
+
+    .feat-phone img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top;
+      border-radius: 20px;
+      display: block;
+    }
+
+    /* Chart bar animation */
+    .mini-chart {
+      display: flex;
+      align-items: flex-end;
+      gap: 6px;
+      height: 100px;
+      padding: 0 16px;
+    }
+
+    .mini-bar {
+      flex: 1;
+      border-radius: 4px 4px 0 0;
+      background: var(--brand);
+      animation: barGrow 1.5s ease-out forwards;
+      transform-origin: bottom;
+      opacity: 0.8;
+    }
+
+    @keyframes barGrow {
+      from { transform: scaleY(0); }
+      to   { transform: scaleY(1); }
+    }
+
+    /* Route preview SVG */
+    .route-svg {
+      width: 100%;
+      height: 100%;
+      position: absolute;
+      inset: 0;
+    }
+
+    /* ===== HOW IT WORKS ===== */
+    .steps-wrap {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0;
+      position: relative;
+    }
+
+    .steps-wrap::before {
+      content: '';
+      position: absolute;
+      top: 28px;
+      left: calc(16.67% + 28px);
+      right: calc(16.67% + 28px);
+      height: 1px;
+      background: linear-gradient(90deg, var(--brand), rgba(30,111,255,0.2));
+    }
+
+    .step {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      padding: 0 24px;
+    }
+
+    .step-num {
+      width: 56px; height: 56px;
+      border-radius: 50%;
+      background: var(--brand);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.1rem;
+      font-weight: 800;
+      margin-bottom: 20px;
+      position: relative;
+      z-index: 1;
+      box-shadow: 0 0 30px rgba(30,111,255,0.45);
+    }
+
+    .step h3 {
+      font-size: 1rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .step p {
+      font-size: 0.875rem;
+      color: var(--txt2);
+      line-height: 1.65;
+    }
+
+    /* ===== PRODUCT FACTS & FAQ ===== */
+    .facts-grid {
+      max-width: 920px;
+      margin: 48px auto 0;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .fact {
+      padding: 22px;
+      background: var(--surface1);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+    }
+
+    .fact dt {
+      margin-bottom: 7px;
+      color: var(--txt3);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .fact dd {
+      color: var(--txt);
+      font-size: 0.92rem;
+      line-height: 1.6;
+    }
+
+    .faq-list {
+      max-width: 820px;
+      margin: 48px auto 0;
+      text-align: left;
+    }
+
+    .faq-list details {
+      border-top: 1px solid var(--border);
+    }
+
+    .faq-list details:last-child {
+      border-bottom: 1px solid var(--border);
+    }
+
+    .faq-list summary {
+      padding: 22px 4px;
+      color: var(--txt);
+      font-size: 1rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .faq-more { margin: 28px auto 0; text-align: center; font-size: 0.95rem; }
+
+    .faq-list p {
+      padding: 0 4px 22px;
+      color: var(--txt2);
+      font-size: 0.94rem;
+      line-height: 1.75;
+    }
+
+    /* ===== SCREENSHOTS ===== */
+    .screenshots-scroll {
+      display: flex;
+      gap: 20px;
+      overflow-x: auto;
+      padding: 20px 0 40px;
+      scrollbar-width: none;
+    }
+
+    .screenshots-scroll::-webkit-scrollbar { display: none; }
+
+    .screenshot-card {
+      flex: 0 0 220px;
+      background: #13131f;
+      border-radius: 32px;
+      border: 1.5px solid rgba(255,255,255,0.12);
+      padding: 10px;
+      box-shadow:
+        0 0 0 1px rgba(0,0,0,0.4),
+        0 24px 80px rgba(0,0,0,0.55),
+        inset 0 1px 0 rgba(255,255,255,0.07);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .screenshot-img-wrap {
+      border-radius: 22px;
+      overflow: hidden;
+      width: 100%;
+      aspect-ratio: 393/852;
+      background: var(--bg);
+    }
+
+    .screenshot-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top;
+      display: block;
+    }
+
+    .ss-screen-label {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--txt3);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding-bottom: 4px;
+    }
+
+    /* ===== STATS SECTION ===== */
+    .stats-section {
+      background: linear-gradient(135deg, rgba(30,111,255,0.08) 0%, rgba(61,139,255,0.04) 100%);
+      border: 1px solid rgba(30,111,255,0.15);
+      border-radius: var(--radius-lg);
+      padding: 64px 5%;
+      text-align: center;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 32px;
+      max-width: 800px;
+      margin: 48px auto 0;
+    }
+
+    .stat-box h3 {
+      font-size: 2.4rem;
+      font-weight: 900;
+      letter-spacing: -0.04em;
+      background: linear-gradient(135deg, var(--txt) 0%, var(--brand-l) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .stat-box p {
+      font-size: 0.85rem;
+      color: var(--txt2);
+      margin-top: 4px;
+    }
+
+    /* ===== PRICING ===== */
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    .pricing-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 36px 28px;
+      position: relative;
+    }
+
+    .pricing-card.featured {
+      background: linear-gradient(135deg, rgba(30,111,255,0.12) 0%, rgba(61,139,255,0.06) 100%);
+      border-color: rgba(30,111,255,0.4);
+    }
+
+    .pricing-badge {
+      position: absolute;
+      top: -12px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--brand);
+      color: #fff;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 4px 14px;
+      border-radius: 100px;
+    }
+
+    .pricing-name {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--txt2);
+      margin-bottom: 8px;
+    }
+
+    .pricing-price {
+      font-size: 3rem;
+      font-weight: 900;
+      letter-spacing: -0.04em;
+      line-height: 1;
+      margin-bottom: 4px;
+    }
+
+    .pricing-price span {
+      font-size: 1rem;
+      font-weight: 500;
+      color: var(--txt2);
+    }
+
+    .pricing-period {
+      font-size: 0.85rem;
+      color: var(--txt3);
+      margin-bottom: 28px;
+    }
+
+    .pricing-features {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 28px;
+    }
+
+    .pricing-features li {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.9rem;
+      color: var(--txt2);
+    }
+
+    .pricing-features li::before {
+      content: '✓';
+      color: var(--green);
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    .pricing-btn {
+      display: block;
+      text-align: center;
+      padding: 12px;
+      border-radius: var(--radius);
+      font-size: 0.95rem;
+      font-weight: 700;
+      transition: all 0.2s;
+    }
+
+    .pricing-btn.outline {
+      border: 1px solid var(--border);
+      color: var(--txt);
+    }
+
+    .pricing-btn.outline:hover { border-color: var(--brand); color: var(--brand-l); }
+
+    .pricing-btn.solid {
+      background: var(--brand);
+      color: #fff;
+      box-shadow: 0 0 30px rgba(30,111,255,0.35);
+    }
+
+    .pricing-btn.solid:hover { opacity: 0.88; transform: translateY(-1px); }
+
+    /* ===== SUPPORT ===== */
+    .support-card {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      max-width: 520px;
+      margin: 0 auto;
+      padding: 20px 24px;
+      background: var(--surface1);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      text-align: left;
+      transition: border-color 0.2s, transform 0.2s, box-shadow 0.2s;
+    }
+    .support-card:hover {
+      border-color: rgba(30,111,255,0.45);
+      transform: translateY(-2px);
+      box-shadow: 0 0 40px rgba(30,111,255,0.18);
+    }
+    .support-icon {
+      width: 44px; height: 44px;
+      border-radius: 12px;
+      background: rgba(30,111,255,0.14);
+      border: 1px solid rgba(61,139,255,0.22);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 20px;
+      flex-shrink: 0;
+    }
+    .support-text { flex: 1; min-width: 0; }
+    .support-label {
+      font-size: 0.78rem;
+      color: var(--txt2);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+    .support-email {
+      font-size: 0.98rem;
+      font-weight: 600;
+      color: var(--txt);
+      word-break: break-all;
+    }
+    .support-arrow {
+      color: var(--brand-l);
+      font-size: 1.2rem;
+      font-weight: 700;
+      transition: transform 0.2s;
+      flex-shrink: 0;
+    }
+    .support-card:hover .support-arrow { transform: translateX(4px); }
+
+    /* ===== CTA BANNER ===== */
+    .cta-banner {
+      margin: 0 5%;
+      padding: 80px 60px;
+      background: linear-gradient(135deg, rgba(30,111,255,0.15) 0%, rgba(61,139,255,0.08) 50%, rgba(30,111,255,0.05) 100%);
+      border: 1px solid rgba(30,111,255,0.25);
+      border-radius: 32px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cta-banner::before {
+      content: '';
+      position: absolute;
+      top: -80px; left: 50%;
+      transform: translateX(-50%);
+      width: 400px; height: 400px;
+      background: radial-gradient(ellipse, rgba(30,111,255,0.2) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .cta-banner h2 {
+      font-size: clamp(1.8rem, 4vw, 2.8rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      margin-bottom: 16px;
+    }
+
+    .cta-banner p {
+      font-size: 1.05rem;
+      color: var(--txt2);
+      margin-bottom: 36px;
+    }
+
+    .store-badges {
+      display: flex;
+      gap: 14px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .store-badge {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 14px;
+      padding: 12px 22px;
+      transition: background 0.2s, transform 0.2s;
+    }
+
+    .store-badge:hover {
+      background: rgba(255,255,255,0.1);
+      transform: translateY(-2px);
+    }
+
+    .store-badge-icon { font-size: 24px; }
+
+    .store-badge-text { text-align: left; }
+
+    .store-badge-sub {
+      font-size: 0.7rem;
+      color: var(--txt2);
+      line-height: 1;
+    }
+
+    .store-badge-name {
+      font-size: 1rem;
+      font-weight: 700;
+      line-height: 1.2;
+    }
+
+    /* ===== FOOTER ===== */
+    footer {
+      padding: 48px 5% 32px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 24px;
+      color: var(--txt3);
+      font-size: 0.85rem;
+      max-width: 1200px;
+      margin: 60px auto 0;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px 24px;
+      list-style: none;
+    }
+
+    .footer-links a {
+      color: var(--txt3);
+      transition: color 0.2s;
+    }
+
+    .footer-links a:hover { color: var(--txt2); }
+
+    /* ===== SCROLL ANIMATIONS ===== */
+    .reveal {
+      opacity: 0;
+      transform: translateY(32px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 900px) {
+      .nav-links { display: none; }
+
+      .feature-card,
+      .feature-card:nth-child(even) {
+        grid-template-columns: 1fr;
+        gap: 28px;
+        padding: 32px 24px;
+        text-align: center;
+      }
+
+      .feature-card:nth-child(even) .feat-phone {
+        order: 0;
+      }
+
+      .feat-phone {
+        margin: 0 auto;
+        max-width: 180px;
+        width: 100%;
+      }
+
+      .feature-icon {
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .steps-wrap {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+
+      .steps-wrap::before { display: none; }
+      .facts-grid { grid-template-columns: 1fr 1fr; }
+
+      .cta-banner {
+        padding: 60px 32px;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .hero h1 { font-size: 2.2rem; }
+      .stats-grid { grid-template-columns: 1fr 1fr; }
+      .facts-grid { grid-template-columns: 1fr; }
+      .trust-divider { display: none; }
+      footer {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav>
+    <div class="nav-logo">
+      <div class="dot"><img src="../../dashlog/assets/icons/favicon-180.png" alt="Icono de la app DashLog" width="180" height="180" /></div>
+      DashLog
+    </div>
+    <ul class="nav-links">
+      <li><a href="#features">Funciones</a></li>
+      <li><a href="#how-it-works">Cómo funciona</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#download" class="nav-cta">Descargar DashLog</a></li>
+    </ul>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" style="max-width:100%; padding-top: 140px;">
+    <div class="hero-glow hero-glow-1"></div>
+    <div class="hero-glow hero-glow-2"></div>
+    <div class="hero-glow hero-glow-3"></div>
+
+    <div class="hero-badge">
+      <span class="pulse"></span>
+      Ya disponible · iOS y Android
+    </div>
+
+    <h1>
+      Cada trayecto, grabado.<br />
+      <span class="gradient">Automáticamente.</span>
+    </h1>
+
+    <p class="hero-sub">
+      Conecta CarPlay o el Bluetooth de tu coche y DashLog empieza y termina
+      de grabar solo. La ruta, la velocidad, la distancia y las estadísticas se guardan en cada trayecto.
+    </p>
+
+    <div class="hero-cta-group">
+      <a href="#download" class="btn-primary">
+        <span>📱</span> Descargar DashLog
+      </a>
+      <a href="#features" class="btn-secondary">
+        <span>▶</span> Ver funciones
+      </a>
+    </div>
+
+    <!-- 15 s preview film -->
+    <div class="hero-mockup-wrap reveal">
+      <div class="hero-mockup-glow"></div>
+      <div class="hero-video">
+        <video
+          muted
+          loop
+          playsinline
+          preload="metadata"
+          controls
+          data-visible-autoplay
+          poster="../../dashlog/assets/preview/dashlog-preview-iphone.jpg"
+          aria-label="Vista previa de DashLog: un trayecto se graba solo, la ruta se reproduce en el mapa, las estadísticas semanales van subiendo y la app cambia entre el modo claro y el oscuro"
+        >
+          <source src="../../dashlog/assets/preview/dashlog-preview-iphone.mp4" type="video/mp4" />
+        </video>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TRUST BAR ===== -->
+  <div class="trust-bar">
+    <div class="trust-item">
+      <div class="trust-num">Manos libres</div>
+      <div class="trust-label">Grabación automática</div>
+    </div>
+    <div class="trust-divider"></div>
+    <div class="trust-item">
+      <div class="trust-num">GPX · CSV</div>
+      <div class="trust-label">Exportar e importar</div>
+    </div>
+    <div class="trust-divider"></div>
+    <div class="trust-item">
+      <div class="trust-num">Sin conexión</div>
+      <div class="trust-label">Funciona en cualquier lugar</div>
+    </div>
+    <div class="trust-divider"></div>
+    <div class="trust-item">
+      <div class="trust-num">Sin cuenta</div>
+      <div class="trust-label">No hace falta registrarse</div>
+    </div>
+    <div class="trust-divider"></div>
+    <div class="trust-item">
+      <div class="trust-num">Local</div>
+      <div class="trust-label">Datos · Se quedan en el dispositivo</div>
+    </div>
+  </div>
+
+  <!-- ===== FEATURES ===== -->
+  <section id="features">
+    <div class="section-label">Funciones</div>
+    <h2 class="section-title">Todo lo que necesitas.<br/>Nada que sobre.</h2>
+    <p class="section-sub">DashLog registra solo lo que importa: datos GPS verificados. Sin puntuaciones de conducción exageradas ni conjeturas de IA.</p>
+
+    <div class="features-grid">
+
+      <!-- 1. Records every drive on its own -->
+      <div class="feature-card reveal">
+        <div class="feat-phone">
+          <img src="../../dashlog/assets/screenshots/02_driving.webp" alt="DashLog grabando un trayecto, con la velocidad y la distancia en directo y la ruta en el mapa" width="660" height="1434" loading="lazy" />
+        </div>
+        <div class="feat-content">
+          <div class="feature-icon purple">📡</div>
+          <h3>Graba cada trayecto por sí solo</h3>
+          <p>Conecta CarPlay o el Bluetooth de tu coche y la grabación empieza y termina sin que toques nada. Configúralo una sola vez: una automatización de Atajos en iPhone, o vincula tu coche en Android. ¿Prefieres decidir tú? Inicia y detén la grabación con un solo toque.</p>
+        </div>
+      </div>
+
+      <!-- 2. Replay the road -->
+      <div class="feature-card reveal">
+        <div class="feat-phone">
+          <img src="../../dashlog/assets/screenshots/05_drive_replay.webp" alt="Repetición de ruta en DashLog: el trayecto se reproduce en el mapa con un gráfico de velocidad" width="660" height="1434" loading="lazy" />
+        </div>
+        <div class="feat-content">
+          <div class="feature-icon purple">⏯️</div>
+          <h3>Vuelve a recorrer la carretera</h3>
+          <p>Mira la ruta otra vez con la velocidad y el tiempo a lo largo del camino. Desliza la línea de tiempo para saltar a cualquier momento: el tramo con mejores vistas, las curvas, el camino largo de vuelta a casa.</p>
+        </div>
+      </div>
+
+      <!-- 3. Every route, clearly saved -->
+      <div class="feature-card reveal">
+        <div class="feat-phone">
+          <img src="../../dashlog/assets/screenshots/04_drive_detail.webp" alt="Detalle de un trayecto en DashLog: mapa de la ruta, distancia, duración y velocidad" width="660" height="1434" loading="lazy" />
+        </div>
+        <div class="feat-content">
+          <div class="feature-icon amber">🗺️</div>
+          <h3>Cada ruta, guardada con claridad</h3>
+          <p>Distancia, duración, velocidad media y máxima, y por dónde fuiste, todo en una sola pantalla. Cada trayecto se convierte en un registro completo en cuanto termina.</p>
+        </div>
+      </div>
+
+      <!-- 4. Trips, neatly logged -->
+      <div class="feature-card reveal">
+        <div class="feat-phone">
+          <img src="../../dashlog/assets/screenshots/07_logbook.webp" alt="Historial de DashLog: todos los trayectos ordenados por fecha con una vista previa de la ruta" width="660" height="1434" loading="lazy" />
+        </div>
+        <div class="feat-content">
+          <div class="feature-icon green">📋</div>
+          <h3>Tus viajes, bien registrados</h3>
+          <p>Recorre todos tus trayectos por fecha con la distancia, el tiempo y una vista previa de la ruta. Filtra por hoy, esta semana o un mes, y toca cualquier entrada para ver todos los detalles.</p>
+        </div>
+      </div>
+
+      <!-- 5. Your driving, in numbers -->
+      <div class="feature-card reveal">
+        <div class="feat-phone">
+          <img src="../../dashlog/assets/screenshots/06_stats.webp" alt="Estadísticas de DashLog: la distancia de esta semana con un gráfico diario" width="660" height="1434" loading="lazy" />
+        </div>
+        <div class="feat-content">
+          <div class="feature-icon amber">📊</div>
+          <h3>Tu conducción, en números</h3>
+          <p>Hoy, esta semana, este mes, este año o desde siempre: distancia, trayectos, tiempo y velocidad, con gráficos claros y la variación respecto al periodo anterior.</p>
+        </div>
+      </div>
+
+      <!-- 6. Export GPX or CSV -->
+      <div class="feature-card reveal">
+        <div class="feat-phone">
+          <img src="../../dashlog/assets/screenshots/09_report_export.webp" alt="Informe de trayectos de DashLog: elige un periodo y expórtalo en CSV o GPX" width="660" height="1434" loading="lazy" />
+        </div>
+        <div class="feat-content">
+          <div class="feature-icon green">📤</div>
+          <h3>Exporta en GPX o CSV</h3>
+          <p>Exporta un solo trayecto o elige un periodo (hoy, esta semana, este mes, el mes pasado, este año) y guárdalo como un solo informe. También puedes importar tracks GPX de otras apps.</p>
+        </div>
+      </div>
+
+      <!-- 7. Your drives at a glance -->
+      <div class="feature-card reveal">
+        <div class="feat-phone">
+          <img src="../../dashlog/assets/screenshots/01_home.webp" alt="Pantalla de inicio de DashLog: distancia total, récords y trayectos recientes" width="660" height="1434" loading="lazy" />
+        </div>
+        <div class="feat-content">
+          <div class="feature-icon purple">🏠</div>
+          <h3>Tus trayectos de un vistazo</h3>
+          <p>Distancia total, récords de siempre, la actividad de esta semana y los trayectos recientes en una vista limpia. Abre la app y mira cuánto has recorrido.</p>
+        </div>
+      </div>
+
+      <!-- 8. Light or dark, day or night -->
+      <div class="feature-card reveal">
+        <div class="feat-phone">
+          <img src="../../dashlog/assets/screenshots/11_home_dark.webp" alt="Pantalla de inicio de DashLog en modo oscuro" width="660" height="1434" loading="lazy" />
+        </div>
+        <div class="feat-content">
+          <div class="feature-icon purple">🌙</div>
+          <h3>Claro u oscuro, de día o de noche</h3>
+          <p>DashLog sigue la apariencia del sistema, o elige el tema claro u oscuro en Ajustes.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== HOW IT WORKS ===== -->
+  <section id="how-it-works" style="text-align:center;">
+    <div class="section-label" style="text-align:center;">Cómo funciona</div>
+    <h2 class="section-title" style="margin:0 auto 16px;">Tres pasos. Nada más.</h2>
+    <p class="section-sub" style="margin:0 auto 64px;">Sin cuenta. Configúralo una vez y cada trayecto se registra solo.</p>
+
+    <div class="steps-wrap reveal">
+      <div class="step">
+        <div class="step-num">1</div>
+        <h3>Configúralo una vez</h3>
+        <p>Vincula el Bluetooth de tu coche en Android, o añade una automatización de CarPlay o Bluetooth en Atajos en iPhone. La guía de la app te acompaña paso a paso.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <h3>Solo conduce</h3>
+        <p>La grabación empieza cuando tu teléfono se conecta al coche y se detiene cuando se desconecta. Sin tocar nada.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <h3>Repite y revisa</h3>
+        <p>Cada trayecto llega a tu historial con su mapa, sus estadísticas y su gráfico de velocidad, listo para repetirlo o exportarlo.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRODUCT FACTS ===== -->
+  <section id="facts" style="text-align:center;">
+    <div class="section-label" style="text-align:center;">Datos del producto</div>
+    <h2 class="section-title" style="margin:0 auto 16px;">DashLog de un vistazo.</h2>
+    <p class="section-sub" style="margin:0 auto;">Los datos esenciales de la app, explicados con claridad.</p>
+
+    <dl class="facts-grid">
+      <div class="fact">
+        <dt>Propósito principal</dt>
+        <dd>Un registro de trayectos GPS que guarda la ruta, la distancia, la velocidad y las estadísticas de cada trayecto.</dd>
+      </div>
+      <div class="fact">
+        <dt>Grabación</dt>
+        <dd>Automática con CarPlay o el Bluetooth del coche tras una configuración inicial única, o inicio y parada con un solo toque.</dd>
+      </div>
+      <div class="fact">
+        <dt>Plataformas</dt>
+        <dd>Disponible para iOS y Android.</dd>
+      </div>
+      <div class="fact">
+        <dt>Precio</dt>
+        <dd>Actualmente gratis para descargar y usar, sin suscripción.</dd>
+      </div>
+      <div class="fact">
+        <dt>Cuenta</dt>
+        <dd>No hace falta cuenta ni registro.</dd>
+      </div>
+      <div class="fact">
+        <dt>Datos registrados</dt>
+        <dd>Ruta GPS, distancia, duración, velocidad, altitud y estadísticas del trayecto.</dd>
+      </div>
+      <div class="fact">
+        <dt>Almacenamiento</dt>
+        <dd>Los registros de trayectos se guardan localmente en el dispositivo.</dd>
+      </div>
+      <div class="fact">
+        <dt>Exportación</dt>
+        <dd>GPX o CSV, por trayecto o por periodo completo. Se pueden importar archivos GPX.</dd>
+      </div>
+      <div class="fact">
+        <dt>Apariencia</dt>
+        <dd>Temas claro y oscuro que siguen el ajuste del sistema, o elige uno en Ajustes.</dd>
+      </div>
+    </dl>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section id="faq" style="text-align:center;">
+    <div class="section-label" style="text-align:center;">FAQ</div>
+    <h2 class="section-title" style="margin:0 auto 16px;">Preguntas sobre DashLog.</h2>
+    <p class="section-sub" style="margin:0 auto;">Respuestas directas sobre la grabación, la privacidad y la disponibilidad.</p>
+
+    <div class="faq-list">
+      <details>
+        <summary>¿Qué es DashLog?</summary>
+        <p>DashLog es una app gratuita para iOS y Android que registra tus viajes en coche por GPS y los guarda en un registro de trayectos. Graba la ruta, la distancia, la velocidad y las estadísticas automáticamente cuando tu teléfono se conecta a CarPlay o al Bluetooth de tu coche, o cuando tocas Iniciar trayecto.</p>
+      </details>
+      <details>
+        <summary>¿DashLog requiere una cuenta?</summary>
+        <p>No. DashLog no requiere cuenta ni registro. Puedes abrir la app y empezar a grabar un trayecto.</p>
+      </details>
+      <details>
+        <summary>¿Qué datos registra DashLog?</summary>
+        <p>En cada trayecto grabado, DashLog guarda la ruta GPS, la distancia, la duración, la velocidad, la altitud y las estadísticas relacionadas con el trayecto.</p>
+      </details>
+      <details>
+        <summary>¿Dónde guarda DashLog los registros de trayectos?</summary>
+        <p>Los registros de trayectos se guardan localmente en tu dispositivo. Consulta la <a href="../../dashlog/privacy_policy.html" hreflang="en">Política de privacidad de DashLog</a> para más detalles sobre los datos de la app y los diagnósticos.</p>
+      </details>
+      <details>
+        <summary>¿DashLog graba los trayectos automáticamente?</summary>
+        <p>Sí, tras una configuración inicial única. La grabación empieza cuando tu teléfono se conecta a CarPlay o al Bluetooth de tu coche y se detiene cuando se desconecta. En iPhone lo configuras una vez como una automatización de Atajos (la app incluye una guía); en Android vinculas una vez el Bluetooth de tu coche en la app. El acceso a la ubicación debe estar en Siempre. También puedes iniciar y detener un trayecto tú mismo con un solo toque.</p>
+      </details>
+      <details>
+        <summary>¿Puedo exportar mis trayectos?</summary>
+        <p>Sí. Exporta un trayecto en GPX o CSV, o exporta un periodo completo (hoy, esta semana, este mes, el mes pasado o este año) como un solo informe. También puedes importar archivos GPX de otras apps.</p>
+      </details>
+      <details>
+        <summary>¿DashLog está disponible para iPhone y Android?</summary>
+        <p>Sí. DashLog está disponible tanto en App Store como en Google Play.</p>
+      </details>
+      <details>
+        <summary>¿DashLog requiere suscripción?</summary>
+        <p>No. Actualmente, DashLog es gratis para descargar y usar, sin suscripción.</p>
+      </details>
+    </div>
+    <!-- faq-more -->
+    <p class="faq-more"><a href="faq/">Ver todas las preguntas y respuestas →</a></p>
+    <p class="faq-more" style="margin-top:12px;"><a href="../blog/dashlog/log-every-drive-automatically/">Guía: cómo registrar cada trayecto automáticamente →</a></p>
+    <p class="faq-more" style="margin-top:12px;"><a href="../blog/dashlog/drive-tracker-apps-compared/">Comparativa: apps para registrar viajes en coche en iPhone y Android →</a></p>
+  </section>
+
+  <!-- ===== SUPPORT ===== -->
+  <section id="support" style="text-align:center;">
+    <div class="section-label" style="text-align:center;">Soporte</div>
+    <h2 class="section-title" style="margin: 0 auto 16px;">Estamos aquí para ayudarte.</h2>
+    <p class="section-sub" style="margin: 0 auto 40px;">Preguntas, errores o ideas para nuevas funciones: escríbenos un correo y te responderemos.</p>
+
+    <a href="mailto:grayforge.dev+dashlog@gmail.com?subject=DashLog%20Support" class="support-card reveal">
+      <div class="support-icon">✉️</div>
+      <div class="support-text">
+        <div class="support-label">Soporte por correo</div>
+        <div class="support-email">grayforge.dev+dashlog@gmail.com</div>
+      </div>
+      <div class="support-arrow">→</div>
+    </a>
+  </section>
+
+  <!-- ===== CTA BANNER ===== -->
+  <div class="cta-banner reveal" id="download">
+    <h2>Empieza hoy a registrar tus trayectos.</h2>
+    <p>Sin cuenta. Configúralo una vez. Solo conduce.</p>
+    <div class="store-badges">
+      <a href="https://apps.apple.com/app/id6769706684" class="store-badge" target="_blank" rel="noopener">
+        <div class="store-badge-icon">🍎</div>
+        <div class="store-badge-text">
+          <div class="store-badge-sub">Descárgalo en</div>
+          <div class="store-badge-name">App Store</div>
+        </div>
+      </a>
+      <a href="https://play.google.com/store/apps/details?id=com.grayforge.dashlog" class="store-badge" target="_blank" rel="noopener">
+        <div class="store-badge-icon">▶</div>
+        <div class="store-badge-text">
+          <div class="store-badge-sub">Disponible en</div>
+          <div class="store-badge-name">Google Play</div>
+        </div>
+      </a>
+    </div>
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div style="display:flex;align-items:center;gap:10px;">
+      <div style="width:26px;height:26px;border-radius:7px;overflow:hidden;display:flex;align-items:center;justify-content:center;"><img src="../../dashlog/assets/icons/favicon-180.png" alt="Icono de la app DashLog" style="width:100%;height:100%;object-fit:cover;" width="180" height="180" /></div>
+      <span style="font-weight:700;font-size:0.95rem;color:var(--txt2);">DashLog</span>
+      <span>· © 2026</span>
+    </div>
+    <ul class="footer-links">
+      <li><a href="../../">GrayForge</a></li>
+      <li><a href="../blog/dashlog/">Guías</a></li>
+      <li><a href="../../products/">Todas las apps</a></li>
+      <li><a href="../../dashlog/privacy_policy.html" hreflang="en">Política de privacidad</a></li>
+      <li><a href="../../dashlog/terms_of_service.html" hreflang="en">Términos del servicio</a></li>
+      <li><a href="mailto:grayforge.dev+dashlog@gmail.com">Contacto</a></li>
+    </ul>
+    <p class="lang-links" data-lang-links style="flex-basis:100%;width:100%;margin:14px 0 0;font-size:0.88rem;line-height:1.9;">También en: <a href="../../dashlog/" hreflang="en" lang="en">English</a> · <a href="../../ko/dashlog/" hreflang="ko" lang="ko">한국어</a> · <a href="../../ja/dashlog/" hreflang="ja" lang="ja">日本語</a> · <a href="../../zh/dashlog/" hreflang="zh" lang="zh">中文</a> · <a href="../../pt/dashlog/" hreflang="pt" lang="pt">Português</a> · <a href="../../fr/dashlog/" hreflang="fr" lang="fr">Français</a> · <a href="../../de/dashlog/" hreflang="de" lang="de">Deutsch</a> · <a href="../../hi/dashlog/" hreflang="hi" lang="hi">हिन्दी</a> · <a href="../../ar/dashlog/" hreflang="ar" lang="ar">العربية</a> · <a href="../../th/dashlog/" hreflang="th" lang="th">ไทย</a></p>
+  </footer>
+
+  <!-- ===== JS ===== -->
+  <script>
+    // Scroll reveal
+    const revealEls = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((e, i) => {
+        if (e.isIntersecting) {
+          setTimeout(() => e.target.classList.add('visible'), i * 80);
+        }
+      });
+    }, { threshold: 0.12 });
+    revealEls.forEach(el => observer.observe(el));
+
+    // Smooth nav active state
+    const sections = document.querySelectorAll('section[id]');
+    const navLinks = document.querySelectorAll('.nav-links a');
+
+    window.addEventListener('scroll', () => {
+      let current = '';
+      sections.forEach(sec => {
+        if (window.scrollY >= sec.offsetTop - 100) current = sec.id;
+      });
+      navLinks.forEach(link => {
+        link.style.color = link.getAttribute('href') === `#${current}`
+          ? 'var(--txt)'
+          : '';
+      });
+    });
+
+    // Preview film: play only while mostly on screen, and respect a manual pause.
+    (() => {
+      const video = document.querySelector("video[data-visible-autoplay]");
+      if (!video) return;
+
+      let visible = false;
+      let userPaused = false;
+      let automated = false;
+
+      const runAutomated = (action) => {
+        automated = true;
+        action();
+        window.setTimeout(() => { automated = false; }, 150);
+      };
+
+      const pauseVideo = () => {
+        if (!video.paused) runAutomated(() => video.pause());
+      };
+
+      const playVideo = () => {
+        if (!visible || document.hidden || userPaused) return;
+        automated = true;
+        const playPromise = video.play();
+        if (playPromise && typeof playPromise.finally === "function") {
+          playPromise.finally(() => { automated = false; }).catch(() => {});
+        } else {
+          window.setTimeout(() => { automated = false; }, 150);
+        }
+      };
+
+      video.addEventListener("pause", () => {
+        if (!automated && visible) userPaused = true;
+      });
+      video.addEventListener("play", () => {
+        if (!automated) userPaused = false;
+      });
+      document.addEventListener("visibilitychange", () => {
+        if (document.hidden) pauseVideo(); else playVideo();
+      });
+
+      if ("IntersectionObserver" in window) {
+        new IntersectionObserver((entries) => {
+          const entry = entries[0];
+          visible = entry.isIntersecting && entry.intersectionRatio >= 0.55;
+          if (visible) playVideo(); else pauseVideo();
+        }, { threshold: [0, 0.25, 0.55, 0.8] }).observe(video);
+      } else {
+        visible = true;
+        playVideo();
+      }
+    })();
+  </script>
+
+</body>
+</html>

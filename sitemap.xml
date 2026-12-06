@@ -18,6 +18,198 @@
     <lastmod>2026-11-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grayforge.app/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://grayforge.app/ko/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://grayforge.app/ja/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://grayforge.app/zh/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://grayforge.app/es/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://grayforge.app/pt/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://grayforge.app/fr/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://grayforge.app/de/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://grayforge.app/hi/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://grayforge.app/ar/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://grayforge.app/th/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grayforge.app/vocalout/" />
+  </url>
+  <url>
+    <loc>https://grayforge.app/ko/vocalout/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grayforge.app/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://grayforge.app/ko/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://grayforge.app/ja/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://grayforge.app/zh/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://grayforge.app/es/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://grayforge.app/pt/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://grayforge.app/fr/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://grayforge.app/de/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://grayforge.app/hi/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://grayforge.app/ar/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://grayforge.app/th/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grayforge.app/vocalout/" />
+  </url>
+  <url>
+    <loc>https://grayforge.app/ja/vocalout/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grayforge.app/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://grayforge.app/ko/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://grayforge.app/ja/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://grayforge.app/zh/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://grayforge.app/es/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://grayforge.app/pt/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://grayforge.app/fr/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://grayforge.app/de/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://grayforge.app/hi/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://grayforge.app/ar/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://grayforge.app/th/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grayforge.app/vocalout/" />
+  </url>
+  <url>
+    <loc>https://grayforge.app/zh/vocalout/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grayforge.app/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://grayforge.app/ko/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://grayforge.app/ja/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://grayforge.app/zh/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://grayforge.app/es/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://grayforge.app/pt/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://grayforge.app/fr/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://grayforge.app/de/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://grayforge.app/hi/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://grayforge.app/ar/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://grayforge.app/th/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grayforge.app/vocalout/" />
+  </url>
+  <url>
+    <loc>https://grayforge.app/es/vocalout/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grayforge.app/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://grayforge.app/ko/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://grayforge.app/ja/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://grayforge.app/zh/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://grayforge.app/es/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://grayforge.app/pt/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://grayforge.app/fr/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://grayforge.app/de/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://grayforge.app/hi/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://grayforge.app/ar/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://grayforge.app/th/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grayforge.app/vocalout/" />
+  </url>
+  <url>
+    <loc>https://grayforge.app/pt/vocalout/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grayforge.app/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://grayforge.app/ko/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://grayforge.app/ja/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://grayforge.app/zh/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://grayforge.app/es/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://grayforge.app/pt/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://grayforge.app/fr/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://grayforge.app/de/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://grayforge.app/hi/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://grayforge.app/ar/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://grayforge.app/th/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grayforge.app/vocalout/" />
+  </url>
+  <url>
+    <loc>https://grayforge.app/fr/vocalout/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grayforge.app/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://grayforge.app/ko/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://grayforge.app/ja/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://grayforge.app/zh/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://grayforge.app/es/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://grayforge.app/pt/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://grayforge.app/fr/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://grayforge.app/de/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://grayforge.app/hi/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://grayforge.app/ar/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://grayforge.app/th/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grayforge.app/vocalout/" />
+  </url>
+  <url>
+    <loc>https://grayforge.app/de/vocalout/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grayforge.app/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://grayforge.app/ko/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://grayforge.app/ja/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://grayforge.app/zh/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://grayforge.app/es/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://grayforge.app/pt/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://grayforge.app/fr/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://grayforge.app/de/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://grayforge.app/hi/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://grayforge.app/ar/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://grayforge.app/th/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grayforge.app/vocalout/" />
+  </url>
+  <url>
+    <loc>https://grayforge.app/hi/vocalout/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grayforge.app/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://grayforge.app/ko/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://grayforge.app/ja/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://grayforge.app/zh/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://grayforge.app/es/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://grayforge.app/pt/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://grayforge.app/fr/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://grayforge.app/de/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://grayforge.app/hi/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://grayforge.app/ar/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://grayforge.app/th/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grayforge.app/vocalout/" />
+  </url>
+  <url>
+    <loc>https://grayforge.app/ar/vocalout/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grayforge.app/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://grayforge.app/ko/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://grayforge.app/ja/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://grayforge.app/zh/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://grayforge.app/es/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://grayforge.app/pt/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://grayforge.app/fr/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://grayforge.app/de/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://grayforge.app/hi/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://grayforge.app/ar/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://grayforge.app/th/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grayforge.app/vocalout/" />
+  </url>
+  <url>
+    <loc>https://grayforge.app/th/vocalout/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grayforge.app/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://grayforge.app/ko/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://grayforge.app/ja/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://grayforge.app/zh/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://grayforge.app/es/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://grayforge.app/pt/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://grayforge.app/fr/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://grayforge.app/de/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://grayforge.app/hi/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://grayforge.app/ar/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://grayforge.app/th/vocalout/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grayforge.app/vocalout/" />
   </url>
   <url>
     <loc>https://grayforge.app/vocalout/privacy_policy.html</loc>
@@ -36,6 +228,198 @@
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grayforge.app/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://grayforge.app/ko/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://grayforge.app/ja/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://grayforge.app/zh/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://grayforge.app/es/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://grayforge.app/pt/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://grayforge.app/fr/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://grayforge.app/de/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://grayforge.app/hi/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://grayforge.app/ar/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://grayforge.app/th/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grayforge.app/dashlog/" />
+  </url>
+  <url>
+    <loc>https://grayforge.app/ko/dashlog/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grayforge.app/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://grayforge.app/ko/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://grayforge.app/ja/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://grayforge.app/zh/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://grayforge.app/es/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://grayforge.app/pt/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://grayforge.app/fr/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://grayforge.app/de/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://grayforge.app/hi/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://grayforge.app/ar/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://grayforge.app/th/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grayforge.app/dashlog/" />
+  </url>
+  <url>
+    <loc>https://grayforge.app/ja/dashlog/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grayforge.app/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://grayforge.app/ko/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://grayforge.app/ja/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://grayforge.app/zh/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://grayforge.app/es/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://grayforge.app/pt/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://grayforge.app/fr/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://grayforge.app/de/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://grayforge.app/hi/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://grayforge.app/ar/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://grayforge.app/th/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grayforge.app/dashlog/" />
+  </url>
+  <url>
+    <loc>https://grayforge.app/zh/dashlog/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grayforge.app/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://grayforge.app/ko/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://grayforge.app/ja/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://grayforge.app/zh/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://grayforge.app/es/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://grayforge.app/pt/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://grayforge.app/fr/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://grayforge.app/de/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://grayforge.app/hi/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://grayforge.app/ar/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://grayforge.app/th/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grayforge.app/dashlog/" />
+  </url>
+  <url>
+    <loc>https://grayforge.app/es/dashlog/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grayforge.app/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://grayforge.app/ko/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://grayforge.app/ja/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://grayforge.app/zh/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://grayforge.app/es/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://grayforge.app/pt/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://grayforge.app/fr/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://grayforge.app/de/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://grayforge.app/hi/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://grayforge.app/ar/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://grayforge.app/th/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grayforge.app/dashlog/" />
+  </url>
+  <url>
+    <loc>https://grayforge.app/pt/dashlog/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grayforge.app/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://grayforge.app/ko/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://grayforge.app/ja/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://grayforge.app/zh/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://grayforge.app/es/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://grayforge.app/pt/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://grayforge.app/fr/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://grayforge.app/de/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://grayforge.app/hi/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://grayforge.app/ar/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://grayforge.app/th/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grayforge.app/dashlog/" />
+  </url>
+  <url>
+    <loc>https://grayforge.app/fr/dashlog/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grayforge.app/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://grayforge.app/ko/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://grayforge.app/ja/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://grayforge.app/zh/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://grayforge.app/es/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://grayforge.app/pt/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://grayforge.app/fr/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://grayforge.app/de/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://grayforge.app/hi/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://grayforge.app/ar/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://grayforge.app/th/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grayforge.app/dashlog/" />
+  </url>
+  <url>
+    <loc>https://grayforge.app/de/dashlog/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grayforge.app/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://grayforge.app/ko/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://grayforge.app/ja/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://grayforge.app/zh/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://grayforge.app/es/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://grayforge.app/pt/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://grayforge.app/fr/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://grayforge.app/de/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://grayforge.app/hi/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://grayforge.app/ar/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://grayforge.app/th/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grayforge.app/dashlog/" />
+  </url>
+  <url>
+    <loc>https://grayforge.app/hi/dashlog/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grayforge.app/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://grayforge.app/ko/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://grayforge.app/ja/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://grayforge.app/zh/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://grayforge.app/es/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://grayforge.app/pt/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://grayforge.app/fr/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://grayforge.app/de/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://grayforge.app/hi/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://grayforge.app/ar/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://grayforge.app/th/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grayforge.app/dashlog/" />
+  </url>
+  <url>
+    <loc>https://grayforge.app/ar/dashlog/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grayforge.app/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://grayforge.app/ko/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://grayforge.app/ja/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://grayforge.app/zh/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://grayforge.app/es/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://grayforge.app/pt/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://grayforge.app/fr/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://grayforge.app/de/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://grayforge.app/hi/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://grayforge.app/ar/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://grayforge.app/th/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grayforge.app/dashlog/" />
+  </url>
+  <url>
+    <loc>https://grayforge.app/th/dashlog/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grayforge.app/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://grayforge.app/ko/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://grayforge.app/ja/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://grayforge.app/zh/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://grayforge.app/es/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://grayforge.app/pt/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://grayforge.app/fr/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://grayforge.app/de/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://grayforge.app/hi/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://grayforge.app/ar/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://grayforge.app/th/dashlog/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grayforge.app/dashlog/" />
   </url>
   <url>
     <loc>https://grayforge.app/dashlog/privacy_policy.html</loc>
@@ -56,6 +440,15 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://grayforge.app/zapblur/" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://grayforge.app/ko/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://grayforge.app/ja/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://grayforge.app/zh/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://grayforge.app/es/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://grayforge.app/pt/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://grayforge.app/fr/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://grayforge.app/de/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://grayforge.app/hi/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://grayforge.app/ar/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://grayforge.app/th/zapblur/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://grayforge.app/zapblur/" />
   </url>
   <url>
@@ -65,6 +458,177 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://grayforge.app/zapblur/" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://grayforge.app/ko/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://grayforge.app/ja/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://grayforge.app/zh/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://grayforge.app/es/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://grayforge.app/pt/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://grayforge.app/fr/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://grayforge.app/de/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://grayforge.app/hi/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://grayforge.app/ar/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://grayforge.app/th/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grayforge.app/zapblur/" />
+  </url>
+  <url>
+    <loc>https://grayforge.app/ja/zapblur/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grayforge.app/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://grayforge.app/ko/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://grayforge.app/ja/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://grayforge.app/zh/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://grayforge.app/es/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://grayforge.app/pt/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://grayforge.app/fr/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://grayforge.app/de/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://grayforge.app/hi/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://grayforge.app/ar/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://grayforge.app/th/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grayforge.app/zapblur/" />
+  </url>
+  <url>
+    <loc>https://grayforge.app/zh/zapblur/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grayforge.app/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://grayforge.app/ko/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://grayforge.app/ja/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://grayforge.app/zh/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://grayforge.app/es/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://grayforge.app/pt/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://grayforge.app/fr/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://grayforge.app/de/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://grayforge.app/hi/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://grayforge.app/ar/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://grayforge.app/th/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grayforge.app/zapblur/" />
+  </url>
+  <url>
+    <loc>https://grayforge.app/es/zapblur/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grayforge.app/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://grayforge.app/ko/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://grayforge.app/ja/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://grayforge.app/zh/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://grayforge.app/es/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://grayforge.app/pt/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://grayforge.app/fr/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://grayforge.app/de/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://grayforge.app/hi/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://grayforge.app/ar/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://grayforge.app/th/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grayforge.app/zapblur/" />
+  </url>
+  <url>
+    <loc>https://grayforge.app/pt/zapblur/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grayforge.app/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://grayforge.app/ko/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://grayforge.app/ja/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://grayforge.app/zh/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://grayforge.app/es/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://grayforge.app/pt/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://grayforge.app/fr/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://grayforge.app/de/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://grayforge.app/hi/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://grayforge.app/ar/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://grayforge.app/th/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grayforge.app/zapblur/" />
+  </url>
+  <url>
+    <loc>https://grayforge.app/fr/zapblur/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grayforge.app/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://grayforge.app/ko/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://grayforge.app/ja/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://grayforge.app/zh/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://grayforge.app/es/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://grayforge.app/pt/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://grayforge.app/fr/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://grayforge.app/de/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://grayforge.app/hi/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://grayforge.app/ar/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://grayforge.app/th/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grayforge.app/zapblur/" />
+  </url>
+  <url>
+    <loc>https://grayforge.app/de/zapblur/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grayforge.app/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://grayforge.app/ko/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://grayforge.app/ja/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://grayforge.app/zh/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://grayforge.app/es/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://grayforge.app/pt/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://grayforge.app/fr/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://grayforge.app/de/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://grayforge.app/hi/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://grayforge.app/ar/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://grayforge.app/th/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grayforge.app/zapblur/" />
+  </url>
+  <url>
+    <loc>https://grayforge.app/hi/zapblur/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grayforge.app/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://grayforge.app/ko/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://grayforge.app/ja/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://grayforge.app/zh/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://grayforge.app/es/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://grayforge.app/pt/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://grayforge.app/fr/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://grayforge.app/de/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://grayforge.app/hi/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://grayforge.app/ar/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://grayforge.app/th/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grayforge.app/zapblur/" />
+  </url>
+  <url>
+    <loc>https://grayforge.app/ar/zapblur/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grayforge.app/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://grayforge.app/ko/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://grayforge.app/ja/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://grayforge.app/zh/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://grayforge.app/es/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://grayforge.app/pt/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://grayforge.app/fr/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://grayforge.app/de/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://grayforge.app/hi/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://grayforge.app/ar/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://grayforge.app/th/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grayforge.app/zapblur/" />
+  </url>
+  <url>
+    <loc>https://grayforge.app/th/zapblur/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grayforge.app/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://grayforge.app/ko/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://grayforge.app/ja/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://grayforge.app/zh/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://grayforge.app/es/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://grayforge.app/pt/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://grayforge.app/fr/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://grayforge.app/de/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://grayforge.app/hi/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://grayforge.app/ar/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://grayforge.app/th/zapblur/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://grayforge.app/zapblur/" />
   </url>
   <!-- dashlog-faq:start -->
