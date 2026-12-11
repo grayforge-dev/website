@@ -25,7 +25,8 @@ find . -name "*.html" -not -path "./.git/*" -not -path "./.claude/*" -not -path 
 
 - `sitemap.xml`: URL 추가. 번역본이 있으면 언어별 `<loc>`마다 `xhtml:link` alternates(en/ja/de/x-default 등)를 같이 넣는다.
 - `llms.txt`: 해당 제품 섹션이나 Guides 섹션에 링크와 한 줄 설명.
-- `.github/workflows/indexnow.yml`: `urlList`에 URL 추가.
+- IndexNow: 따로 손대지 않는다. 배포 때 워크플로가 `sitemap.xml`의 모든 URL을 자동으로 보낸다.
+- 푸시 전에 `python3 scripts/check_seo.py`로 sitemap과 페이지 메타데이터를 검증한다(배포 워크플로도 같은 검사를 돌린다).
 - 블로그 글이면 `blog/index.html`(목록, JSON-LD `blogPost`·`ItemList`)과 제품 허브 `blog/<제품>/index.html`에도 추가한다.
 
 ## 다국어 페이지 규칙

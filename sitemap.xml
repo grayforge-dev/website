@@ -3477,7 +3477,7 @@
   </url>
   <url>
     <loc>https://grayforge.app/blog/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://grayforge.app/blog/" />
@@ -3492,7 +3492,7 @@
   </url>
   <url>
     <loc>https://grayforge.app/ko/blog/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://grayforge.app/blog/" />
@@ -3507,7 +3507,7 @@
   </url>
   <url>
     <loc>https://grayforge.app/ja/blog/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://grayforge.app/blog/" />
@@ -3522,7 +3522,7 @@
   </url>
   <url>
     <loc>https://grayforge.app/zh/blog/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://grayforge.app/blog/" />
@@ -3537,7 +3537,7 @@
   </url>
   <url>
     <loc>https://grayforge.app/es/blog/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://grayforge.app/blog/" />
@@ -3552,7 +3552,7 @@
   </url>
   <url>
     <loc>https://grayforge.app/pt/blog/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://grayforge.app/blog/" />
@@ -3567,7 +3567,7 @@
   </url>
   <url>
     <loc>https://grayforge.app/fr/blog/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://grayforge.app/blog/" />
@@ -3582,7 +3582,7 @@
   </url>
   <url>
     <loc>https://grayforge.app/de/blog/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://grayforge.app/blog/" />
@@ -5039,5 +5039,245 @@
     <loc>https://grayforge.app/vocalout/ffmpeg.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
+  </url>
+  <url>
+    <loc>https://grayforge.app/blog/zapblur/face-blur-apps-compared/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grayforge.app/blog/zapblur/face-blur-apps-compared/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://grayforge.app/ko/blog/zapblur/face-blur-apps-compared/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://grayforge.app/ja/blog/zapblur/face-blur-apps-compared/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://grayforge.app/zh/blog/zapblur/face-blur-apps-compared/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://grayforge.app/es/blog/zapblur/face-blur-apps-compared/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://grayforge.app/pt/blog/zapblur/face-blur-apps-compared/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://grayforge.app/fr/blog/zapblur/face-blur-apps-compared/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://grayforge.app/de/blog/zapblur/face-blur-apps-compared/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grayforge.app/blog/zapblur/face-blur-apps-compared/" />
+  </url>
+  <url>
+    <loc>https://grayforge.app/ko/blog/zapblur/face-blur-apps-compared/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grayforge.app/blog/zapblur/face-blur-apps-compared/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://grayforge.app/ko/blog/zapblur/face-blur-apps-compared/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://grayforge.app/ja/blog/zapblur/face-blur-apps-compared/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://grayforge.app/zh/blog/zapblur/face-blur-apps-compared/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://grayforge.app/es/blog/zapblur/face-blur-apps-compared/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://grayforge.app/pt/blog/zapblur/face-blur-apps-compared/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://grayforge.app/fr/blog/zapblur/face-blur-apps-compared/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://grayforge.app/de/blog/zapblur/face-blur-apps-compared/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grayforge.app/blog/zapblur/face-blur-apps-compared/" />
+  </url>
+  <url>
+    <loc>https://grayforge.app/ja/blog/zapblur/face-blur-apps-compared/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grayforge.app/blog/zapblur/face-blur-apps-compared/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://grayforge.app/ko/blog/zapblur/face-blur-apps-compared/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://grayforge.app/ja/blog/zapblur/face-blur-apps-compared/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://grayforge.app/zh/blog/zapblur/face-blur-apps-compared/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://grayforge.app/es/blog/zapblur/face-blur-apps-compared/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://grayforge.app/pt/blog/zapblur/face-blur-apps-compared/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://grayforge.app/fr/blog/zapblur/face-blur-apps-compared/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://grayforge.app/de/blog/zapblur/face-blur-apps-compared/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grayforge.app/blog/zapblur/face-blur-apps-compared/" />
+  </url>
+  <url>
+    <loc>https://grayforge.app/zh/blog/zapblur/face-blur-apps-compared/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grayforge.app/blog/zapblur/face-blur-apps-compared/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://grayforge.app/ko/blog/zapblur/face-blur-apps-compared/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://grayforge.app/ja/blog/zapblur/face-blur-apps-compared/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://grayforge.app/zh/blog/zapblur/face-blur-apps-compared/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://grayforge.app/es/blog/zapblur/face-blur-apps-compared/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://grayforge.app/pt/blog/zapblur/face-blur-apps-compared/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://grayforge.app/fr/blog/zapblur/face-blur-apps-compared/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://grayforge.app/de/blog/zapblur/face-blur-apps-compared/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grayforge.app/blog/zapblur/face-blur-apps-compared/" />
+  </url>
+  <url>
+    <loc>https://grayforge.app/es/blog/zapblur/face-blur-apps-compared/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grayforge.app/blog/zapblur/face-blur-apps-compared/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://grayforge.app/ko/blog/zapblur/face-blur-apps-compared/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://grayforge.app/ja/blog/zapblur/face-blur-apps-compared/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://grayforge.app/zh/blog/zapblur/face-blur-apps-compared/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://grayforge.app/es/blog/zapblur/face-blur-apps-compared/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://grayforge.app/pt/blog/zapblur/face-blur-apps-compared/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://grayforge.app/fr/blog/zapblur/face-blur-apps-compared/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://grayforge.app/de/blog/zapblur/face-blur-apps-compared/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grayforge.app/blog/zapblur/face-blur-apps-compared/" />
+  </url>
+  <url>
+    <loc>https://grayforge.app/pt/blog/zapblur/face-blur-apps-compared/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grayforge.app/blog/zapblur/face-blur-apps-compared/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://grayforge.app/ko/blog/zapblur/face-blur-apps-compared/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://grayforge.app/ja/blog/zapblur/face-blur-apps-compared/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://grayforge.app/zh/blog/zapblur/face-blur-apps-compared/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://grayforge.app/es/blog/zapblur/face-blur-apps-compared/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://grayforge.app/pt/blog/zapblur/face-blur-apps-compared/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://grayforge.app/fr/blog/zapblur/face-blur-apps-compared/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://grayforge.app/de/blog/zapblur/face-blur-apps-compared/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grayforge.app/blog/zapblur/face-blur-apps-compared/" />
+  </url>
+  <url>
+    <loc>https://grayforge.app/fr/blog/zapblur/face-blur-apps-compared/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grayforge.app/blog/zapblur/face-blur-apps-compared/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://grayforge.app/ko/blog/zapblur/face-blur-apps-compared/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://grayforge.app/ja/blog/zapblur/face-blur-apps-compared/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://grayforge.app/zh/blog/zapblur/face-blur-apps-compared/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://grayforge.app/es/blog/zapblur/face-blur-apps-compared/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://grayforge.app/pt/blog/zapblur/face-blur-apps-compared/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://grayforge.app/fr/blog/zapblur/face-blur-apps-compared/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://grayforge.app/de/blog/zapblur/face-blur-apps-compared/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grayforge.app/blog/zapblur/face-blur-apps-compared/" />
+  </url>
+  <url>
+    <loc>https://grayforge.app/de/blog/zapblur/face-blur-apps-compared/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grayforge.app/blog/zapblur/face-blur-apps-compared/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://grayforge.app/ko/blog/zapblur/face-blur-apps-compared/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://grayforge.app/ja/blog/zapblur/face-blur-apps-compared/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://grayforge.app/zh/blog/zapblur/face-blur-apps-compared/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://grayforge.app/es/blog/zapblur/face-blur-apps-compared/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://grayforge.app/pt/blog/zapblur/face-blur-apps-compared/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://grayforge.app/fr/blog/zapblur/face-blur-apps-compared/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://grayforge.app/de/blog/zapblur/face-blur-apps-compared/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grayforge.app/blog/zapblur/face-blur-apps-compared/" />
+  </url>
+  <url>
+    <loc>https://grayforge.app/blog/zapblur/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grayforge.app/blog/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://grayforge.app/ko/blog/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://grayforge.app/ja/blog/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://grayforge.app/zh/blog/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://grayforge.app/es/blog/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://grayforge.app/pt/blog/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://grayforge.app/fr/blog/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://grayforge.app/de/blog/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grayforge.app/blog/zapblur/" />
+  </url>
+  <url>
+    <loc>https://grayforge.app/ko/blog/zapblur/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grayforge.app/blog/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://grayforge.app/ko/blog/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://grayforge.app/ja/blog/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://grayforge.app/zh/blog/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://grayforge.app/es/blog/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://grayforge.app/pt/blog/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://grayforge.app/fr/blog/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://grayforge.app/de/blog/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grayforge.app/blog/zapblur/" />
+  </url>
+  <url>
+    <loc>https://grayforge.app/ja/blog/zapblur/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grayforge.app/blog/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://grayforge.app/ko/blog/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://grayforge.app/ja/blog/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://grayforge.app/zh/blog/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://grayforge.app/es/blog/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://grayforge.app/pt/blog/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://grayforge.app/fr/blog/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://grayforge.app/de/blog/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grayforge.app/blog/zapblur/" />
+  </url>
+  <url>
+    <loc>https://grayforge.app/zh/blog/zapblur/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grayforge.app/blog/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://grayforge.app/ko/blog/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://grayforge.app/ja/blog/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://grayforge.app/zh/blog/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://grayforge.app/es/blog/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://grayforge.app/pt/blog/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://grayforge.app/fr/blog/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://grayforge.app/de/blog/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grayforge.app/blog/zapblur/" />
+  </url>
+  <url>
+    <loc>https://grayforge.app/es/blog/zapblur/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grayforge.app/blog/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://grayforge.app/ko/blog/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://grayforge.app/ja/blog/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://grayforge.app/zh/blog/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://grayforge.app/es/blog/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://grayforge.app/pt/blog/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://grayforge.app/fr/blog/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://grayforge.app/de/blog/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grayforge.app/blog/zapblur/" />
+  </url>
+  <url>
+    <loc>https://grayforge.app/pt/blog/zapblur/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grayforge.app/blog/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://grayforge.app/ko/blog/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://grayforge.app/ja/blog/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://grayforge.app/zh/blog/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://grayforge.app/es/blog/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://grayforge.app/pt/blog/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://grayforge.app/fr/blog/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://grayforge.app/de/blog/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grayforge.app/blog/zapblur/" />
+  </url>
+  <url>
+    <loc>https://grayforge.app/fr/blog/zapblur/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grayforge.app/blog/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://grayforge.app/ko/blog/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://grayforge.app/ja/blog/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://grayforge.app/zh/blog/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://grayforge.app/es/blog/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://grayforge.app/pt/blog/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://grayforge.app/fr/blog/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://grayforge.app/de/blog/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grayforge.app/blog/zapblur/" />
+  </url>
+  <url>
+    <loc>https://grayforge.app/de/blog/zapblur/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grayforge.app/blog/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://grayforge.app/ko/blog/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://grayforge.app/ja/blog/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://grayforge.app/zh/blog/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://grayforge.app/es/blog/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://grayforge.app/pt/blog/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://grayforge.app/fr/blog/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://grayforge.app/de/blog/zapblur/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grayforge.app/blog/zapblur/" />
   </url>
 </urlset>
