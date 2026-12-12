@@ -1,0 +1,937 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- Primary SEO -->
+  <title>Auto-Record Drives with iPhone Shortcuts and CarPlay or Bluetooth | GrayForge</title>
+  <meta name="description" content="You rarely know which road you’ll want to find again. Here’s how two iPhone Shortcuts automations log drives in DashLog, and why it waits about 12 seconds to stop." />
+  <meta name="keywords" content="iPhone Shortcuts automation, CarPlay automation, Bluetooth automation, auto start drive log, automatic drive tracker iPhone, Start Drive Log, DashLog Shortcuts, record drives automatically" />
+  <meta name="author" content="GrayForge" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="theme-color" content="#ECEDEA" />
+  <link rel="canonical" href="https://grayforge.app/blog/dashlog/iphone-shortcuts-auto-record/" />
+  <link rel="alternate" hreflang="en" href="https://grayforge.app/blog/dashlog/iphone-shortcuts-auto-record/" />
+  <link rel="alternate" hreflang="ko" href="https://grayforge.app/ko/blog/dashlog/iphone-shortcuts-auto-record/" />
+  <link rel="alternate" hreflang="ja" href="https://grayforge.app/ja/blog/dashlog/iphone-shortcuts-auto-record/" />
+  <link rel="alternate" hreflang="zh" href="https://grayforge.app/zh/blog/dashlog/iphone-shortcuts-auto-record/" />
+  <link rel="alternate" hreflang="es" href="https://grayforge.app/es/blog/dashlog/iphone-shortcuts-auto-record/" />
+  <link rel="alternate" hreflang="pt" href="https://grayforge.app/pt/blog/dashlog/iphone-shortcuts-auto-record/" />
+  <link rel="alternate" hreflang="fr" href="https://grayforge.app/fr/blog/dashlog/iphone-shortcuts-auto-record/" />
+  <link rel="alternate" hreflang="de" href="https://grayforge.app/de/blog/dashlog/iphone-shortcuts-auto-record/" />
+  <link rel="alternate" hreflang="x-default" href="https://grayforge.app/blog/dashlog/iphone-shortcuts-auto-record/" />
+
+  <!-- Inline SVG favicon: graphite square with an ember spark -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;utf8,&lt;svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'&gt;&lt;rect width='64' height='64' rx='12' fill='%2316181A'/&gt;&lt;path d='M32 14 L38 32 L32 27 L26 32 Z' fill='%23D9531E'/&gt;&lt;circle cx='32' cy='42' r='6' fill='%23E8743F'/&gt;&lt;/svg&gt;" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="GrayForge" />
+  <meta property="og:url" content="https://grayforge.app/blog/dashlog/iphone-shortcuts-auto-record/" />
+  <meta property="og:title" content="I let my iPhone press Start for every drive" />
+  <meta property="og:description" content="You rarely know which road you’ll want to find again. Here’s how two iPhone Shortcuts automations log drives in DashLog, and why it waits about 12 seconds to stop." />
+  <meta property="og:image" content="https://grayforge.app/dashlog/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="ko_KR" />
+  <meta property="og:locale:alternate" content="ja_JP" />
+  <meta property="og:locale:alternate" content="zh_CN" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="pt_BR" />
+  <meta property="og:locale:alternate" content="fr_FR" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="article:published_time" content="2026-12-11" />
+  <meta property="article:modified_time" content="2026-12-12" />
+  <meta property="article:author" content="GrayForge" />
+  <meta property="article:section" content="DashLog Guide" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="I let my iPhone press Start for every drive" />
+  <meta name="twitter:description" content="You rarely know which road you’ll want to find again. Here’s how two iPhone Shortcuts automations log drives in DashLog, and why it waits about 12 seconds to stop." />
+  <meta name="twitter:image" content="https://grayforge.app/dashlog/og-image.png" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "@id": "https://grayforge.app/blog/dashlog/iphone-shortcuts-auto-record/#article",
+        "headline": "I let my iPhone press Start for every drive",
+        "alternativeHeadline": "How to Auto-Record Every Drive with iPhone Shortcuts and Your Car's Bluetooth or CarPlay",
+        "description": "You rarely know which road you’ll want to find again. Here’s how two iPhone Shortcuts automations log drives in DashLog, and why it waits about 12 seconds to stop.",
+        "inLanguage": "en",
+        "datePublished": "2026-12-11",
+        "dateModified": "2026-12-12",
+        "wordCount": 1573,
+        "articleSection": "DashLog Guide",
+        "keywords": "iPhone Shortcuts automation, CarPlay automation, Bluetooth automation, auto start drive log, Start Drive Log, Stop Drive Log, DashLog",
+        "mainEntityOfPage": "https://grayforge.app/blog/dashlog/iphone-shortcuts-auto-record/",
+        "author": {"@type": "Organization", "@id": "https://grayforge.app/#organization", "name": "GrayForge", "url": "https://grayforge.app/"},
+        "publisher": {"@type": "Organization", "@id": "https://grayforge.app/#organization", "name": "GrayForge", "url": "https://grayforge.app/", "logo": {"@type": "ImageObject", "url": "https://grayforge.app/assets/grayforge-logo-512.png", "width": 512, "height": 512}},
+        "about": {"@id": "https://grayforge.app/dashlog/#app"},
+        "image": [
+          "https://grayforge.app/dashlog/og-image.png",
+          "https://grayforge.app/dashlog/assets/screenshots/ios-shortcuts/08-automation-list.webp"
+        ],
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [".route-summary", ".answer-card"]
+        },
+        "citation": [
+          "https://grayforge.app/dashlog/",
+          "https://grayforge.app/dashlog/faq/",
+          "https://apps.apple.com/app/id6769706684"
+        ]
+      },
+      {
+        "@type": "HowTo",
+        "@id": "https://grayforge.app/blog/dashlog/iphone-shortcuts-auto-record/#howto",
+        "name": "Make DashLog record drives automatically with iPhone Shortcuts",
+        "description": "Create two Shortcuts automations on iPhone: one runs DashLog's Start Drive Log when the car's Bluetooth connects, one runs Stop Drive Log when it disconnects.",
+        "inLanguage": "en",
+        "totalTime": "PT3M",
+        "tool": [
+          {"@type": "HowToTool", "name": "iPhone with the Shortcuts app"},
+          {"@type": "HowToTool", "name": "DashLog for iPhone"}
+        ],
+        "step": [
+          {"@type": "HowToStep", "position": 1, "name": "Open Shortcuts › Automation", "text": "Open the Shortcuts app, tap Automation, then tap the + button.", "image": "https://grayforge.app/dashlog/assets/screenshots/ios-shortcuts/01-library.webp"},
+          {"@type": "HowToStep", "position": 2, "name": "Add a trigger", "text": "In the new shortcut, tap Edit if asked to describe a shortcut, then tap the Automation chip in the action sheet.", "image": "https://grayforge.app/dashlog/assets/screenshots/ios-shortcuts/02-add-trigger.webp"},
+          {"@type": "HowToStep", "position": 3, "name": "Choose Bluetooth", "text": "Under Connectivity, tap Bluetooth.", "image": "https://grayforge.app/dashlog/assets/screenshots/ios-shortcuts/03-bluetooth-trigger.webp"},
+          {"@type": "HowToStep", "position": 4, "name": "Pick your car", "text": "Tap Any Device and select your car, keep Connected, and leave Confirm Before Run off.", "image": "https://grayforge.app/dashlog/assets/screenshots/ios-shortcuts/04-pick-car.webp"},
+          {"@type": "HowToStep", "position": 5, "name": "Add Start Drive Log", "text": "Tap DashLog in the app list, then Start Drive Log. Go back; the automation saves itself.", "image": "https://grayforge.app/dashlog/assets/screenshots/ios-shortcuts/05-dashlog-actions.webp"},
+          {"@type": "HowToStep", "position": 6, "name": "Make the stop automation", "text": "Repeat the first four steps with the same car, then change Connected to Disconnected.", "image": "https://grayforge.app/dashlog/assets/screenshots/ios-shortcuts/06-disconnected.webp"},
+          {"@type": "HowToStep", "position": 7, "name": "Add Stop Drive Log", "text": "Add DashLog's Stop Drive Log action and go back.", "image": "https://grayforge.app/dashlog/assets/screenshots/ios-shortcuts/07-stop-drive-log.webp"},
+          {"@type": "HowToStep", "position": 8, "name": "Check both automations", "text": "The Automation list shows both automations, switched on.", "image": "https://grayforge.app/dashlog/assets/screenshots/ios-shortcuts/08-automation-list.webp"},
+          {"@type": "HowToStep", "position": 9, "name": "Set location access to Always", "text": "In DashLog, open Settings › Automation › Auto-record setup guide and make sure location access is set to Always.", "image": "https://grayforge.app/dashlog/assets/screenshots/ios-shortcuts/09-location-always.webp"},
+          {"@type": "HowToStep", "position": 10, "name": "Filter out non-drives", "text": "Under Settings › Automation, set Skip short auto drives and Minimum drive distance if you want short automatic drives left out.", "image": "https://grayforge.app/dashlog/assets/screenshots/ios-shortcuts/10-short-drive-filters.webp"}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://grayforge.app/blog/dashlog/iphone-shortcuts-auto-record/#breadcrumbs",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "GrayForge", "item": "https://grayforge.app/"},
+          {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://grayforge.app/blog/"},
+          {"@type": "ListItem", "position": 3, "name": "DashLog", "item": "https://grayforge.app/blog/dashlog/"},
+          {"@type": "ListItem", "position": 4, "name": "Auto-record with iPhone Shortcuts", "item": "https://grayforge.app/blog/dashlog/iphone-shortcuts-auto-record/"}
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://grayforge.app/blog/dashlog/iphone-shortcuts-auto-record/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does DashLog have to be open for the automation to work?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Start Drive Log and Stop Drive Log run in the background without opening the app. Location access for DashLog has to be set to Always, because GPS is only recorded in the background with that setting."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I use CarPlay instead of Bluetooth?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, if your iPhone offers a CarPlay trigger in the automation list. The steps are the same: CarPlay connects for the start automation, disconnects for the stop automation."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "I drive more than one car. Do I need more automations?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Not necessarily. The device list in the Bluetooth trigger lets you tick several devices, so one start and one stop automation can cover every car. A separate pair per car also works."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "When does recording stop after I turn the car off?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "About 12 seconds after the connection drops. If it reconnects in that time, the same drive continues. If the car is still moving, the drive ends once it stops."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I turn automatic recording off?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In Shortcuts › Automation, switch both automations off, or delete them. You can still start and stop drives by hand in DashLog."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=optional" rel="stylesheet" />
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --paper:   #ECEDEA;
+      --paper-2: #E4E5E1;
+      --panel:   #F4F4F2;
+      --ink:     #16181A;
+      --ink-2:   #393D40;
+      --muted:   #6C7176;
+      --line:    #CDCFCA;
+      --line-2:  #BCBEB8;
+      --ember:   #D9531E;
+      --ember-d: #B5400F;
+
+      --serif: 'Fraunces', Georgia, 'Times New Roman', serif;
+      --sans:  'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif;
+      --wrap:  1120px;
+      --read:  720px;
+    }
+
+    html { scroll-behavior: smooth; scroll-padding-top: 70px; }
+    body {
+      font-family: var(--sans);
+      background: var(--paper);
+      color: var(--ink);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      overflow-wrap: break-word;
+      overflow-x: hidden;
+    }
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; display: block; }
+    ::selection { background: var(--ink); color: var(--paper); }
+
+    .wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 32px; }
+    .read { max-width: var(--read); margin-left: auto; margin-right: auto; }
+
+    .label {
+      font-size: 0.72rem; font-weight: 600;
+      letter-spacing: 0.18em; text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    /* ===== TOP BAR ===== */
+    header.site {
+      position: sticky; top: 0; z-index: 50;
+      background: color-mix(in srgb, var(--paper) 88%, transparent);
+      backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--line);
+    }
+    .bar { display: flex; align-items: center; justify-content: space-between; height: 66px; }
+    .wordmark { display: flex; align-items: center; gap: 10px; font-weight: 600; }
+    .wordmark .mark { width: 24px; height: 24px; }
+    .wordmark .name { font-family: var(--serif); font-size: 1.3rem; font-weight: 600; letter-spacing: -0.01em; }
+    .wordmark .sub { font-family: var(--serif); font-size: 1.3rem; font-weight: 400; font-style: italic; color: var(--muted); }
+    .topnav { display: flex; gap: 30px; }
+    .topnav a {
+      font-size: 0.82rem; font-weight: 500; color: var(--ink-2);
+      letter-spacing: 0.02em; position: relative; padding: 4px 0;
+    }
+    .topnav a::after {
+      content: ''; position: absolute; left: 0; bottom: 0; width: 0; height: 1px;
+      background: var(--ink); transition: width 0.25s ease;
+    }
+    .topnav a:hover::after { width: 100%; }
+
+    /* ===== BREADCRUMB ===== */
+    .crumbs { padding-top: 34px; font-size: 0.8rem; color: var(--muted); display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    .crumbs a { border-bottom: 1px solid transparent; transition: border-color 0.2s, color 0.2s; }
+    .crumbs a:hover { color: var(--ink); border-color: var(--line-2); }
+    .crumbs .sep { color: var(--line-2); }
+    .crumbs .here { color: var(--ink-2); }
+
+    /* ===== HERO ===== */
+    .hero { padding: 26px 0 60px; border-bottom: 1px solid var(--line); }
+    .kicker { display: inline-flex; align-items: center; gap: 9px; margin-bottom: 22px; }
+    .kicker .tick { width: 6px; height: 6px; border-radius: 50%; background: var(--ember); }
+    h1 {
+      font-family: var(--serif); font-weight: 500;
+      font-size: clamp(2.1rem, 5vw, 3.9rem);
+      line-height: 1.06; letter-spacing: -0.025em;
+      max-width: 25ch; margin-bottom: 28px; text-wrap: balance;
+      font-optical-sizing: auto;
+    }
+    h1 .spark { color: var(--ember); }
+    .lede {
+      max-width: 60ch;
+      font-size: clamp(1.08rem, 1.7vw, 1.32rem);
+      color: var(--ink-2); line-height: 1.62;
+    }
+    .route-summary { margin-top: 18px; max-width: 68ch; font-size: 1.05rem; color: var(--ink-2); }
+    .skip { display: inline-block; margin-top: 18px; color: var(--ember-d); text-decoration: underline; text-underline-offset: 4px; }
+    :lang(ko):is(h1, h2, h3, p) { word-break: keep-all; }
+    :is(h1, h2):is(:lang(ja), :lang(zh), :lang(ko)) { line-height: 1.25; max-width: 15em; }
+    .metabar {
+      margin-top: 34px; display: flex; flex-wrap: wrap; gap: 10px 26px;
+      align-items: center; font-size: 0.82rem; color: var(--muted);
+    }
+    .metabar .m { display: inline-flex; align-items: center; gap: 8px; }
+    .metabar .dot { width: 4px; height: 4px; border-radius: 50%; background: var(--line-2); }
+
+    /* ===== ANSWER CARD ===== */
+    .answer-card {
+      margin-top: 40px; max-width: 68ch;
+      display: grid; grid-template-columns: auto 1fr; gap: 22px;
+      padding: 26px 28px;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-left: 3px solid var(--ember);
+      border-radius: 4px;
+    }
+    .answer-card .q { font-family: var(--serif); font-size: 1.7rem; color: var(--ember); line-height: 1; }
+    .answer-card .short { font-size: 0.72rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); margin-bottom: 8px; }
+    .answer-card p { margin: 0; font-size: 1.02rem; color: var(--ink-2); line-height: 1.65; }
+    .answer-card strong { color: var(--ink); font-weight: 600; }
+
+    /* ===== TOC ===== */
+    .toc { padding: 44px 0; border-bottom: 1px solid var(--line); }
+    .toc .toc-inner { display: grid; grid-template-columns: 200px 1fr; gap: 40px; }
+    .toc .label { display: block; }
+    .toc .aside-note { margin-top: 10px; font-size: 0.9rem; color: var(--muted); max-width: 22ch; }
+    .toc ol { list-style: none; counter-reset: toc; display: grid; gap: 2px; }
+    .toc li { counter-increment: toc; }
+    .toc li a {
+      display: flex; align-items: baseline; gap: 16px;
+      padding: 12px 0; border-top: 1px solid var(--line);
+      transition: color 0.2s;
+    }
+    .toc li:first-child a { border-top: none; }
+    .toc li a::before {
+      content: counter(toc, decimal-leading-zero);
+      font-family: var(--serif); font-size: 0.9rem; color: var(--ember); min-width: 24px;
+    }
+    .toc li a .t { font-family: var(--serif); font-size: 1.15rem; font-weight: 500; }
+    .toc li a:hover .t { color: var(--ember); }
+
+    /* ===== ARTICLE ===== */
+    article { padding: 12px 0 24px; }
+    article section { padding: 56px 0; border-bottom: 1px solid var(--line); }
+    article section:last-child { border-bottom: none; }
+    h2 {
+      font-family: var(--serif); font-weight: 500;
+      font-size: clamp(1.7rem, 3.4vw, 2.6rem);
+      line-height: 1.12; letter-spacing: -0.02em;
+      margin-bottom: 22px; max-width: 24ch;
+    }
+    h3 { font-family: var(--serif); font-weight: 600; font-size: 1.3rem; letter-spacing: -0.01em; margin: 30px 0 10px; }
+    article p { font-size: 1.05rem; color: var(--ink-2); margin-bottom: 18px; max-width: 68ch; }
+    article a.inline { color: var(--ember-d); border-bottom: 1px solid color-mix(in srgb, var(--ember) 40%, transparent); transition: border-color 0.2s; }
+    article a.inline:hover { border-bottom-color: var(--ember); }
+    article ul { list-style: none; margin: 20px 0; max-width: 66ch; }
+    article ul li {
+      position: relative; padding-left: 24px; margin: 11px 0;
+      font-size: 1.03rem; color: var(--ink-2);
+    }
+    article ul li::before {
+      content: ''; position: absolute; left: 2px; top: 0.72em;
+      width: 6px; height: 6px; border-radius: 50%; background: var(--ember);
+    }
+    article ul li strong { color: var(--ink); font-weight: 600; }
+
+    /* ===== COMPARE ===== */
+    .compare { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 30px; }
+    .compare-card {
+      padding: 26px; border: 1px solid var(--line); border-radius: 6px;
+      background: var(--panel);
+    }
+    .compare-card.good { border-color: var(--line-2); box-shadow: inset 3px 0 0 var(--ember); }
+    .compare-card .tag {
+      font-size: 0.7rem; letter-spacing: 0.14em; text-transform: uppercase;
+      color: var(--muted); margin-bottom: 12px;
+    }
+    .compare-card.good .tag { color: var(--ember-d); }
+    .compare-card h4 { font-family: var(--serif); font-weight: 500; font-size: 1.35rem; margin-bottom: 10px; letter-spacing: -0.01em; }
+    .compare-card p { font-size: 0.98rem; color: var(--ink-2); margin: 0; max-width: none; }
+
+    /* ===== WALKTHROUGH with phone screenshots ===== */
+    .walk { margin-top: 34px; display: flex; flex-direction: column; }
+    .wstep {
+      display: flex; align-items: center; gap: 56px;
+      padding: 48px 0; border-top: 1px solid var(--line);
+    }
+    .wstep:first-child { border-top: none; padding-top: 12px; }
+    .wstep:nth-child(even) { flex-direction: row-reverse; }
+    .wtext { flex: 1 1 320px; }
+    .wtext .num {
+      font-family: var(--serif); font-size: 0.85rem; font-weight: 500;
+      letter-spacing: 0.16em; text-transform: uppercase; color: var(--ember-d);
+      margin-bottom: 12px; display: flex; align-items: center; gap: 10px;
+    }
+    .wtext .num::after { content: ''; flex: 1; height: 1px; background: var(--line); max-width: 60px; }
+    .wtext h3 { margin-top: 0; font-size: 1.55rem; font-weight: 500; }
+    .wtext p { margin-bottom: 0; font-size: 1.03rem; }
+    .wshot { flex: 0 0 218px; display: flex; justify-content: center; }
+
+    /* graphite phone frame — cropped to the content area so the screens don't
+       leave big empty space next to the text */
+    .phone {
+      width: 100%; max-width: 218px;
+      background: var(--ink);
+      padding: 8px;
+      border-radius: 34px;
+      box-shadow: 0 30px 60px -24px rgba(22,24,26,0.55), 0 2px 0 rgba(255,255,255,0.04) inset, 0 0 0 1px rgba(22,24,26,0.5);
+    }
+    .phone .screen { border-radius: 27px; overflow: hidden; background: #F4EDE2; aspect-ratio: 100 / 150; }
+    .phone .screen img { width: 100%; height: 100%; object-fit: cover; object-position: top center; display: block; }
+    .phone .screen.center img { object-position: center; }
+
+    /* ===== PRODUCT CARD ===== */
+    .product {
+      margin-top: 40px; display: grid; grid-template-columns: 64px 1fr; gap: 22px;
+      align-items: start; padding: 28px; border: 1px solid var(--line);
+      border-radius: 8px; background: var(--panel);
+    }
+    .product .icon { width: 64px; height: 64px; border-radius: 15px; overflow: hidden; border: 1px solid var(--line); box-shadow: 0 2px 6px rgba(22,24,26,0.12); }
+    .product h3 { margin: 0 0 8px; font-size: 1.4rem; }
+    .product p { font-size: 0.98rem; margin-bottom: 0; max-width: 60ch; }
+    .actions { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 10px; }
+    .actions a {
+      font-size: 0.82rem; font-weight: 500; color: var(--ink-2);
+      border: 1px solid var(--line-2); border-radius: 100px; padding: 8px 15px;
+      transition: color 0.2s, border-color 0.2s, background 0.2s;
+    }
+    .actions a:hover { color: var(--paper); background: var(--ink); border-color: var(--ink); }
+    .actions a.primary { color: var(--paper); background: var(--ember); border-color: var(--ember); }
+    .actions a.primary:hover { background: var(--ember-d); border-color: var(--ember-d); }
+
+    /* ===== CALLOUT ===== */
+    .callout {
+      margin: 30px 0 0; padding: 24px 28px;
+      background: var(--panel); border: 1px solid var(--line);
+      border-left: 3px solid var(--ember); border-radius: 4px;
+    }
+    .callout .label { display: block; margin-bottom: 8px; }
+    .callout p { margin: 0; font-size: 1.02rem; color: var(--ink-2); max-width: none; }
+
+    /* ===== SOURCES ===== */
+    .sources { margin-top: 26px; display: flex; flex-direction: column; }
+    .source {
+      display: grid; grid-template-columns: 30px 1fr auto; gap: 20px; align-items: center;
+      padding: 20px 12px; border-top: 1px solid var(--line); margin: 0 -12px;
+      transition: background 0.2s;
+    }
+    .source:first-child { border-top: none; }
+    .source:hover { background: var(--panel); }
+    .source .n { font-family: var(--serif); font-size: 0.95rem; color: var(--muted); }
+    .source b { font-family: var(--serif); font-weight: 500; font-size: 1.1rem; display: block; }
+    .source span { display: block; color: var(--muted); font-size: 0.88rem; margin-top: 2px; }
+    .source .go { color: var(--ember); font-family: var(--serif); font-size: 1rem; white-space: nowrap; }
+    .source:hover .go { color: var(--ember-d); }
+
+    /* ===== FAQ ===== */
+    .faq-list { margin-top: 26px; }
+    .faq-list details {
+      border-top: 1px solid var(--line); padding: 6px 0;
+    }
+    .faq-list details[open] { padding-bottom: 8px; }
+    .faq-list summary {
+      cursor: pointer; list-style: none; padding: 18px 40px 18px 0; position: relative;
+      font-family: var(--serif); font-weight: 500; font-size: 1.2rem; color: var(--ink);
+    }
+    .faq-list summary::-webkit-details-marker { display: none; }
+    .faq-list summary::after {
+      content: '+'; position: absolute; right: 4px; top: 50%; transform: translateY(-50%);
+      font-family: var(--sans); font-size: 1.4rem; color: var(--ember); transition: transform 0.25s ease;
+    }
+    .faq-list details[open] summary::after { transform: translateY(-50%) rotate(45deg); }
+    .faq-list details p { margin: 0 0 14px; color: var(--ink-2); font-size: 1.02rem; max-width: 66ch; }
+
+    /* ===== END CTA ===== */
+    .endcta { padding: 72px 0 0; }
+    .endcta h2 { max-width: 20ch; }
+    .endcta .mailto {
+      display: inline-flex; align-items: center; gap: 10px;
+      font-family: var(--serif); font-size: 1.2rem; font-weight: 500;
+      border-bottom: 2px solid var(--ink); padding-bottom: 4px; margin-top: 6px;
+      transition: color 0.2s, border-color 0.2s;
+    }
+    .endcta .mailto:hover { color: var(--ember); border-color: var(--ember); }
+
+    /* ===== FOOTER ===== */
+    footer {
+      margin-top: 72px; border-top: 1px solid var(--line);
+      padding: 30px 0 48px; display: flex; align-items: center; justify-content: space-between;
+      flex-wrap: wrap; gap: 16px; font-size: 0.82rem; color: var(--muted);
+    }
+    footer .f-links { display: flex; gap: 22px; flex-wrap: wrap; }
+    footer .f-links a { transition: color 0.2s; }
+    footer .f-links a:hover { color: var(--ink); }
+
+    /* ===== REVEAL ===== */
+    .reveal { opacity: 0; transform: translateY(18px); transition: opacity 0.6s ease, transform 0.6s ease; }
+    .reveal.in { opacity: 1; transform: translateY(0); }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 900px) {
+      .toc .toc-inner { grid-template-columns: 1fr; gap: 20px; }
+    }
+    @media (max-width: 820px) {
+      .topnav { display: none; }
+      .wstep, .wstep:nth-child(even) { flex-direction: column; gap: 30px; align-items: flex-start; padding: 40px 0; }
+      .wshot { align-self: center; }
+    }
+    @media (max-width: 620px) {
+      .wrap { padding: 0 22px; }
+      .answer-card { grid-template-columns: 1fr; gap: 14px; }
+      .compare { grid-template-columns: 1fr; }
+      .product { grid-template-columns: 1fr; }
+      .source { grid-template-columns: 24px 1fr; }
+      .source .go { grid-column: 2; justify-self: start; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== TOP BAR ===== -->
+  <header class="site">
+    <div class="wrap bar">
+      <a class="wordmark" href="../../../" aria-label="GrayForge home">
+        <svg class="mark" viewBox="0 0 64 64" aria-hidden="true">
+          <rect width="64" height="64" rx="12" fill="#16181A"/>
+          <path d="M32 14 L38 32 L32 27 L26 32 Z" fill="#D9531E"/>
+          <circle cx="32" cy="42" r="6" fill="#E8743F"/>
+        </svg>
+        <span class="name">GrayForge</span>
+        <span class="sub">Journal</span>
+      </a>
+      <nav class="topnav" aria-label="Primary">
+        <a href="../../">Blog</a>
+        <a href="../../../dashlog/">DashLog</a>
+        <a href="../../../noisyno/">NoisyNo</a>
+        <a href="#download">Download</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+      <div class="wrap">
+        <nav class="crumbs" aria-label="Breadcrumb">
+          <a href="../../../">GrayForge</a>
+          <span class="sep">/</span>
+          <a href="../../">Blog</a>
+          <span class="sep">/</span>
+          <a href="../">DashLog</a>
+          <span class="sep">/</span>
+          <span class="here">Auto-record with iPhone Shortcuts</span>
+        </nav>
+
+        <div class="kicker" style="margin-top:26px;">
+          <span class="tick"></span>
+          <span class="label">DashLog · iPhone Shortcuts</span>
+        </div>
+
+        <h1>I let my iPhone press Start for every drive<span class="spark">.</span></h1>
+
+        <p class="lede">“Did we turn before the bridge or after it?” You can picture the moment the sea came into view. You can’t picture the turn that got you there. Your camera roll is full of very nice photos of the sea.</p>
+        <p class="route-summary">To find that turn again, you can set up two automations in iPhone Shortcuts to log your route in DashLog. One starts recording when your iPhone connects to the car’s Bluetooth. The other tells DashLog to stop when it disconnects. Your routes stay on your iPhone, with no account or subscription required.</p>
+        <a class="skip" href="#before">Skip to the Shortcuts setup <span aria-hidden="true">↓</span></a>
+
+        <div class="metabar">
+          <span class="m">Published 2026.12.11</span>
+          <span class="dot"></span>
+          <span class="m">~6 min read</span>
+          <span class="dot"></span>
+          <span class="m">iOS 27 · DashLog 1.4.10</span>
+          <span class="dot"></span>
+          <span class="m" data-lang-links style="display:inline-block;max-width:100%;line-height:1.8;">Also in: <a href="../../../ko/blog/dashlog/iphone-shortcuts-auto-record/" hreflang="ko" lang="ko" style="text-decoration:underline;text-underline-offset:3px;">한국어</a> · <a href="../../../ja/blog/dashlog/iphone-shortcuts-auto-record/" hreflang="ja" lang="ja" style="text-decoration:underline;text-underline-offset:3px;">日本語</a> · <a href="../../../zh/blog/dashlog/iphone-shortcuts-auto-record/" hreflang="zh" lang="zh" style="text-decoration:underline;text-underline-offset:3px;">中文</a> · <a href="../../../es/blog/dashlog/iphone-shortcuts-auto-record/" hreflang="es" lang="es" style="text-decoration:underline;text-underline-offset:3px;">Español</a> · <a href="../../../pt/blog/dashlog/iphone-shortcuts-auto-record/" hreflang="pt" lang="pt" style="text-decoration:underline;text-underline-offset:3px;">Português</a> · <a href="../../../fr/blog/dashlog/iphone-shortcuts-auto-record/" hreflang="fr" lang="fr" style="text-decoration:underline;text-underline-offset:3px;">Français</a> · <a href="../../../de/blog/dashlog/iphone-shortcuts-auto-record/" hreflang="de" lang="de" style="text-decoration:underline;text-underline-offset:3px;">Deutsch</a></span>
+        </div>
+      </div>
+    </section>
+
+    <article>
+      <div class="wrap">
+        <section class="read">
+          <h2>The best detours are hard to plan</h2>
+          <p>If you’d set out to drive the coast, you might have remembered to tap Start. But what if you were just looking for somewhere to have lunch? By the time someone says, “Let’s come back here,” that turn is miles behind you.</p>
+          <p>As the person building DashLog, I kept coming back to the timing of that button. It asks you to decide which drives are worth remembering before you’ve taken them. I’d rather make that choice when I get home.</p>
+          <p>Picking a start was easy. The phone connects to the car before the first song plays. The harder question was how to tell when a drive was really over.</p>
+
+          <h2 style="margin-top:40px;">Why DashLog waits 12 seconds</h2>
+          <p>Say Bluetooth drops for five seconds and comes back. Your iPhone sees a disconnection and a new connection. From the driver’s seat, it’s still one stretch of road. Ending the log immediately would split that drive in two.</p>
+          <p>So when the stop request comes in, DashLog waits about 12 seconds. If the phone reconnects in that window, the same log continues. If it stays disconnected but the car is still moving, DashLog waits for the car to stop.</p>
+          <p>Then there’s the opposite problem. Move the car over one parking space and you’ve just logged a trip. You can decide how short is too short by time or distance. I’ll show you where on the last screen.</p>
+        </section>
+
+        <nav class="toc">
+          <div class="toc-inner">
+            <div>
+              <span class="label">In this guide</span>
+              <p class="aside-note">Park the car and follow along on your iPhone.</p>
+            </div>
+            <ol>
+              <li><a href="#before"><span class="t">Before you start</span></a></li>
+              <li><a href="#start"><span class="t">Automation 1: start when the car connects</span></a></li>
+              <li><a href="#stop"><span class="t">Automation 2: stop when it disconnects</span></a></li>
+              <li><a href="#dashlog"><span class="t">Finish in DashLog</span></a></li>
+              <li><a href="#next-drive"><span class="t">Finding that turn again</span></a></li>
+              <li><a href="#fix"><span class="t">If a drive didn't record</span></a></li>
+              <li><a href="#faq"><span class="t">Questions</span></a></li>
+            </ol>
+          </div>
+        </nav>
+
+        <!-- BEFORE -->
+        <section id="before" class="read reveal">
+          <h2>Before you start</h2>
+          <p>Install DashLog and pair your iPhone with the car’s Bluetooth so the car shows up in the device list. Then open Apple’s Shortcuts app.</p>
+          <div class="answer-card">
+            <div class="q" aria-hidden="true">↳</div>
+            <div>
+              <div class="short">The setup at a glance</div>
+              <p>
+                In the Shortcuts app, open <strong>Automation</strong> and add two automations with the
+                <strong>Bluetooth</strong> trigger: <strong>When [your car] is Connected → DashLog: Start Drive Log</strong>,
+                and <strong>When [your car] is Disconnected → DashLog: Stop Drive Log</strong>. Leave Confirm Before Run
+                off, and set DashLog's location access to <strong>Always</strong>.
+              </p>
+            </div>
+          </div>
+          <div class="callout">
+            <span class="label">About the screenshots</span>
+            <p>
+              They're from iOS 27 in English. On older iOS versions, Automation may be a tab at the bottom of the
+              Shortcuts app, and the trigger list may offer CarPlay as well as Bluetooth. Instead of a Confirm Before
+              Run switch there's a Run Immediately option, which you turn on. The DashLog actions are the same.
+            </p>
+          </div>
+        </section>
+
+        <!-- START AUTOMATION -->
+        <section id="start" class="reveal">
+          <div class="read">
+            <h2>Automation 1: start a drive when the car connects</h2>
+            <p>The one choice I’d pay attention to here is the device. You want a drive to start when you get in the car, not every time you put your headphones on.</p>
+          </div>
+
+          <div class="walk">
+
+            <div class="wstep" id="step-1">
+              <div class="wtext">
+                <div class="num">Step 01</div>
+                <h3>Open Shortcuts › Automation</h3>
+                <p>
+                  Open the <strong>Shortcuts</strong> app. In the Library list, tap <strong>Automation</strong>, then
+                  tap the <strong>+</strong> button at the bottom of the screen.
+                </p>
+              </div>
+              <div class="wshot">
+                <div class="phone">
+                  <div class="screen"><img src="../../../dashlog/assets/screenshots/ios-shortcuts/01-library.webp" alt="Shortcuts app Library list with Automation, and DashLog listed under Apps" loading="lazy" width="660" height="1435" /></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="wstep" id="step-2">
+              <div class="wtext">
+                <div class="num">Step 02</div>
+                <h3>Add a trigger</h3>
+                <p>
+                  A new shortcut opens. If it first asks you to <em>describe a shortcut</em>, tap <strong>Edit</strong>
+                  in the top-right corner to build it yourself. Then, in the sheet at the bottom, tap the
+                  <strong>Automation</strong> chip — that's where triggers live.
+                </p>
+              </div>
+              <div class="wshot">
+                <div class="phone">
+                  <div class="screen"><img src="../../../dashlog/assets/screenshots/ios-shortcuts/02-add-trigger.webp" alt="New shortcut editor with the Automation, Scripting and Controls chips in the bottom sheet" loading="lazy" width="660" height="1435" /></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="wstep" id="step-3">
+              <div class="wtext">
+                <div class="num">Step 03</div>
+                <h3>Choose Bluetooth</h3>
+                <p>
+                  Scroll to <strong>Connectivity</strong> and tap <strong>Bluetooth</strong>. Its example even says
+                  &ldquo;when this device connects to AirPods&rdquo; — we'll point it at the car instead. If your
+                  iPhone lists a <strong>CarPlay</strong> trigger, you can use that; the remaining steps are the same.
+                </p>
+              </div>
+              <div class="wshot">
+                <div class="phone">
+                  <div class="screen"><img src="../../../dashlog/assets/screenshots/ios-shortcuts/03-bluetooth-trigger.webp" alt="Automation triggers list with Airplane Mode, Wi-Fi, Bluetooth and Keyboard under Connectivity" loading="lazy" width="660" height="1435" /></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="wstep" id="step-4">
+              <div class="wtext">
+                <div class="num">Step 04</div>
+                <h3>Pick your car and keep &ldquo;Connected&rdquo;</h3>
+                <p>
+                  The trigger now reads <strong>When Any Device is Connected</strong>. Tap <strong>Any Device</strong>
+                  and select your car — tick more than one if you drive several cars. Leave <strong>Connected</strong>
+                  as it is. Keep <strong>Automation</strong> on and <strong>Confirm Before Run</strong> off, so it
+                  runs without asking you while you drive.
+                </p>
+              </div>
+              <div class="wshot">
+                <div class="phone">
+                  <div class="screen"><img src="../../../dashlog/assets/screenshots/ios-shortcuts/04-pick-car.webp" alt="Bluetooth trigger reading When Any Device is Connected, with Automation on and Confirm Before Run off" loading="lazy" width="660" height="1435" /></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="wstep" id="step-5">
+              <div class="wtext">
+                <div class="num">Step 05</div>
+                <h3>Add DashLog's Start Drive Log</h3>
+                <p>
+                  In the sheet at the bottom, scroll down to the app list and tap <strong>DashLog</strong> (or search
+                  for it). Choose <strong>Start Drive Log</strong>. Skip <em>End Drive</em>: it's there for the Lock
+                  Screen controls and doesn't start or stop anything from an automation. Then tap the back arrow — the
+                  automation saves itself.
+                </p>
+              </div>
+              <div class="wshot">
+                <div class="phone">
+                  <div class="screen"><img src="../../../dashlog/assets/screenshots/ios-shortcuts/05-dashlog-actions.webp" alt="DashLog actions in Shortcuts: End Drive, Start Drive Log and Stop Drive Log" loading="lazy" width="660" height="1435" /></div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="read">
+            <div class="callout">
+              <span class="label">Don't leave it on Any Device</span>
+              <p>
+                With Any Device, connecting AirPods or a Bluetooth speaker would start a drive too. Pick only the car.
+                If a few stray recordings slip through anyway, the filters in step 10 drop them.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- STOP AUTOMATION -->
+        <section id="stop" class="reveal">
+          <div class="read">
+            <h2>Automation 2: stop the drive when the car disconnects</h2>
+            <p>Automating the start still leaves you with a button to remember when you get home. Pick the same car again, this time for the moment it disconnects.</p>
+          </div>
+
+          <div class="walk">
+
+            <div class="wstep" id="step-6">
+              <div class="wtext">
+                <div class="num">Step 06</div>
+                <h3>Make a second one and switch to &ldquo;Disconnected&rdquo;</h3>
+                <p>
+                  Repeat steps 1 to 4: Automation, +, the Automation chip, Bluetooth, and the same car. Then tap
+                  <strong>Connected</strong> and change it to <strong>Disconnected</strong>.
+                </p>
+              </div>
+              <div class="wshot">
+                <div class="phone">
+                  <div class="screen"><img src="../../../dashlog/assets/screenshots/ios-shortcuts/06-disconnected.webp" alt="Menu on the Bluetooth trigger with Connected, Disconnected, and Connected or Disconnected" loading="lazy" width="660" height="1435" /></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="wstep" id="step-7">
+              <div class="wtext">
+                <div class="num">Step 07</div>
+                <h3>Add Stop Drive Log</h3>
+                <p>
+                  Add <strong>DashLog › Stop Drive Log</strong> the same way. Confirm Before Run stays off. Tap the
+                  back arrow to save.
+                </p>
+              </div>
+              <div class="wshot">
+                <div class="phone">
+                  <div class="screen"><img src="../../../dashlog/assets/screenshots/ios-shortcuts/07-stop-drive-log.webp" alt="Finished automation: When Any Device is Disconnected, run DashLog Stop Drive Log" loading="lazy" width="660" height="1435" /></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="wstep" id="step-8">
+              <div class="wtext">
+                <div class="num">Step 08</div>
+                <h3>Check that both are on</h3>
+                <p>
+                  The Automation list now shows two entries — one that runs <strong>Start Drive Log</strong> when the
+                  device connects and one that runs <strong>Stop Drive Log</strong> when it disconnects — each with its
+                  switch on. Yours will name your car; the screenshot was made with Any Device. These switches are also
+                  how you pause automatic recording later.
+                </p>
+              </div>
+              <div class="wshot">
+                <div class="phone">
+                  <div class="screen"><img src="../../../dashlog/assets/screenshots/ios-shortcuts/08-automation-list.webp" alt="Automation list with two DashLog automations, Start Drive Log on connect and Stop Drive Log on disconnect, both on" loading="lazy" width="660" height="1435" /></div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- DASHLOG -->
+        <section id="dashlog" class="reveal">
+          <div class="read">
+            <h2>Finish in DashLog</h2>
+            <p>First, make sure DashLog can record the route with your phone in your pocket. The second setting is up to you: would you want that trip across the parking lot in your logbook?</p>
+          </div>
+
+          <div class="walk">
+
+            <div class="wstep" id="step-9">
+              <div class="wtext">
+                <div class="num">Step 09</div>
+                <h3>Set location access to Always</h3>
+                <p>
+                  In DashLog, go to <strong>Settings › Automation › Auto-record setup guide</strong>. The
+                  <strong>Background Location Permission</strong> card at the top says whether location is set to
+                  Always. If it isn't, tap <strong>Allow location access</strong> and choose <strong>Always</strong>.
+                  Automatic drives start while the app is closed, and without Always the GPS isn't recorded. The same
+                  screen has an <strong>Open Shortcuts app</strong> button.
+                </p>
+              </div>
+              <div class="wshot">
+                <div class="phone">
+                  <div class="screen"><img src="../../../dashlog/assets/screenshots/ios-shortcuts/09-location-always.webp" alt="DashLog Auto Drive Logging screen warning that location access is not set to Always, with an Allow location access button" loading="lazy" width="660" height="1435" /></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="wstep" id="step-10">
+              <div class="wtext">
+                <div class="num">Step 10</div>
+                <h3>Leave out the non-drives</h3>
+                <p>
+                  Under <strong>Settings › Automation</strong>, <strong>Skip short auto drives</strong> drops
+                  automatic drives shorter than the time you set (30 seconds by default), and
+                  <strong>Minimum drive distance</strong> drops automatic drives that barely moved (off by default).
+                  Useful when you sit in the car with the engine on, or move it a few meters in the driveway. Drives
+                  you start by hand are always kept.
+                </p>
+              </div>
+              <div class="wshot">
+                <div class="phone">
+                  <div class="screen"><img src="../../../dashlog/assets/screenshots/ios-shortcuts/10-short-drive-filters.webp" alt="DashLog Settings, Automation section with Auto-record setup guide, Skip short auto drives at 30 seconds and Minimum drive distance off" loading="lazy" width="660" height="1435" /></div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- NEXT DRIVE -->
+        <section id="next-drive" class="read reveal">
+          <h2>Finding that turn again</h2>
+          <p>Try a familiar route first. Before pulling away, check the Lock Screen to see whether connecting to the car started a log. Here’s what to switch on beforehand so you can tell without opening DashLog.</p>
+          <p>With <em>Live Activity</em> on, the status shows on the Lock Screen and in the Dynamic Island; with <em>Start &amp; end notifications</em> on, you also get a notification. Both are under Settings › Recording helper.</p>
+          <p>Once you’re parked back home, open the drive and replay the route on the map. The photos might only show the sea, but the line on the map will tell you which side of the bridge you turned on.</p>
+          <p><a class="inline" href="../log-every-drive-automatically/">How to export the route as GPX or CSV</a></p>
+        </section>
+
+        <!-- TROUBLESHOOTING -->
+        <section id="fix" class="read reveal">
+          <h2>If a drive didn't record</h2>
+          <ul>
+            <li><strong>Nothing started.</strong> Check that DashLog's location access is Always (step 9), that both automations are switched on, and that Confirm Before Run is off. Also check that the iPhone really connects to the car's Bluetooth: while the car is on, it shows as Connected in Settings › Bluetooth.</li>
+            <li><strong>Drives start when you put on headphones.</strong> The trigger is still on Any Device. Open the automation and pick only the car (step 4).</li>
+            <li><strong>A short trip is missing.</strong> It may have been shorter than Skip short auto drives or Minimum drive distance (step 10). Lower or turn off those settings.</li>
+            <li><strong>The drive ended later than expected.</strong> If the car is still moving when the connection drops, DashLog waits until it stops.</li>
+          </ul>
+        </section>
+
+        <!-- FAQ -->
+        <section id="faq" class="read reveal">
+          <h2>Questions</h2>
+          <div class="faq-list">
+            <details>
+              <summary>Does DashLog have to be open for the automation to work?</summary>
+              <p>No. Start Drive Log and Stop Drive Log run in the background without opening the app. Location access for DashLog has to be set to Always, because GPS is only recorded in the background with that setting.</p>
+            </details>
+            <details>
+              <summary>Can I use CarPlay instead of Bluetooth?</summary>
+              <p>Yes, if your iPhone offers a CarPlay trigger in the automation list. The steps are the same: CarPlay connects for the start automation, disconnects for the stop automation.</p>
+            </details>
+            <details>
+              <summary>I drive more than one car. Do I need more automations?</summary>
+              <p>Not necessarily. The device list in the Bluetooth trigger lets you tick several devices, so one start and one stop automation can cover every car. A separate pair per car also works.</p>
+            </details>
+            <details>
+              <summary>When does recording stop after I turn the car off?</summary>
+              <p>About 12 seconds after the connection drops. If it reconnects in that time, the same drive continues. If the car is still moving, the drive ends once it stops.</p>
+            </details>
+            <details>
+              <summary>How do I turn automatic recording off?</summary>
+              <p>In Shortcuts › Automation, switch both automations off, or delete them. You can still start and stop drives by hand in DashLog.</p>
+            </details>
+          </div>
+          <p style="margin-top:24px;">
+            On Android there's no Shortcuts step: you register the car's Bluetooth inside DashLog under Settings ›
+            Automation. More answers are in the <a class="inline" href="../../../dashlog/faq/">DashLog FAQ</a>.
+          </p>
+        </section>
+
+        <div class="read">
+          <div class="product" id="download">
+            <div class="icon"><img src="../../../dashlog/assets/icons/favicon-180.png" alt="DashLog app icon" loading="lazy" width="180" height="180" /></div>
+            <div>
+              <h3>DashLog — GPS Drive Tracker</h3>
+              <p>
+                Records your route, distance, speed and stats, automatically with CarPlay or your car's Bluetooth.
+                Records stay on the device. No account, no subscription.
+              </p>
+              <div class="actions">
+                <a class="primary" href="https://apps.apple.com/app/id6769706684" rel="noopener">App Store</a>
+                <a href="https://play.google.com/store/apps/details?id=com.grayforge.dashlog" rel="noopener">Google Play</a>
+                <a href="../../../dashlog/">Product page</a>
+                <a href="../../../dashlog/faq/">FAQ</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <section class="endcta read">
+          <h2>Which road would you like to find again?</h2>
+          <p>Tell me about a road you’d like to find again, or where you got stuck with Shortcuts. I build DashLog and read the replies myself.</p>
+          <a class="mailto" href="mailto:grayforge.dev@gmail.com?subject=DashLog%20Shortcuts%20automation">grayforge.dev@gmail.com <span aria-hidden="true">↗</span></a>
+        </section>
+
+      </div>
+    </article>
+  </main>
+
+  <footer class="wrap">
+    <span>© 2026 GrayForge · Last updated 2026.12.12</span>
+    <div class="f-links">
+      <a href="../../">Blog</a>
+      <a href="../../../dashlog/">DashLog</a>
+      <a href="../../../noisyno/">NoisyNo</a>
+      <a href="../../../dashlog/privacy_policy.html">Privacy</a>
+      <a href="mailto:grayforge.dev@gmail.com">Contact</a>
+    </div>
+  </footer>
+
+  <script>
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e, i) => {
+        if (e.isIntersecting) {
+          setTimeout(() => e.target.classList.add('in'), i * 60);
+          io.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  </script>
+
+  <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "f5af55d04e8f4922adb9e2283f789940"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

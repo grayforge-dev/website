@@ -1,0 +1,939 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- Primary SEO -->
+  <title>iPhone 단축어로 주행 자동 기록하기: CarPlay·블루투스 연결 시 시작 | GrayForge</title>
+  <meta name="description" content="다시 달리고 싶은 길은 출발할 때 미리 알 수 없으니까요. 아이폰 단축어로 DashLog에 주행을 자동 기록하는 방법과 블루투스 연결이 끊겨도 약 12초를 기다리는 이유를 소개합니다." />
+  <meta name="keywords" content="아이폰 단축어 자동화, iPhone 단축어 자동화, CarPlay 자동화, 블루투스 자동화, 주행 자동 기록, 운행 기록 자동 시작, 자동 주행 기록 앱, 주행 기록 시작, DashLog 단축어, 주행 기록 자동화" />
+  <meta name="author" content="GrayForge" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="theme-color" content="#ECEDEA" />
+  <link rel="canonical" href="https://grayforge.app/ko/blog/dashlog/iphone-shortcuts-auto-record/" />
+  <link rel="alternate" hreflang="en" href="https://grayforge.app/blog/dashlog/iphone-shortcuts-auto-record/" />
+  <link rel="alternate" hreflang="ko" href="https://grayforge.app/ko/blog/dashlog/iphone-shortcuts-auto-record/" />
+  <link rel="alternate" hreflang="ja" href="https://grayforge.app/ja/blog/dashlog/iphone-shortcuts-auto-record/" />
+  <link rel="alternate" hreflang="zh" href="https://grayforge.app/zh/blog/dashlog/iphone-shortcuts-auto-record/" />
+  <link rel="alternate" hreflang="es" href="https://grayforge.app/es/blog/dashlog/iphone-shortcuts-auto-record/" />
+  <link rel="alternate" hreflang="pt" href="https://grayforge.app/pt/blog/dashlog/iphone-shortcuts-auto-record/" />
+  <link rel="alternate" hreflang="fr" href="https://grayforge.app/fr/blog/dashlog/iphone-shortcuts-auto-record/" />
+  <link rel="alternate" hreflang="de" href="https://grayforge.app/de/blog/dashlog/iphone-shortcuts-auto-record/" />
+  <link rel="alternate" hreflang="x-default" href="https://grayforge.app/blog/dashlog/iphone-shortcuts-auto-record/" />
+
+  <!-- Inline SVG favicon: graphite square with an ember spark -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;utf8,&lt;svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'&gt;&lt;rect width='64' height='64' rx='12' fill='%2316181A'/&gt;&lt;path d='M32 14 L38 32 L32 27 L26 32 Z' fill='%23D9531E'/&gt;&lt;circle cx='32' cy='42' r='6' fill='%23E8743F'/&gt;&lt;/svg&gt;" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="GrayForge" />
+  <meta property="og:url" content="https://grayforge.app/ko/blog/dashlog/iphone-shortcuts-auto-record/" />
+  <meta property="og:title" content="주행 기록, 시작 버튼은 아이폰에 맡겼습니다" />
+  <meta property="og:description" content="다시 달리고 싶은 길은 출발할 때 미리 알 수 없으니까요. 아이폰 단축어로 DashLog에 주행을 자동 기록하는 방법과 블루투스 연결이 끊겨도 약 12초를 기다리는 이유를 소개합니다." />
+  <meta property="og:image" content="https://grayforge.app/dashlog/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ja_JP" />
+  <meta property="og:locale:alternate" content="zh_CN" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="pt_BR" />
+  <meta property="og:locale:alternate" content="fr_FR" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="article:published_time" content="2026-12-11" />
+  <meta property="article:modified_time" content="2026-12-12" />
+  <meta property="article:author" content="GrayForge" />
+  <meta property="article:section" content="DashLog 가이드" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="주행 기록, 시작 버튼은 아이폰에 맡겼습니다" />
+  <meta name="twitter:description" content="다시 달리고 싶은 길은 출발할 때 미리 알 수 없으니까요. 아이폰 단축어로 DashLog에 주행을 자동 기록하는 방법과 블루투스 연결이 끊겨도 약 12초를 기다리는 이유를 소개합니다." />
+  <meta name="twitter:image" content="https://grayforge.app/dashlog/og-image.png" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "@id": "https://grayforge.app/ko/blog/dashlog/iphone-shortcuts-auto-record/#article",
+        "headline": "주행 기록, 시작 버튼은 아이폰에 맡겼습니다",
+        "alternativeHeadline": "iPhone 단축어와 차량 블루투스·CarPlay로 모든 주행을 자동 기록하는 방법",
+        "description": "다시 달리고 싶은 길은 출발할 때 미리 알 수 없으니까요. 아이폰 단축어로 DashLog에 주행을 자동 기록하는 방법과 블루투스 연결이 끊겨도 약 12초를 기다리는 이유를 소개합니다.",
+        "inLanguage": "ko",
+        "datePublished": "2026-12-11",
+        "dateModified": "2026-12-12",
+        "wordCount": 1325,
+        "articleSection": "DashLog 가이드",
+        "keywords": "아이폰 단축어 자동화, CarPlay 자동화, 블루투스 자동화, 주행 자동 기록, 주행 기록 시작, 주행 기록 종료, DashLog",
+        "mainEntityOfPage": "https://grayforge.app/ko/blog/dashlog/iphone-shortcuts-auto-record/",
+        "author": {"@type": "Organization", "@id": "https://grayforge.app/#organization", "name": "GrayForge", "url": "https://grayforge.app/"},
+        "publisher": {"@type": "Organization", "@id": "https://grayforge.app/#organization", "name": "GrayForge", "url": "https://grayforge.app/", "logo": {"@type": "ImageObject", "url": "https://grayforge.app/assets/grayforge-logo-512.png", "width": 512, "height": 512}},
+        "about": {"@id": "https://grayforge.app/dashlog/#app"},
+        "image": [
+          "https://grayforge.app/dashlog/og-image.png",
+          "https://grayforge.app/dashlog/assets/screenshots/ios-shortcuts/08-automation-list.webp"
+        ],
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [".route-summary", ".answer-card"]
+        },
+        "citation": [
+          "https://grayforge.app/ko/dashlog/",
+          "https://grayforge.app/ko/dashlog/faq/",
+          "https://apps.apple.com/app/id6769706684"
+        ]
+      },
+      {
+        "@type": "HowTo",
+        "@id": "https://grayforge.app/ko/blog/dashlog/iphone-shortcuts-auto-record/#howto",
+        "name": "iPhone 단축어로 DashLog가 주행을 자동 기록하게 만들기",
+        "description": "iPhone 단축어 앱에서 자동화 두 개를 만듭니다. 하나는 차량 블루투스가 연결되면 DashLog의 ‘주행 기록 시작’을, 다른 하나는 연결이 해제되면 ‘주행 기록 종료’를 실행합니다.",
+        "inLanguage": "ko",
+        "totalTime": "PT3M",
+        "tool": [
+          {"@type": "HowToTool", "name": "단축어 앱이 있는 iPhone"},
+          {"@type": "HowToTool", "name": "iPhone용 DashLog"}
+        ],
+        "step": [
+          {"@type": "HowToStep", "position": 1, "name": "단축어 › 자동화 열기", "text": "단축어 앱을 열고 자동화를 탭한 다음 + 버튼을 탭합니다.", "image": "https://grayforge.app/dashlog/assets/screenshots/ios-shortcuts/01-library.webp"},
+          {"@type": "HowToStep", "position": 2, "name": "트리거 추가", "text": "새로운 단축어에서 단축어를 설명해 달라는 화면이 나오면 편집을 탭하고, 아래 동작 시트에서 자동화 칩을 탭합니다.", "image": "https://grayforge.app/dashlog/assets/screenshots/ios-shortcuts/02-add-trigger.webp"},
+          {"@type": "HowToStep", "position": 3, "name": "Bluetooth 선택", "text": "연결 아래에서 Bluetooth를 탭합니다.", "image": "https://grayforge.app/dashlog/assets/screenshots/ios-shortcuts/03-bluetooth-trigger.webp"},
+          {"@type": "HowToStep", "position": 4, "name": "내 차 고르기", "text": "‘기기 중 아무거나’를 탭해 내 차를 선택합니다. ‘연결될 때’는 그대로 두고, ‘실행 전에 확인’은 끈 상태로 둡니다.", "image": "https://grayforge.app/dashlog/assets/screenshots/ios-shortcuts/04-pick-car.webp"},
+          {"@type": "HowToStep", "position": 5, "name": "주행 기록 시작 추가", "text": "앱 목록에서 DashLog를 탭한 다음 ‘주행 기록 시작’을 선택합니다. 뒤로 가면 자동화가 저절로 저장됩니다.", "image": "https://grayforge.app/dashlog/assets/screenshots/ios-shortcuts/05-dashlog-actions.webp"},
+          {"@type": "HowToStep", "position": 6, "name": "종료 자동화 만들기", "text": "같은 차로 1~4단계를 반복한 다음 ‘연결될 때’를 ‘연결 해제될 때’로 바꿉니다.", "image": "https://grayforge.app/dashlog/assets/screenshots/ios-shortcuts/06-disconnected.webp"},
+          {"@type": "HowToStep", "position": 7, "name": "주행 기록 종료 추가", "text": "DashLog의 ‘주행 기록 종료’ 동작을 추가하고 뒤로 갑니다.", "image": "https://grayforge.app/dashlog/assets/screenshots/ios-shortcuts/07-stop-drive-log.webp"},
+          {"@type": "HowToStep", "position": 8, "name": "두 자동화 확인", "text": "자동화 목록에 두 자동화가 켜진 상태로 표시됩니다.", "image": "https://grayforge.app/dashlog/assets/screenshots/ios-shortcuts/08-automation-list.webp"},
+          {"@type": "HowToStep", "position": 9, "name": "위치 접근을 ‘항상’으로 설정", "text": "DashLog에서 설정 › 자동화 › 자동 기록 설정 방법을 열고 위치 접근이 ‘항상’으로 설정되어 있는지 확인합니다.", "image": "https://grayforge.app/dashlog/assets/screenshots/ios-shortcuts/09-location-always.webp"},
+          {"@type": "HowToStep", "position": 10, "name": "주행이 아닌 기록 걸러내기", "text": "짧은 자동 주행을 기록에서 빼고 싶다면 설정 › 자동화에서 ‘짧은 자동 주행 제외’와 ‘최소 주행 거리’를 설정합니다.", "image": "https://grayforge.app/dashlog/assets/screenshots/ios-shortcuts/10-short-drive-filters.webp"}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://grayforge.app/ko/blog/dashlog/iphone-shortcuts-auto-record/#breadcrumbs",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "GrayForge", "item": "https://grayforge.app/"},
+          {"@type": "ListItem", "position": 2, "name": "블로그", "item": "https://grayforge.app/ko/blog/"},
+          {"@type": "ListItem", "position": 3, "name": "DashLog", "item": "https://grayforge.app/ko/blog/dashlog/"},
+          {"@type": "ListItem", "position": 4, "name": "iPhone 단축어로 자동 기록", "item": "https://grayforge.app/ko/blog/dashlog/iphone-shortcuts-auto-record/"}
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://grayforge.app/ko/blog/dashlog/iphone-shortcuts-auto-record/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "자동화가 작동하려면 DashLog를 열어 두어야 하나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "아니요. ‘주행 기록 시작’과 ‘주행 기록 종료’는 앱을 열지 않아도 백그라운드에서 실행됩니다. 다만 DashLog의 위치 접근은 ‘항상’으로 설정해야 합니다. 이 설정에서만 백그라운드에서 GPS가 기록되기 때문입니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "블루투스 대신 CarPlay를 써도 되나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "네, iPhone의 자동화 목록에 CarPlay 트리거가 있다면 쓸 수 있습니다. 단계는 같습니다. 시작 자동화는 CarPlay가 연결될 때, 종료 자동화는 연결 해제될 때로 설정합니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "차가 여러 대입니다. 자동화를 더 만들어야 하나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "꼭 그렇지는 않습니다. Bluetooth 트리거의 기기 목록에서 여러 기기를 선택할 수 있으므로, 시작 자동화 하나와 종료 자동화 하나로 모든 차를 처리할 수 있습니다. 차마다 한 쌍씩 따로 만들어도 됩니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "시동을 끄면 언제 기록이 멈추나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "연결이 끊기고 약 12초 뒤에 멈춥니다. 그 사이에 다시 연결되면 같은 주행이 이어집니다. 차가 아직 움직이고 있다면 차가 멈춘 뒤에 주행이 끝납니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "자동 기록은 어떻게 끄나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "단축어 › 자동화에서 두 자동화를 모두 끄거나 삭제하면 됩니다. DashLog에서 직접 주행을 시작하고 끝내는 것은 그대로 할 수 있습니다."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=optional" rel="stylesheet" />
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --paper:   #ECEDEA;
+      --paper-2: #E4E5E1;
+      --panel:   #F4F4F2;
+      --ink:     #16181A;
+      --ink-2:   #393D40;
+      --muted:   #6C7176;
+      --line:    #CDCFCA;
+      --line-2:  #BCBEB8;
+      --ember:   #D9531E;
+      --ember-d: #B5400F;
+
+      --serif: 'Fraunces', Georgia, 'Times New Roman', serif;
+      --sans:  'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif;
+      --wrap:  1120px;
+      --read:  720px;
+    }
+
+    html { scroll-behavior: smooth; scroll-padding-top: 70px; }
+    body {
+      font-family: var(--sans);
+      background: var(--paper);
+      color: var(--ink);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      overflow-wrap: break-word;
+      overflow-x: hidden;
+    }
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; display: block; }
+    ::selection { background: var(--ink); color: var(--paper); }
+
+    .wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 32px; }
+    .read { max-width: var(--read); margin-left: auto; margin-right: auto; }
+
+    .label {
+      font-size: 0.72rem; font-weight: 600;
+      letter-spacing: 0.18em; text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    /* ===== TOP BAR ===== */
+    header.site {
+      position: sticky; top: 0; z-index: 50;
+      background: color-mix(in srgb, var(--paper) 88%, transparent);
+      backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--line);
+    }
+    .bar { display: flex; align-items: center; justify-content: space-between; height: 66px; }
+    .wordmark { display: flex; align-items: center; gap: 10px; font-weight: 600; }
+    .wordmark .mark { width: 24px; height: 24px; }
+    .wordmark .name { font-family: var(--serif); font-size: 1.3rem; font-weight: 600; letter-spacing: -0.01em; }
+    .wordmark .sub { font-family: var(--serif); font-size: 1.3rem; font-weight: 400; font-style: italic; color: var(--muted); }
+    .topnav { display: flex; gap: 30px; }
+    .topnav a {
+      font-size: 0.82rem; font-weight: 500; color: var(--ink-2);
+      letter-spacing: 0.02em; position: relative; padding: 4px 0;
+    }
+    .topnav a::after {
+      content: ''; position: absolute; left: 0; bottom: 0; width: 0; height: 1px;
+      background: var(--ink); transition: width 0.25s ease;
+    }
+    .topnav a:hover::after { width: 100%; }
+
+    /* ===== BREADCRUMB ===== */
+    .crumbs { padding-top: 34px; font-size: 0.8rem; color: var(--muted); display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    .crumbs a { border-bottom: 1px solid transparent; transition: border-color 0.2s, color 0.2s; }
+    .crumbs a:hover { color: var(--ink); border-color: var(--line-2); }
+    .crumbs .sep { color: var(--line-2); }
+    .crumbs .here { color: var(--ink-2); }
+
+    /* ===== HERO ===== */
+    .hero { padding: 26px 0 60px; border-bottom: 1px solid var(--line); }
+    .kicker { display: inline-flex; align-items: center; gap: 9px; margin-bottom: 22px; }
+    .kicker .tick { width: 6px; height: 6px; border-radius: 50%; background: var(--ember); }
+    h1 {
+      font-family: var(--serif); font-weight: 500;
+      font-size: clamp(2.1rem, 5vw, 3.9rem);
+      line-height: 1.06; letter-spacing: -0.025em;
+      max-width: 25ch; margin-bottom: 28px; text-wrap: balance;
+      font-optical-sizing: auto;
+    }
+    h1 .spark { color: var(--ember); }
+    .lede {
+      max-width: 60ch;
+      font-size: clamp(1.08rem, 1.7vw, 1.32rem);
+      color: var(--ink-2); line-height: 1.62;
+    }
+    .route-summary { margin-top: 18px; max-width: 68ch; font-size: 1.05rem; color: var(--ink-2); }
+    .skip { display: inline-block; margin-top: 18px; color: var(--ember-d); text-decoration: underline; text-underline-offset: 4px; }
+    :lang(ko):is(h1, h2, h3, p) { word-break: keep-all; }
+    :is(h1, h2):is(:lang(ja), :lang(zh), :lang(ko)) { line-height: 1.25; max-width: 15em; }
+    .metabar {
+      margin-top: 34px; display: flex; flex-wrap: wrap; gap: 10px 26px;
+      align-items: center; font-size: 0.82rem; color: var(--muted);
+    }
+    .metabar .m { display: inline-flex; align-items: center; gap: 8px; }
+    .metabar .dot { width: 4px; height: 4px; border-radius: 50%; background: var(--line-2); }
+
+    /* ===== ANSWER CARD ===== */
+    .answer-card {
+      margin-top: 40px; max-width: 68ch;
+      display: grid; grid-template-columns: auto 1fr; gap: 22px;
+      padding: 26px 28px;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-left: 3px solid var(--ember);
+      border-radius: 4px;
+    }
+    .answer-card .q { font-family: var(--serif); font-size: 1.7rem; color: var(--ember); line-height: 1; }
+    .answer-card .short { font-size: 0.72rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); margin-bottom: 8px; }
+    .answer-card p { margin: 0; font-size: 1.02rem; color: var(--ink-2); line-height: 1.65; }
+    .answer-card strong { color: var(--ink); font-weight: 600; }
+
+    /* ===== TOC ===== */
+    .toc { padding: 44px 0; border-bottom: 1px solid var(--line); }
+    .toc .toc-inner { display: grid; grid-template-columns: 200px 1fr; gap: 40px; }
+    .toc .label { display: block; }
+    .toc .aside-note { margin-top: 10px; font-size: 0.9rem; color: var(--muted); max-width: 22ch; }
+    .toc ol { list-style: none; counter-reset: toc; display: grid; gap: 2px; }
+    .toc li { counter-increment: toc; }
+    .toc li a {
+      display: flex; align-items: baseline; gap: 16px;
+      padding: 12px 0; border-top: 1px solid var(--line);
+      transition: color 0.2s;
+    }
+    .toc li:first-child a { border-top: none; }
+    .toc li a::before {
+      content: counter(toc, decimal-leading-zero);
+      font-family: var(--serif); font-size: 0.9rem; color: var(--ember); min-width: 24px;
+    }
+    .toc li a .t { font-family: var(--serif); font-size: 1.15rem; font-weight: 500; }
+    .toc li a:hover .t { color: var(--ember); }
+
+    /* ===== ARTICLE ===== */
+    article { padding: 12px 0 24px; }
+    article section { padding: 56px 0; border-bottom: 1px solid var(--line); }
+    article section:last-child { border-bottom: none; }
+    h2 {
+      font-family: var(--serif); font-weight: 500;
+      font-size: clamp(1.7rem, 3.4vw, 2.6rem);
+      line-height: 1.12; letter-spacing: -0.02em;
+      margin-bottom: 22px; max-width: 24ch;
+    }
+    h3 { font-family: var(--serif); font-weight: 600; font-size: 1.3rem; letter-spacing: -0.01em; margin: 30px 0 10px; }
+    article p { font-size: 1.05rem; color: var(--ink-2); margin-bottom: 18px; max-width: 68ch; }
+    article a.inline { color: var(--ember-d); border-bottom: 1px solid color-mix(in srgb, var(--ember) 40%, transparent); transition: border-color 0.2s; }
+    article a.inline:hover { border-bottom-color: var(--ember); }
+    article ul { list-style: none; margin: 20px 0; max-width: 66ch; }
+    article ul li {
+      position: relative; padding-left: 24px; margin: 11px 0;
+      font-size: 1.03rem; color: var(--ink-2);
+    }
+    article ul li::before {
+      content: ''; position: absolute; left: 2px; top: 0.72em;
+      width: 6px; height: 6px; border-radius: 50%; background: var(--ember);
+    }
+    article ul li strong { color: var(--ink); font-weight: 600; }
+
+    /* ===== COMPARE ===== */
+    .compare { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 30px; }
+    .compare-card {
+      padding: 26px; border: 1px solid var(--line); border-radius: 6px;
+      background: var(--panel);
+    }
+    .compare-card.good { border-color: var(--line-2); box-shadow: inset 3px 0 0 var(--ember); }
+    .compare-card .tag {
+      font-size: 0.7rem; letter-spacing: 0.14em; text-transform: uppercase;
+      color: var(--muted); margin-bottom: 12px;
+    }
+    .compare-card.good .tag { color: var(--ember-d); }
+    .compare-card h4 { font-family: var(--serif); font-weight: 500; font-size: 1.35rem; margin-bottom: 10px; letter-spacing: -0.01em; }
+    .compare-card p { font-size: 0.98rem; color: var(--ink-2); margin: 0; max-width: none; }
+
+    /* ===== WALKTHROUGH with phone screenshots ===== */
+    .walk { margin-top: 34px; display: flex; flex-direction: column; }
+    .wstep {
+      display: flex; align-items: center; gap: 56px;
+      padding: 48px 0; border-top: 1px solid var(--line);
+    }
+    .wstep:first-child { border-top: none; padding-top: 12px; }
+    .wstep:nth-child(even) { flex-direction: row-reverse; }
+    .wtext { flex: 1 1 320px; }
+    .wtext .num {
+      font-family: var(--serif); font-size: 0.85rem; font-weight: 500;
+      letter-spacing: 0.16em; text-transform: uppercase; color: var(--ember-d);
+      margin-bottom: 12px; display: flex; align-items: center; gap: 10px;
+    }
+    .wtext .num::after { content: ''; flex: 1; height: 1px; background: var(--line); max-width: 60px; }
+    .wtext h3 { margin-top: 0; font-size: 1.55rem; font-weight: 500; }
+    .wtext p { margin-bottom: 0; font-size: 1.03rem; }
+    .wshot { flex: 0 0 218px; display: flex; justify-content: center; }
+
+    /* graphite phone frame — cropped to the content area so the screens don't
+       leave big empty space next to the text */
+    .phone {
+      width: 100%; max-width: 218px;
+      background: var(--ink);
+      padding: 8px;
+      border-radius: 34px;
+      box-shadow: 0 30px 60px -24px rgba(22,24,26,0.55), 0 2px 0 rgba(255,255,255,0.04) inset, 0 0 0 1px rgba(22,24,26,0.5);
+    }
+    .phone .screen { border-radius: 27px; overflow: hidden; background: #F4EDE2; aspect-ratio: 100 / 150; }
+    .phone .screen img { width: 100%; height: 100%; object-fit: cover; object-position: top center; display: block; }
+    .phone .screen.center img { object-position: center; }
+
+    /* ===== PRODUCT CARD ===== */
+    .product {
+      margin-top: 40px; display: grid; grid-template-columns: 64px 1fr; gap: 22px;
+      align-items: start; padding: 28px; border: 1px solid var(--line);
+      border-radius: 8px; background: var(--panel);
+    }
+    .product .icon { width: 64px; height: 64px; border-radius: 15px; overflow: hidden; border: 1px solid var(--line); box-shadow: 0 2px 6px rgba(22,24,26,0.12); }
+    .product h3 { margin: 0 0 8px; font-size: 1.4rem; }
+    .product p { font-size: 0.98rem; margin-bottom: 0; max-width: 60ch; }
+    .actions { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 10px; }
+    .actions a {
+      font-size: 0.82rem; font-weight: 500; color: var(--ink-2);
+      border: 1px solid var(--line-2); border-radius: 100px; padding: 8px 15px;
+      transition: color 0.2s, border-color 0.2s, background 0.2s;
+    }
+    .actions a:hover { color: var(--paper); background: var(--ink); border-color: var(--ink); }
+    .actions a.primary { color: var(--paper); background: var(--ember); border-color: var(--ember); }
+    .actions a.primary:hover { background: var(--ember-d); border-color: var(--ember-d); }
+
+    /* ===== CALLOUT ===== */
+    .callout {
+      margin: 30px 0 0; padding: 24px 28px;
+      background: var(--panel); border: 1px solid var(--line);
+      border-left: 3px solid var(--ember); border-radius: 4px;
+    }
+    .callout .label { display: block; margin-bottom: 8px; }
+    .callout p { margin: 0; font-size: 1.02rem; color: var(--ink-2); max-width: none; }
+
+    /* ===== SOURCES ===== */
+    .sources { margin-top: 26px; display: flex; flex-direction: column; }
+    .source {
+      display: grid; grid-template-columns: 30px 1fr auto; gap: 20px; align-items: center;
+      padding: 20px 12px; border-top: 1px solid var(--line); margin: 0 -12px;
+      transition: background 0.2s;
+    }
+    .source:first-child { border-top: none; }
+    .source:hover { background: var(--panel); }
+    .source .n { font-family: var(--serif); font-size: 0.95rem; color: var(--muted); }
+    .source b { font-family: var(--serif); font-weight: 500; font-size: 1.1rem; display: block; }
+    .source span { display: block; color: var(--muted); font-size: 0.88rem; margin-top: 2px; }
+    .source .go { color: var(--ember); font-family: var(--serif); font-size: 1rem; white-space: nowrap; }
+    .source:hover .go { color: var(--ember-d); }
+
+    /* ===== FAQ ===== */
+    .faq-list { margin-top: 26px; }
+    .faq-list details {
+      border-top: 1px solid var(--line); padding: 6px 0;
+    }
+    .faq-list details[open] { padding-bottom: 8px; }
+    .faq-list summary {
+      cursor: pointer; list-style: none; padding: 18px 40px 18px 0; position: relative;
+      font-family: var(--serif); font-weight: 500; font-size: 1.2rem; color: var(--ink);
+    }
+    .faq-list summary::-webkit-details-marker { display: none; }
+    .faq-list summary::after {
+      content: '+'; position: absolute; right: 4px; top: 50%; transform: translateY(-50%);
+      font-family: var(--sans); font-size: 1.4rem; color: var(--ember); transition: transform 0.25s ease;
+    }
+    .faq-list details[open] summary::after { transform: translateY(-50%) rotate(45deg); }
+    .faq-list details p { margin: 0 0 14px; color: var(--ink-2); font-size: 1.02rem; max-width: 66ch; }
+
+    /* ===== END CTA ===== */
+    .endcta { padding: 72px 0 0; }
+    .endcta h2 { max-width: 20ch; }
+    .endcta .mailto {
+      display: inline-flex; align-items: center; gap: 10px;
+      font-family: var(--serif); font-size: 1.2rem; font-weight: 500;
+      border-bottom: 2px solid var(--ink); padding-bottom: 4px; margin-top: 6px;
+      transition: color 0.2s, border-color 0.2s;
+    }
+    .endcta .mailto:hover { color: var(--ember); border-color: var(--ember); }
+
+    /* ===== FOOTER ===== */
+    footer {
+      margin-top: 72px; border-top: 1px solid var(--line);
+      padding: 30px 0 48px; display: flex; align-items: center; justify-content: space-between;
+      flex-wrap: wrap; gap: 16px; font-size: 0.82rem; color: var(--muted);
+    }
+    footer .f-links { display: flex; gap: 22px; flex-wrap: wrap; }
+    footer .f-links a { transition: color 0.2s; }
+    footer .f-links a:hover { color: var(--ink); }
+
+    /* ===== REVEAL ===== */
+    .reveal { opacity: 0; transform: translateY(18px); transition: opacity 0.6s ease, transform 0.6s ease; }
+    .reveal.in { opacity: 1; transform: translateY(0); }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 900px) {
+      .toc .toc-inner { grid-template-columns: 1fr; gap: 20px; }
+    }
+    @media (max-width: 820px) {
+      .topnav { display: none; }
+      .wstep, .wstep:nth-child(even) { flex-direction: column; gap: 30px; align-items: flex-start; padding: 40px 0; }
+      .wshot { align-self: center; }
+    }
+    @media (max-width: 620px) {
+      .wrap { padding: 0 22px; }
+      .answer-card { grid-template-columns: 1fr; gap: 14px; }
+      .compare { grid-template-columns: 1fr; }
+      .product { grid-template-columns: 1fr; }
+      .source { grid-template-columns: 24px 1fr; }
+      .source .go { grid-column: 2; justify-self: start; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== TOP BAR ===== -->
+  <header class="site">
+    <div class="wrap bar">
+      <a class="wordmark" href="../../../../" aria-label="GrayForge 홈">
+        <svg class="mark" viewBox="0 0 64 64" aria-hidden="true">
+          <rect width="64" height="64" rx="12" fill="#16181A"/>
+          <path d="M32 14 L38 32 L32 27 L26 32 Z" fill="#D9531E"/>
+          <circle cx="32" cy="42" r="6" fill="#E8743F"/>
+        </svg>
+        <span class="name">GrayForge</span>
+        <span class="sub">저널</span>
+      </a>
+      <nav class="topnav" aria-label="주 메뉴">
+        <a href="../../">블로그</a>
+        <a href="../../../dashlog/">DashLog</a>
+        <a href="../../../noisyno/">NoisyNo</a>
+        <a href="#download">다운로드</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+      <div class="wrap">
+        <nav class="crumbs" aria-label="탐색 경로">
+          <a href="../../../../">GrayForge</a>
+          <span class="sep">/</span>
+          <a href="../../">블로그</a>
+          <span class="sep">/</span>
+          <a href="../">DashLog</a>
+          <span class="sep">/</span>
+          <span class="here">iPhone 단축어로 자동 기록</span>
+        </nav>
+
+        <div class="kicker" style="margin-top:26px;">
+          <span class="tick"></span>
+          <span class="label">DashLog · 아이폰 단축어</span>
+        </div>
+
+        <h1>주행 기록, 시작 버튼은 아이폰에 맡겼습니다<span class="spark">.</span></h1>
+
+        <p class="lede">“우리 그때 다리 건너기 전에 꺾었나, 건너서 꺾었나?” 바다가 한눈에 들어오던 길은 선명한데, 정작 그 길로 들어선 갈림길은 기억이 안 납니다. 사진첩을 열어 봐도 온통 바다 사진뿐이죠.</p>
+        <p class="route-summary">그 갈림길까지 기억해 두고 싶다면 아이폰 단축어로 DashLog가 주행 경로를 자동으로 기록하도록 설정해 보세요. 자동화 두 개를 만들면 차량 블루투스에 연결될 때 기록을 시작하고, 연결이 끊기면 종료합니다. 경로는 아이폰에 저장되고, 계정이나 구독은 필요 없어요.</p>
+        <a class="skip" href="#before">단축어 설정으로 바로 가기 <span aria-hidden="true">↓</span></a>
+
+        <div class="metabar">
+          <span class="m">게시 2026.12.11</span>
+          <span class="dot"></span>
+          <span class="m">읽는 시간 약 6분</span>
+          <span class="dot"></span>
+          <span class="m">iOS 27 · DashLog 1.4.10</span>
+          <span class="dot"></span>
+          <span class="m" data-lang-links style="display:inline-block;max-width:100%;line-height:1.8;">다른 언어: <a href="../../../../blog/dashlog/iphone-shortcuts-auto-record/" hreflang="en" lang="en" style="text-decoration:underline;text-underline-offset:3px;">English</a> · <a href="../../../../ja/blog/dashlog/iphone-shortcuts-auto-record/" hreflang="ja" lang="ja" style="text-decoration:underline;text-underline-offset:3px;">日本語</a> · <a href="../../../../zh/blog/dashlog/iphone-shortcuts-auto-record/" hreflang="zh" lang="zh" style="text-decoration:underline;text-underline-offset:3px;">中文</a> · <a href="../../../../es/blog/dashlog/iphone-shortcuts-auto-record/" hreflang="es" lang="es" style="text-decoration:underline;text-underline-offset:3px;">Español</a> · <a href="../../../../pt/blog/dashlog/iphone-shortcuts-auto-record/" hreflang="pt" lang="pt" style="text-decoration:underline;text-underline-offset:3px;">Português</a> · <a href="../../../../fr/blog/dashlog/iphone-shortcuts-auto-record/" hreflang="fr" lang="fr" style="text-decoration:underline;text-underline-offset:3px;">Français</a> · <a href="../../../../de/blog/dashlog/iphone-shortcuts-auto-record/" hreflang="de" lang="de" style="text-decoration:underline;text-underline-offset:3px;">Deutsch</a></span>
+        </div>
+      </div>
+    </section>
+
+    <article>
+      <div class="wrap">
+        <section class="read">
+          <h2>남기고 싶은 길은 달려 봐야 압니다</h2>
+          <p>처음부터 해안도로를 달릴 계획이었다면 출발 전에 기록 버튼을 눌렀을지도 모릅니다. 그런데 점심을 먹으러 가다가 우연히 만난 길이라면요? ‘여기 또 오자’는 말이 나올 때쯤엔 벌써 그 갈림길을 한참 지나쳤을 겁니다.</p>
+          <p>DashLog를 만들면서 제 마음에 걸린 건 시작 버튼을 눌러야 하는 시점이었습니다. 아직 출발도 안 했는데 오늘 달릴 길을 기억해 두고 싶은지 어떻게 알까요? 어떤 길을 다시 볼지는 집에 돌아와서 골라도 되잖아요.</p>
+          <p>시작은 간단했습니다. 차에서 첫 곡이 흘러나오기 전, 아이폰이 블루투스에 연결되는 순간이면 되니까요. 더 까다로운 건 ‘언제 주행이 끝났다고 볼까?’였습니다.</p>
+
+          <h2 style="margin-top:40px;">연결이 끊겨도 12초를 기다리는 이유</h2>
+          <p>블루투스가 5초쯤 끊겼다 돌아오면 어떨까요? 아이폰은 연결이 끊겼다가 다시 연결됐다고 알려 옵니다. 운전자 입장에선 그저 같은 길을 쭉 달렸을 뿐인데, 그때마다 기록을 끝내면 한 번의 드라이브가 둘로 쪼개지겠죠.</p>
+          <p>그래서 DashLog는 종료 요청을 받아도 약 12초를 기다립니다. 그 안에 다시 연결되면 기존 기록을 이어 갑니다. 연결이 돌아오지 않아도 차가 움직이고 있다면 멈출 때까지 기다리고요.</p>
+          <p>반대의 경우도 있습니다. 주차장에서 옆자리로 차만 옮겼는데 기록이 하나 생기는 거죠. 이런 짧은 이동을 남길지는 시간과 거리로 정할 수 있습니다. 아래 마지막 화면에서 그 설정도 함께 살펴볼게요.</p>
+        </section>
+
+        <nav class="toc">
+          <div class="toc-inner">
+            <div>
+              <span class="label">이 가이드의 내용</span>
+              <p class="aside-note">처음이라면 차를 세워 두고 아이폰에서 따라 해 보세요.</p>
+            </div>
+            <ol>
+              <li><a href="#before"><span class="t">시작하기 전에</span></a></li>
+              <li><a href="#start"><span class="t">자동화 1: 차에 연결되면 시작</span></a></li>
+              <li><a href="#stop"><span class="t">자동화 2: 연결이 끊기면 종료</span></a></li>
+              <li><a href="#dashlog"><span class="t">DashLog에서 마무리</span></a></li>
+              <li><a href="#next-drive"><span class="t">다시 그 갈림길을 찾으려면</span></a></li>
+              <li><a href="#fix"><span class="t">주행이 기록되지 않았다면</span></a></li>
+              <li><a href="#faq"><span class="t">자주 묻는 질문</span></a></li>
+            </ol>
+          </div>
+        </nav>
+
+        <!-- BEFORE -->
+        <section id="before" class="read reveal">
+          <h2>시작하기 전에</h2>
+          <p>아이폰에 DashLog를 설치하고 차량 블루투스에 한 번 연결해 두세요. 그래야 아래 기기 목록에서 내 차를 고를 수 있습니다. 이제 아이폰의 단축어 앱을 엽니다.</p>
+          <div class="answer-card">
+            <div class="q" aria-hidden="true">↳</div>
+            <div>
+              <div class="short">설정 한눈에 보기</div>
+              <p>
+                단축어(Shortcuts) 앱에서 <strong>자동화</strong>(Automation)를 열고 <strong>Bluetooth</strong> 트리거로
+                자동화 두 개를 추가합니다. <strong>[내 차]가 연결될 때 → DashLog: 주행 기록 시작</strong>(Start Drive Log),
+                그리고 <strong>[내 차]가 연결 해제될 때 → DashLog: 주행 기록 종료</strong>(Stop Drive Log)입니다.
+                실행 전에 확인(Confirm Before Run)은 끄고, DashLog의 위치 접근은 <strong>항상</strong>(Always)으로
+                설정하세요.
+              </p>
+            </div>
+          </div>
+          <div class="callout">
+            <span class="label">스크린샷에 대해</span>
+            <p>
+              스크린샷은 영어로 설정한 iOS 27에서 찍었습니다. 이전 iOS 버전에서는 자동화(Automation)가 단축어 앱 아래쪽의
+              탭으로 있을 수 있고, 트리거 목록에 Bluetooth와 함께 CarPlay가 있을 수도 있습니다. 실행 전에
+              확인(Confirm Before Run) 스위치 대신 즉시 실행(Run Immediately) 옵션이 있으며, 이 옵션을 켜면 됩니다.
+              DashLog 동작은 똑같습니다.
+            </p>
+          </div>
+        </section>
+
+        <!-- START AUTOMATION -->
+        <section id="start" class="reveal">
+          <div class="read">
+            <h2>자동화 1: 차에 연결되면 주행 시작</h2>
+            <p>여기서 가장 중요한 건 ‘내 차’를 고르는 겁니다. 이어폰을 낄 때마다 주행 기록이 시작되면 곤란하니까요.</p>
+          </div>
+
+          <div class="walk">
+
+            <div class="wstep" id="step-1">
+              <div class="wtext">
+                <div class="num">1단계</div>
+                <h3>단축어 › 자동화 열기</h3>
+                <p>
+                  <strong>단축어</strong> 앱을 엽니다. 보관함(Library) 목록에서 <strong>자동화</strong>를 탭한 다음,
+                  화면 아래쪽의 <strong>+</strong> 버튼을 탭합니다.
+                </p>
+              </div>
+              <div class="wshot">
+                <div class="phone">
+                  <div class="screen"><img src="../../../../dashlog/assets/screenshots/ios-shortcuts/01-library.webp" alt="Automation 항목과 앱 목록의 DashLog가 보이는 단축어 앱 보관함 화면" loading="lazy" width="660" height="1435" /></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="wstep" id="step-2">
+              <div class="wtext">
+                <div class="num">2단계</div>
+                <h3>트리거 추가</h3>
+                <p>
+                  새로운 단축어(New Shortcut) 화면이 열립니다. 먼저 <em>단축어를 설명</em>해 달라는 화면이 나오면
+                  오른쪽 위의 <strong>편집</strong>(Edit)을 탭해 직접 만듭니다. 그다음 아래쪽 시트에서
+                  <strong>자동화</strong> 칩을 탭하세요. 트리거는 여기에 모여 있습니다.
+                </p>
+              </div>
+              <div class="wshot">
+                <div class="phone">
+                  <div class="screen"><img src="../../../../dashlog/assets/screenshots/ios-shortcuts/02-add-trigger.webp" alt="아래쪽 시트에 Automation, Scripting, Controls 칩이 있는 새로운 단축어 편집 화면" loading="lazy" width="660" height="1435" /></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="wstep" id="step-3">
+              <div class="wtext">
+                <div class="num">3단계</div>
+                <h3>Bluetooth 선택</h3>
+                <p>
+                  <strong>연결</strong>(Connectivity) 항목까지 스크롤해 <strong>Bluetooth</strong>를 탭합니다. 설명에
+                  나오는 예시도 AirPods 연결이지만, 여기서는 차를 지정합니다. iPhone에
+                  <strong>CarPlay</strong> 트리거가 있다면 그것을 써도 됩니다. 나머지 단계는 같습니다.
+                </p>
+              </div>
+              <div class="wshot">
+                <div class="phone">
+                  <div class="screen"><img src="../../../../dashlog/assets/screenshots/ios-shortcuts/03-bluetooth-trigger.webp" alt="Connectivity 아래에 Airplane Mode, Wi-Fi, Bluetooth, Keyboard가 있는 자동화 트리거 목록" loading="lazy" width="660" height="1435" /></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="wstep" id="step-4">
+              <div class="wtext">
+                <div class="num">4단계</div>
+                <h3>내 차를 고르고 ‘연결될 때’는 그대로</h3>
+                <p>
+                  이제 트리거 문장에 <strong>기기 중 아무거나</strong>(Any Device)와 <strong>연결될 때</strong>(Connected)가
+                  들어 있습니다. <strong>기기 중 아무거나</strong>를 탭해 내 차를 선택하세요. 차를 여러 대 운전한다면 여러
+                  대를 선택해도 됩니다. <strong>연결될 때</strong>는 그대로 둡니다. <strong>자동화</strong> 스위치는 켜고
+                  <strong>실행 전에 확인</strong>은 꺼 두어야 운전 중에 묻지 않고 실행됩니다.
+                </p>
+              </div>
+              <div class="wshot">
+                <div class="phone">
+                  <div class="screen"><img src="../../../../dashlog/assets/screenshots/ios-shortcuts/04-pick-car.webp" alt="When Any Device is Connected로 표시된 Bluetooth 트리거. Automation은 켜져 있고 Confirm Before Run은 꺼져 있음" loading="lazy" width="660" height="1435" /></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="wstep" id="step-5">
+              <div class="wtext">
+                <div class="num">5단계</div>
+                <h3>DashLog의 주행 기록 시작 추가</h3>
+                <p>
+                  아래쪽 시트에서 앱 목록까지 스크롤해 <strong>DashLog</strong>를 탭합니다(검색해도 됩니다).
+                  <strong>주행 기록 시작</strong>을 선택하세요. <em>주행 종료</em>(End Drive)는 고르지 않습니다. 잠금
+                  화면 컨트롤용 동작이라 자동화에서는 아무것도 시작하거나 멈추지 않습니다. 그다음 뒤로 가기 화살표를
+                  탭하면 자동화가 저절로 저장됩니다.
+                </p>
+              </div>
+              <div class="wshot">
+                <div class="phone">
+                  <div class="screen"><img src="../../../../dashlog/assets/screenshots/ios-shortcuts/05-dashlog-actions.webp" alt="단축어에 표시된 DashLog 동작: End Drive, Start Drive Log, Stop Drive Log" loading="lazy" width="660" height="1435" /></div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="read">
+            <div class="callout">
+              <span class="label">‘기기 중 아무거나’로 두지 마세요</span>
+              <p>
+                기기 중 아무거나로 두면 AirPods나 블루투스 스피커를 연결할 때도 주행이 시작됩니다. 차만 선택하세요.
+                그래도 엉뚱한 기록이 몇 개 생긴다면 10단계의 필터가 걸러 줍니다.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- STOP AUTOMATION -->
+        <section id="stop" class="reveal">
+          <div class="read">
+            <h2>자동화 2: 차와 연결이 끊기면 주행 종료</h2>
+            <p>시작만 자동으로 해 두면 집에 도착해서는 종료 버튼을 기억해야 합니다. 방금 고른 차를 한 번 더 선택하고, 이번에는 연결이 끊기는 순간에 맞춰 볼게요.</p>
+          </div>
+
+          <div class="walk">
+
+            <div class="wstep" id="step-6">
+              <div class="wtext">
+                <div class="num">6단계</div>
+                <h3>하나 더 만들고 ‘연결 해제될 때’로 바꾸기</h3>
+                <p>
+                  1~4단계를 되풀이합니다. 자동화, +, 자동화 칩, Bluetooth를 차례로 누르고 같은 차를 선택합니다.
+                  그다음 <strong>연결될 때</strong>를 탭해 <strong>연결 해제될 때</strong>(Disconnected)로 바꿉니다.
+                </p>
+              </div>
+              <div class="wshot">
+                <div class="phone">
+                  <div class="screen"><img src="../../../../dashlog/assets/screenshots/ios-shortcuts/06-disconnected.webp" alt="Bluetooth 트리거에서 Connected, Disconnected, Connected or Disconnected 중 하나를 고르는 메뉴" loading="lazy" width="660" height="1435" /></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="wstep" id="step-7">
+              <div class="wtext">
+                <div class="num">7단계</div>
+                <h3>주행 기록 종료 추가</h3>
+                <p>
+                  같은 방법으로 <strong>DashLog › 주행 기록 종료</strong>를 추가합니다. 실행 전에 확인은 계속 꺼 둡니다.
+                  뒤로 가기 화살표를 탭하면 저장됩니다.
+                </p>
+              </div>
+              <div class="wshot">
+                <div class="phone">
+                  <div class="screen"><img src="../../../../dashlog/assets/screenshots/ios-shortcuts/07-stop-drive-log.webp" alt="완성된 자동화: When Any Device is Disconnected일 때 DashLog의 Stop Drive Log 실행" loading="lazy" width="660" height="1435" /></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="wstep" id="step-8">
+              <div class="wtext">
+                <div class="num">8단계</div>
+                <h3>두 자동화가 켜져 있는지 확인</h3>
+                <p>
+                  이제 자동화 목록에 두 항목이 보입니다. 기기가 연결되면 <strong>주행 기록 시작</strong>을, 연결이
+                  해제되면 <strong>주행 기록 종료</strong>를 실행하는 자동화이며, 둘 다 스위치가 켜져 있습니다. 실제
+                  목록에는 내 차 이름이 나옵니다. 스크린샷은 기기 중 아무거나로 만든 것입니다. 나중에 자동 기록을 잠시
+                  멈추고 싶을 때도 이 스위치를 끄면 됩니다.
+                </p>
+              </div>
+              <div class="wshot">
+                <div class="phone">
+                  <div class="screen"><img src="../../../../dashlog/assets/screenshots/ios-shortcuts/08-automation-list.webp" alt="DashLog 자동화 두 개가 켜져 있는 자동화 목록: 연결 시 Start Drive Log, 연결 해제 시 Stop Drive Log" loading="lazy" width="660" height="1435" /></div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- DASHLOG -->
+        <section id="dashlog" class="reveal">
+          <div class="read">
+            <h2>DashLog에서 마무리</h2>
+            <p>이제 아이폰을 주머니에 넣어도 경로가 남도록 위치 권한을 확인합니다. 그다음은 선택 사항입니다. 집 앞에서 차를 잠깐 옮긴 기록까지 남기고 싶은지 생각해 보세요.</p>
+          </div>
+
+          <div class="walk">
+
+            <div class="wstep" id="step-9">
+              <div class="wtext">
+                <div class="num">9단계</div>
+                <h3>위치 접근을 ‘항상’으로 설정</h3>
+                <p>
+                  DashLog에서 <strong>설정 › 자동화 › 자동 기록 설정 방법</strong>(Settings › Automation › Auto-record
+                  setup guide)으로 이동합니다. 맨 위의 <strong>백그라운드 위치 권한</strong>(Background Location
+                  Permission) 카드에 위치 접근이 ‘항상’으로 설정되어 있는지 나옵니다. 그렇지 않다면 <strong>위치 권한
+                  허용</strong>(Allow location access)을 탭하고 <strong>항상</strong>을 선택하세요. 자동 주행은 앱이 닫혀
+                  있을 때 시작되므로, ‘항상’이 아니면 GPS가 기록되지 않습니다. 같은 화면에 <strong>단축어 앱
+                  열기</strong>(Open Shortcuts app) 버튼도 있습니다.
+                </p>
+              </div>
+              <div class="wshot">
+                <div class="phone">
+                  <div class="screen"><img src="../../../../dashlog/assets/screenshots/ios-shortcuts/09-location-always.webp" alt="위치 접근이 Always로 설정되지 않았다는 경고와 Allow location access 버튼이 있는 DashLog Auto Drive Logging 화면" loading="lazy" width="660" height="1435" /></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="wstep" id="step-10">
+              <div class="wtext">
+                <div class="num">10단계</div>
+                <h3>주행이 아닌 기록 빼기</h3>
+                <p>
+                  <strong>설정 › 자동화</strong>에서 <strong>짧은 자동 주행 제외</strong>(Skip short auto drives)는
+                  설정한 시간(기본 30초)보다 짧은 자동 주행을 빼고, <strong>최소 주행 거리</strong>(Minimum drive
+                  distance)는 거의 움직이지 않은 자동 주행을 뺍니다(기본값은 꺼짐). 시동을 켠 채 차에 앉아 있거나
+                  주차장에서 차를 몇 미터만 옮길 때 유용합니다. 직접 시작한 주행은 항상 남습니다.
+                </p>
+              </div>
+              <div class="wshot">
+                <div class="phone">
+                  <div class="screen"><img src="../../../../dashlog/assets/screenshots/ios-shortcuts/10-short-drive-filters.webp" alt="DashLog 설정의 Automation 섹션: Auto-record setup guide, 30초로 설정된 Skip short auto drives, 꺼져 있는 Minimum drive distance" loading="lazy" width="660" height="1435" /></div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- NEXT DRIVE -->
+        <section id="next-drive" class="read reveal">
+          <h2>다시 그 갈림길을 찾으려면</h2>
+          <p>처음엔 익숙한 길을 달릴 때 시험해 보세요. 차에 연결하고 출발하기 전에, 잠금 화면에서 기록이 시작됐는지 확인할 수 있습니다.</p>
+          <p><em>라이브 액티비티</em>(Live Activity)를 켜 두면 잠금 화면과 다이내믹 아일랜드에 상태가 표시되고, <em>시작·종료 알림</em>(Start &amp; end notifications)을 켜 두면 알림도 옵니다. 둘 다 설정 › 기록 도우미(Recording helper)에 있습니다.</p>
+          <p>돌아와 주차한 뒤에는 그날의 주행을 열고 지도에서 경로를 재생해 보세요. 사진에는 바다만 남았어도, 지도 위의 선을 따라가면 다리를 건너기 전에 꺾었는지 건넌 뒤에 꺾었는지 알 수 있습니다.</p>
+          <p><a class="inline" href="../log-every-drive-automatically/">경로를 GPX나 CSV로 내보내는 방법</a></p>
+        </section>
+
+        <!-- TROUBLESHOOTING -->
+        <section id="fix" class="read reveal">
+          <h2>주행이 기록되지 않았다면</h2>
+          <ul>
+            <li><strong>아무것도 시작되지 않았습니다.</strong> DashLog의 위치 접근이 ‘항상’인지(9단계), 두 자동화가 모두 켜져 있는지, 실행 전에 확인이 꺼져 있는지 확인하세요. iPhone이 실제로 차량 블루투스에 연결되는지도 확인하세요. 차가 켜져 있는 동안 설정 › Bluetooth에서 ‘연결됨’으로 표시되어야 합니다.</li>
+            <li><strong>헤드폰을 쓰면 주행이 시작됩니다.</strong> 트리거가 아직 기기 중 아무거나로 되어 있습니다. 자동화를 열고 차만 선택하세요(4단계).</li>
+            <li><strong>짧은 이동이 빠져 있습니다.</strong> 짧은 자동 주행 제외나 최소 주행 거리(10단계)의 기준보다 짧았을 수 있습니다. 이 설정을 낮추거나 끄세요.</li>
+            <li><strong>예상보다 늦게 주행이 끝났습니다.</strong> 연결이 끊길 때 차가 아직 움직이고 있으면 DashLog는 차가 멈출 때까지 기다립니다.</li>
+          </ul>
+        </section>
+
+        <!-- FAQ -->
+        <section id="faq" class="read reveal">
+          <h2>자주 묻는 질문</h2>
+          <div class="faq-list">
+            <details>
+              <summary>자동화가 작동하려면 DashLog를 열어 두어야 하나요?</summary>
+              <p>아니요. ‘주행 기록 시작’과 ‘주행 기록 종료’는 앱을 열지 않아도 백그라운드에서 실행됩니다. 다만 DashLog의 위치 접근은 ‘항상’으로 설정해야 합니다. 이 설정에서만 백그라운드에서 GPS가 기록되기 때문입니다.</p>
+            </details>
+            <details>
+              <summary>블루투스 대신 CarPlay를 써도 되나요?</summary>
+              <p>네, iPhone의 자동화 목록에 CarPlay 트리거가 있다면 쓸 수 있습니다. 단계는 같습니다. 시작 자동화는 CarPlay가 연결될 때, 종료 자동화는 연결 해제될 때로 설정합니다.</p>
+            </details>
+            <details>
+              <summary>차가 여러 대입니다. 자동화를 더 만들어야 하나요?</summary>
+              <p>꼭 그렇지는 않습니다. Bluetooth 트리거의 기기 목록에서 여러 기기를 선택할 수 있으므로, 시작 자동화 하나와 종료 자동화 하나로 모든 차를 처리할 수 있습니다. 차마다 한 쌍씩 따로 만들어도 됩니다.</p>
+            </details>
+            <details>
+              <summary>시동을 끄면 언제 기록이 멈추나요?</summary>
+              <p>연결이 끊기고 약 12초 뒤에 멈춥니다. 그 사이에 다시 연결되면 같은 주행이 이어집니다. 차가 아직 움직이고 있다면 차가 멈춘 뒤에 주행이 끝납니다.</p>
+            </details>
+            <details>
+              <summary>자동 기록은 어떻게 끄나요?</summary>
+              <p>단축어 › 자동화에서 두 자동화를 모두 끄거나 삭제하면 됩니다. DashLog에서 직접 주행을 시작하고 끝내는 것은 그대로 할 수 있습니다.</p>
+            </details>
+          </div>
+          <p style="margin-top:24px;">
+            Android에는 단축어 단계가 없습니다. DashLog 앱의 설정 › 자동화에서 차량 블루투스를 등록하면 됩니다. 더 많은
+            답은 <a class="inline" href="../../../dashlog/faq/">DashLog 자주 묻는 질문</a>에 있습니다.
+          </p>
+        </section>
+
+        <div class="read">
+          <div class="product" id="download">
+            <div class="icon"><img src="../../../../dashlog/assets/icons/favicon-180.png" alt="DashLog 앱 아이콘" loading="lazy" width="180" height="180" /></div>
+            <div>
+              <h3>DashLog — GPS 운행 기록 앱</h3>
+              <p>
+                CarPlay나 차량 블루투스로 경로, 거리, 속도, 통계를 자동으로 기록합니다. 기록은 기기 안에 남습니다.
+                계정도 구독도 없습니다.
+              </p>
+              <div class="actions">
+                <a class="primary" href="https://apps.apple.com/app/id6769706684" rel="noopener">App Store</a>
+                <a href="https://play.google.com/store/apps/details?id=com.grayforge.dashlog" rel="noopener">Google Play</a>
+                <a href="../../../dashlog/">제품 페이지</a>
+                <a href="../../../dashlog/faq/">자주 묻는 질문</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <section class="endcta read">
+          <h2>어떤 길을 남기고 싶으세요?</h2>
+          <p>설정하다 막힌 부분이나 기록을 남기고 싶은 순간이 있다면 메일로 들려주세요. DashLog를 만든 제가 직접 읽고 답합니다.</p>
+          <a class="mailto" href="mailto:grayforge.dev@gmail.com?subject=DashLog%20Shortcuts%20automation">grayforge.dev@gmail.com <span aria-hidden="true">↗</span></a>
+        </section>
+
+      </div>
+    </article>
+  </main>
+
+  <footer class="wrap">
+    <span>© 2026 GrayForge · 최종 업데이트 2026.12.12</span>
+    <div class="f-links">
+      <a href="../../">블로그</a>
+      <a href="../../../dashlog/">DashLog</a>
+      <a href="../../../noisyno/">NoisyNo</a>
+      <a href="../../../../dashlog/privacy_policy.html">개인정보</a>
+      <a href="mailto:grayforge.dev@gmail.com">문의</a>
+    </div>
+  </footer>
+
+  <script>
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e, i) => {
+        if (e.isIntersecting) {
+          setTimeout(() => e.target.classList.add('in'), i * 60);
+          io.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  </script>
+
+  <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "f5af55d04e8f4922adb9e2283f789940"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

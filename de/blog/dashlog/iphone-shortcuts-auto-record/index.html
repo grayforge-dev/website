@@ -1,0 +1,951 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- Primary SEO -->
+  <title>Fahrten automatisch aufzeichnen mit iPhone-Kurzbefehlen und CarPlay oder Bluetooth | GrayForge</title>
+  <meta name="description" content="Welche Straße möchtest du wiederfinden? So zeichnest du Fahrten mit iPhone-Kurzbefehlen auf. Und darum wartet DashLog nach einem Bluetooth-Abbruch rund 12 Sekunden." />
+  <meta name="keywords" content="Kurzbefehle Automation iPhone, CarPlay Automation, Bluetooth Automation, Fahrtaufzeichnung automatisch starten, Fahrten automatisch aufzeichnen iPhone, Fahrtaufzeichnung starten, DashLog Kurzbefehle, Fahrten-Tracker automatisch" />
+  <meta name="author" content="GrayForge" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="theme-color" content="#ECEDEA" />
+  <link rel="canonical" href="https://grayforge.app/de/blog/dashlog/iphone-shortcuts-auto-record/" />
+  <link rel="alternate" hreflang="en" href="https://grayforge.app/blog/dashlog/iphone-shortcuts-auto-record/" />
+  <link rel="alternate" hreflang="ko" href="https://grayforge.app/ko/blog/dashlog/iphone-shortcuts-auto-record/" />
+  <link rel="alternate" hreflang="ja" href="https://grayforge.app/ja/blog/dashlog/iphone-shortcuts-auto-record/" />
+  <link rel="alternate" hreflang="zh" href="https://grayforge.app/zh/blog/dashlog/iphone-shortcuts-auto-record/" />
+  <link rel="alternate" hreflang="es" href="https://grayforge.app/es/blog/dashlog/iphone-shortcuts-auto-record/" />
+  <link rel="alternate" hreflang="pt" href="https://grayforge.app/pt/blog/dashlog/iphone-shortcuts-auto-record/" />
+  <link rel="alternate" hreflang="fr" href="https://grayforge.app/fr/blog/dashlog/iphone-shortcuts-auto-record/" />
+  <link rel="alternate" hreflang="de" href="https://grayforge.app/de/blog/dashlog/iphone-shortcuts-auto-record/" />
+  <link rel="alternate" hreflang="x-default" href="https://grayforge.app/blog/dashlog/iphone-shortcuts-auto-record/" />
+
+  <!-- Inline SVG favicon: graphite square with an ember spark -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;utf8,&lt;svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'&gt;&lt;rect width='64' height='64' rx='12' fill='%2316181A'/&gt;&lt;path d='M32 14 L38 32 L32 27 L26 32 Z' fill='%23D9531E'/&gt;&lt;circle cx='32' cy='42' r='6' fill='%23E8743F'/&gt;&lt;/svg&gt;" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="GrayForge" />
+  <meta property="og:url" content="https://grayforge.app/de/blog/dashlog/iphone-shortcuts-auto-record/" />
+  <meta property="og:title" content="Für meine Fahrten drückt jetzt das iPhone auf Start" />
+  <meta property="og:description" content="Welche Straße möchtest du wiederfinden? So zeichnest du Fahrten mit iPhone-Kurzbefehlen auf. Und darum wartet DashLog nach einem Bluetooth-Abbruch rund 12 Sekunden." />
+  <meta property="og:image" content="https://grayforge.app/dashlog/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="de_DE" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ko_KR" />
+  <meta property="og:locale:alternate" content="ja_JP" />
+  <meta property="og:locale:alternate" content="zh_CN" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="pt_BR" />
+  <meta property="og:locale:alternate" content="fr_FR" />
+  <meta property="article:published_time" content="2026-12-11" />
+  <meta property="article:modified_time" content="2026-12-12" />
+  <meta property="article:author" content="GrayForge" />
+  <meta property="article:section" content="DashLog-Anleitung" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Für meine Fahrten drückt jetzt das iPhone auf Start" />
+  <meta name="twitter:description" content="Welche Straße möchtest du wiederfinden? So zeichnest du Fahrten mit iPhone-Kurzbefehlen auf. Und darum wartet DashLog nach einem Bluetooth-Abbruch rund 12 Sekunden." />
+  <meta name="twitter:image" content="https://grayforge.app/dashlog/og-image.png" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "@id": "https://grayforge.app/de/blog/dashlog/iphone-shortcuts-auto-record/#article",
+        "headline": "Für meine Fahrten drückt jetzt das iPhone auf Start",
+        "alternativeHeadline": "So zeichnest du jede Fahrt automatisch auf: iPhone-Kurzbefehle mit dem Bluetooth oder CarPlay deines Autos",
+        "description": "Welche Straße möchtest du wiederfinden? So zeichnest du Fahrten mit iPhone-Kurzbefehlen auf. Und darum wartet DashLog nach einem Bluetooth-Abbruch rund 12 Sekunden.",
+        "inLanguage": "de",
+        "datePublished": "2026-12-11",
+        "dateModified": "2026-12-12",
+        "wordCount": 1679,
+        "articleSection": "DashLog-Anleitung",
+        "keywords": "Kurzbefehle Automation iPhone, CarPlay Automation, Bluetooth Automation, Fahrtaufzeichnung automatisch starten, Fahrtaufzeichnung starten, Fahrtaufzeichnung beenden, DashLog",
+        "mainEntityOfPage": "https://grayforge.app/de/blog/dashlog/iphone-shortcuts-auto-record/",
+        "author": {"@type": "Organization", "@id": "https://grayforge.app/#organization", "name": "GrayForge", "url": "https://grayforge.app/"},
+        "publisher": {"@type": "Organization", "@id": "https://grayforge.app/#organization", "name": "GrayForge", "url": "https://grayforge.app/", "logo": {"@type": "ImageObject", "url": "https://grayforge.app/assets/grayforge-logo-512.png", "width": 512, "height": 512}},
+        "about": {"@id": "https://grayforge.app/dashlog/#app"},
+        "image": [
+          "https://grayforge.app/dashlog/og-image.png",
+          "https://grayforge.app/dashlog/assets/screenshots/ios-shortcuts/08-automation-list.webp"
+        ],
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [".route-summary", ".answer-card"]
+        },
+        "citation": [
+          "https://grayforge.app/dashlog/",
+          "https://grayforge.app/dashlog/faq/",
+          "https://apps.apple.com/app/id6769706684"
+        ]
+      },
+      {
+        "@type": "HowTo",
+        "@id": "https://grayforge.app/de/blog/dashlog/iphone-shortcuts-auto-record/#howto",
+        "name": "DashLog mit iPhone-Kurzbefehlen Fahrten automatisch aufzeichnen lassen",
+        "description": "Lege auf dem iPhone zwei Kurzbefehle-Automationen an: Die eine führt „Fahrtaufzeichnung starten“ von DashLog aus, wenn sich das Bluetooth des Autos verbindet, die andere „Fahrtaufzeichnung beenden“, wenn die Verbindung getrennt wird.",
+        "inLanguage": "de",
+        "totalTime": "PT3M",
+        "tool": [
+          {"@type": "HowToTool", "name": "iPhone mit der Kurzbefehle-App"},
+          {"@type": "HowToTool", "name": "DashLog für iPhone"}
+        ],
+        "step": [
+          {"@type": "HowToStep", "position": 1, "name": "Kurzbefehle › Automation öffnen", "text": "Öffne die Kurzbefehle-App, tippe auf „Automation“ und dann auf die Taste +.", "image": "https://grayforge.app/dashlog/assets/screenshots/ios-shortcuts/01-library.webp"},
+          {"@type": "HowToStep", "position": 2, "name": "Einen Auslöser hinzufügen", "text": "Tippe im neuen Kurzbefehl auf „Bearbeiten“, falls du gebeten wirst, einen Kurzbefehl zu beschreiben, und dann im Bereich mit den Aktionen auf den Chip „Automation“.", "image": "https://grayforge.app/dashlog/assets/screenshots/ios-shortcuts/02-add-trigger.webp"},
+          {"@type": "HowToStep", "position": 3, "name": "Bluetooth wählen", "text": "Tippe unter „Verbindungen“ auf „Bluetooth“.", "image": "https://grayforge.app/dashlog/assets/screenshots/ios-shortcuts/03-bluetooth-trigger.webp"},
+          {"@type": "HowToStep", "position": 4, "name": "Dein Auto auswählen", "text": "Tippe auf „Jedes Gerät“ und wähle dein Auto aus, lass „Verbunden“ stehen und „Vor dem Ausführen bestätigen“ ausgeschaltet.", "image": "https://grayforge.app/dashlog/assets/screenshots/ios-shortcuts/04-pick-car.webp"},
+          {"@type": "HowToStep", "position": 5, "name": "„Fahrtaufzeichnung starten“ hinzufügen", "text": "Tippe in der App-Liste auf „DashLog“ und dann auf „Fahrtaufzeichnung starten“. Geh zurück; die Automation speichert sich von selbst.", "image": "https://grayforge.app/dashlog/assets/screenshots/ios-shortcuts/05-dashlog-actions.webp"},
+          {"@type": "HowToStep", "position": 6, "name": "Die Stopp-Automation anlegen", "text": "Wiederhole die ersten vier Schritte mit demselben Auto und ändere dann „Verbunden“ in „getrennt“.", "image": "https://grayforge.app/dashlog/assets/screenshots/ios-shortcuts/06-disconnected.webp"},
+          {"@type": "HowToStep", "position": 7, "name": "„Fahrtaufzeichnung beenden“ hinzufügen", "text": "Füge die DashLog-Aktion „Fahrtaufzeichnung beenden“ hinzu und geh zurück.", "image": "https://grayforge.app/dashlog/assets/screenshots/ios-shortcuts/07-stop-drive-log.webp"},
+          {"@type": "HowToStep", "position": 8, "name": "Beide Automationen prüfen", "text": "Die Liste unter „Automation“ zeigt beide Automationen, eingeschaltet.", "image": "https://grayforge.app/dashlog/assets/screenshots/ios-shortcuts/08-automation-list.webp"},
+          {"@type": "HowToStep", "position": 9, "name": "Standortzugriff auf „Immer“ stellen", "text": "Öffne in DashLog Einstellungen › Automatisierung › Anleitung zur Auto-Aufzeichnung und prüfe, ob der Standortzugriff auf „Immer“ steht.", "image": "https://grayforge.app/dashlog/assets/screenshots/ios-shortcuts/09-location-always.webp"},
+          {"@type": "HowToStep", "position": 10, "name": "Fehlaufzeichnungen aussortieren", "text": "Stelle unter Einstellungen › Automatisierung „Kurze automatische Fahrten auslassen“ und „Mindeststrecke“ ein, wenn kurze automatische Fahrten nicht gespeichert werden sollen.", "image": "https://grayforge.app/dashlog/assets/screenshots/ios-shortcuts/10-short-drive-filters.webp"}
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://grayforge.app/de/blog/dashlog/iphone-shortcuts-auto-record/#breadcrumbs",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "GrayForge", "item": "https://grayforge.app/"},
+          {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://grayforge.app/de/blog/"},
+          {"@type": "ListItem", "position": 3, "name": "DashLog", "item": "https://grayforge.app/de/blog/dashlog/"},
+          {"@type": "ListItem", "position": 4, "name": "Automatisch aufzeichnen mit Kurzbefehlen", "item": "https://grayforge.app/de/blog/dashlog/iphone-shortcuts-auto-record/"}
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://grayforge.app/de/blog/dashlog/iphone-shortcuts-auto-record/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Muss DashLog geöffnet sein, damit die Automation funktioniert?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nein. „Fahrtaufzeichnung starten“ und „Fahrtaufzeichnung beenden“ laufen im Hintergrund, ohne dass sich die App öffnet. Der Standortzugriff für DashLog muss auf „Immer“ stehen, denn nur mit dieser Einstellung wird GPS im Hintergrund aufgezeichnet."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Kann ich CarPlay statt Bluetooth verwenden?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ja, wenn dein iPhone in der Liste der Automationen einen CarPlay-Auslöser anbietet. Die Schritte sind dieselben: Bei der Start-Automation löst das Verbinden mit CarPlay aus, bei der Stopp-Automation das Trennen."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Ich fahre mehr als ein Auto. Brauche ich mehr Automationen?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nicht unbedingt. In der Geräteliste des Bluetooth-Auslösers kannst du mehrere Geräte auswählen, sodass eine Start- und eine Stopp-Automation alle Autos abdecken. Ein eigenes Paar pro Auto funktioniert auch."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Wann endet die Aufzeichnung, nachdem ich das Auto ausgeschaltet habe?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Etwa 12 Sekunden, nachdem die Verbindung abgebrochen ist. Verbindet sich das iPhone in dieser Zeit wieder, läuft dieselbe Fahrt weiter. Fährt das Auto noch, endet die Fahrt, sobald es steht."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Wie schalte ich die automatische Aufzeichnung aus?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Schalte unter Kurzbefehle › Automation beide Automationen aus oder lösche sie. Fahrten kannst du in DashLog weiterhin selbst starten und beenden."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=optional" rel="stylesheet" />
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --paper:   #ECEDEA;
+      --paper-2: #E4E5E1;
+      --panel:   #F4F4F2;
+      --ink:     #16181A;
+      --ink-2:   #393D40;
+      --muted:   #6C7176;
+      --line:    #CDCFCA;
+      --line-2:  #BCBEB8;
+      --ember:   #D9531E;
+      --ember-d: #B5400F;
+
+      --serif: 'Fraunces', Georgia, 'Times New Roman', serif;
+      --sans:  'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif;
+      --wrap:  1120px;
+      --read:  720px;
+    }
+
+    html { scroll-behavior: smooth; scroll-padding-top: 70px; }
+    body {
+      font-family: var(--sans);
+      background: var(--paper);
+      color: var(--ink);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      overflow-wrap: break-word;
+      overflow-x: hidden;
+    }
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; display: block; }
+    ::selection { background: var(--ink); color: var(--paper); }
+
+    .wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 32px; }
+    .read { max-width: var(--read); margin-left: auto; margin-right: auto; }
+
+    .label {
+      font-size: 0.72rem; font-weight: 600;
+      letter-spacing: 0.18em; text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    /* ===== TOP BAR ===== */
+    header.site {
+      position: sticky; top: 0; z-index: 50;
+      background: color-mix(in srgb, var(--paper) 88%, transparent);
+      backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--line);
+    }
+    .bar { display: flex; align-items: center; justify-content: space-between; height: 66px; }
+    .wordmark { display: flex; align-items: center; gap: 10px; font-weight: 600; }
+    .wordmark .mark { width: 24px; height: 24px; }
+    .wordmark .name { font-family: var(--serif); font-size: 1.3rem; font-weight: 600; letter-spacing: -0.01em; }
+    .wordmark .sub { font-family: var(--serif); font-size: 1.3rem; font-weight: 400; font-style: italic; color: var(--muted); }
+    .topnav { display: flex; gap: 30px; }
+    .topnav a {
+      font-size: 0.82rem; font-weight: 500; color: var(--ink-2);
+      letter-spacing: 0.02em; position: relative; padding: 4px 0;
+    }
+    .topnav a::after {
+      content: ''; position: absolute; left: 0; bottom: 0; width: 0; height: 1px;
+      background: var(--ink); transition: width 0.25s ease;
+    }
+    .topnav a:hover::after { width: 100%; }
+
+    /* ===== BREADCRUMB ===== */
+    .crumbs { padding-top: 34px; font-size: 0.8rem; color: var(--muted); display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    .crumbs a { border-bottom: 1px solid transparent; transition: border-color 0.2s, color 0.2s; }
+    .crumbs a:hover { color: var(--ink); border-color: var(--line-2); }
+    .crumbs .sep { color: var(--line-2); }
+    .crumbs .here { color: var(--ink-2); }
+
+    /* ===== HERO ===== */
+    .hero { padding: 26px 0 60px; border-bottom: 1px solid var(--line); }
+    .kicker { display: inline-flex; align-items: center; gap: 9px; margin-bottom: 22px; }
+    .kicker .tick { width: 6px; height: 6px; border-radius: 50%; background: var(--ember); }
+    h1 {
+      font-family: var(--serif); font-weight: 500;
+      font-size: clamp(2.1rem, 5vw, 3.9rem);
+      line-height: 1.06; letter-spacing: -0.025em;
+      max-width: 25ch; margin-bottom: 28px; text-wrap: balance;
+      font-optical-sizing: auto;
+    }
+    h1 .spark { color: var(--ember); }
+    .lede {
+      max-width: 60ch;
+      font-size: clamp(1.08rem, 1.7vw, 1.32rem);
+      color: var(--ink-2); line-height: 1.62;
+    }
+    .route-summary { margin-top: 18px; max-width: 68ch; font-size: 1.05rem; color: var(--ink-2); }
+    .skip { display: inline-block; margin-top: 18px; color: var(--ember-d); text-decoration: underline; text-underline-offset: 4px; }
+    :lang(ko):is(h1, h2, h3, p) { word-break: keep-all; }
+    :is(h1, h2):is(:lang(ja), :lang(zh), :lang(ko)) { line-height: 1.25; max-width: 15em; }
+    .metabar {
+      margin-top: 34px; display: flex; flex-wrap: wrap; gap: 10px 26px;
+      align-items: center; font-size: 0.82rem; color: var(--muted);
+    }
+    .metabar .m { display: inline-flex; align-items: center; gap: 8px; }
+    .metabar .dot { width: 4px; height: 4px; border-radius: 50%; background: var(--line-2); }
+
+    /* ===== ANSWER CARD ===== */
+    .answer-card {
+      margin-top: 40px; max-width: 68ch;
+      display: grid; grid-template-columns: auto 1fr; gap: 22px;
+      padding: 26px 28px;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-left: 3px solid var(--ember);
+      border-radius: 4px;
+    }
+    .answer-card .q { font-family: var(--serif); font-size: 1.7rem; color: var(--ember); line-height: 1; }
+    .answer-card .short { font-size: 0.72rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); margin-bottom: 8px; }
+    .answer-card p { margin: 0; font-size: 1.02rem; color: var(--ink-2); line-height: 1.65; }
+    .answer-card strong { color: var(--ink); font-weight: 600; }
+
+    /* ===== TOC ===== */
+    .toc { padding: 44px 0; border-bottom: 1px solid var(--line); }
+    .toc .toc-inner { display: grid; grid-template-columns: 200px 1fr; gap: 40px; }
+    .toc .label { display: block; }
+    .toc .aside-note { margin-top: 10px; font-size: 0.9rem; color: var(--muted); max-width: 22ch; }
+    .toc ol { list-style: none; counter-reset: toc; display: grid; gap: 2px; }
+    .toc li { counter-increment: toc; }
+    .toc li a {
+      display: flex; align-items: baseline; gap: 16px;
+      padding: 12px 0; border-top: 1px solid var(--line);
+      transition: color 0.2s;
+    }
+    .toc li:first-child a { border-top: none; }
+    .toc li a::before {
+      content: counter(toc, decimal-leading-zero);
+      font-family: var(--serif); font-size: 0.9rem; color: var(--ember); min-width: 24px;
+    }
+    .toc li a .t { font-family: var(--serif); font-size: 1.15rem; font-weight: 500; }
+    .toc li a:hover .t { color: var(--ember); }
+
+    /* ===== ARTICLE ===== */
+    article { padding: 12px 0 24px; }
+    article section { padding: 56px 0; border-bottom: 1px solid var(--line); }
+    article section:last-child { border-bottom: none; }
+    h2 {
+      font-family: var(--serif); font-weight: 500;
+      font-size: clamp(1.7rem, 3.4vw, 2.6rem);
+      line-height: 1.12; letter-spacing: -0.02em;
+      margin-bottom: 22px; max-width: 24ch;
+    }
+    h3 { font-family: var(--serif); font-weight: 600; font-size: 1.3rem; letter-spacing: -0.01em; margin: 30px 0 10px; }
+    article p { font-size: 1.05rem; color: var(--ink-2); margin-bottom: 18px; max-width: 68ch; }
+    article a.inline { color: var(--ember-d); border-bottom: 1px solid color-mix(in srgb, var(--ember) 40%, transparent); transition: border-color 0.2s; }
+    article a.inline:hover { border-bottom-color: var(--ember); }
+    article ul { list-style: none; margin: 20px 0; max-width: 66ch; }
+    article ul li {
+      position: relative; padding-left: 24px; margin: 11px 0;
+      font-size: 1.03rem; color: var(--ink-2);
+    }
+    article ul li::before {
+      content: ''; position: absolute; left: 2px; top: 0.72em;
+      width: 6px; height: 6px; border-radius: 50%; background: var(--ember);
+    }
+    article ul li strong { color: var(--ink); font-weight: 600; }
+
+    /* ===== COMPARE ===== */
+    .compare { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 30px; }
+    .compare-card {
+      padding: 26px; border: 1px solid var(--line); border-radius: 6px;
+      background: var(--panel);
+    }
+    .compare-card.good { border-color: var(--line-2); box-shadow: inset 3px 0 0 var(--ember); }
+    .compare-card .tag {
+      font-size: 0.7rem; letter-spacing: 0.14em; text-transform: uppercase;
+      color: var(--muted); margin-bottom: 12px;
+    }
+    .compare-card.good .tag { color: var(--ember-d); }
+    .compare-card h4 { font-family: var(--serif); font-weight: 500; font-size: 1.35rem; margin-bottom: 10px; letter-spacing: -0.01em; }
+    .compare-card p { font-size: 0.98rem; color: var(--ink-2); margin: 0; max-width: none; }
+
+    /* ===== WALKTHROUGH with phone screenshots ===== */
+    .walk { margin-top: 34px; display: flex; flex-direction: column; }
+    .wstep {
+      display: flex; align-items: center; gap: 56px;
+      padding: 48px 0; border-top: 1px solid var(--line);
+    }
+    .wstep:first-child { border-top: none; padding-top: 12px; }
+    .wstep:nth-child(even) { flex-direction: row-reverse; }
+    .wtext { flex: 1 1 320px; }
+    .wtext .num {
+      font-family: var(--serif); font-size: 0.85rem; font-weight: 500;
+      letter-spacing: 0.16em; text-transform: uppercase; color: var(--ember-d);
+      margin-bottom: 12px; display: flex; align-items: center; gap: 10px;
+    }
+    .wtext .num::after { content: ''; flex: 1; height: 1px; background: var(--line); max-width: 60px; }
+    .wtext h3 { margin-top: 0; font-size: 1.55rem; font-weight: 500; }
+    .wtext p { margin-bottom: 0; font-size: 1.03rem; }
+    .wshot { flex: 0 0 218px; display: flex; justify-content: center; }
+
+    /* graphite phone frame — cropped to the content area so the screens don't
+       leave big empty space next to the text */
+    .phone {
+      width: 100%; max-width: 218px;
+      background: var(--ink);
+      padding: 8px;
+      border-radius: 34px;
+      box-shadow: 0 30px 60px -24px rgba(22,24,26,0.55), 0 2px 0 rgba(255,255,255,0.04) inset, 0 0 0 1px rgba(22,24,26,0.5);
+    }
+    .phone .screen { border-radius: 27px; overflow: hidden; background: #F4EDE2; aspect-ratio: 100 / 150; }
+    .phone .screen img { width: 100%; height: 100%; object-fit: cover; object-position: top center; display: block; }
+    .phone .screen.center img { object-position: center; }
+
+    /* ===== PRODUCT CARD ===== */
+    .product {
+      margin-top: 40px; display: grid; grid-template-columns: 64px 1fr; gap: 22px;
+      align-items: start; padding: 28px; border: 1px solid var(--line);
+      border-radius: 8px; background: var(--panel);
+    }
+    .product .icon { width: 64px; height: 64px; border-radius: 15px; overflow: hidden; border: 1px solid var(--line); box-shadow: 0 2px 6px rgba(22,24,26,0.12); }
+    .product h3 { margin: 0 0 8px; font-size: 1.4rem; }
+    .product p { font-size: 0.98rem; margin-bottom: 0; max-width: 60ch; }
+    .actions { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 10px; }
+    .actions a {
+      font-size: 0.82rem; font-weight: 500; color: var(--ink-2);
+      border: 1px solid var(--line-2); border-radius: 100px; padding: 8px 15px;
+      transition: color 0.2s, border-color 0.2s, background 0.2s;
+    }
+    .actions a:hover { color: var(--paper); background: var(--ink); border-color: var(--ink); }
+    .actions a.primary { color: var(--paper); background: var(--ember); border-color: var(--ember); }
+    .actions a.primary:hover { background: var(--ember-d); border-color: var(--ember-d); }
+
+    /* ===== CALLOUT ===== */
+    .callout {
+      margin: 30px 0 0; padding: 24px 28px;
+      background: var(--panel); border: 1px solid var(--line);
+      border-left: 3px solid var(--ember); border-radius: 4px;
+    }
+    .callout .label { display: block; margin-bottom: 8px; }
+    .callout p { margin: 0; font-size: 1.02rem; color: var(--ink-2); max-width: none; }
+
+    /* ===== SOURCES ===== */
+    .sources { margin-top: 26px; display: flex; flex-direction: column; }
+    .source {
+      display: grid; grid-template-columns: 30px 1fr auto; gap: 20px; align-items: center;
+      padding: 20px 12px; border-top: 1px solid var(--line); margin: 0 -12px;
+      transition: background 0.2s;
+    }
+    .source:first-child { border-top: none; }
+    .source:hover { background: var(--panel); }
+    .source .n { font-family: var(--serif); font-size: 0.95rem; color: var(--muted); }
+    .source b { font-family: var(--serif); font-weight: 500; font-size: 1.1rem; display: block; }
+    .source span { display: block; color: var(--muted); font-size: 0.88rem; margin-top: 2px; }
+    .source .go { color: var(--ember); font-family: var(--serif); font-size: 1rem; white-space: nowrap; }
+    .source:hover .go { color: var(--ember-d); }
+
+    /* ===== FAQ ===== */
+    .faq-list { margin-top: 26px; }
+    .faq-list details {
+      border-top: 1px solid var(--line); padding: 6px 0;
+    }
+    .faq-list details[open] { padding-bottom: 8px; }
+    .faq-list summary {
+      cursor: pointer; list-style: none; padding: 18px 40px 18px 0; position: relative;
+      font-family: var(--serif); font-weight: 500; font-size: 1.2rem; color: var(--ink);
+    }
+    .faq-list summary::-webkit-details-marker { display: none; }
+    .faq-list summary::after {
+      content: '+'; position: absolute; right: 4px; top: 50%; transform: translateY(-50%);
+      font-family: var(--sans); font-size: 1.4rem; color: var(--ember); transition: transform 0.25s ease;
+    }
+    .faq-list details[open] summary::after { transform: translateY(-50%) rotate(45deg); }
+    .faq-list details p { margin: 0 0 14px; color: var(--ink-2); font-size: 1.02rem; max-width: 66ch; }
+
+    /* ===== END CTA ===== */
+    .endcta { padding: 72px 0 0; }
+    .endcta h2 { max-width: 20ch; }
+    .endcta .mailto {
+      display: inline-flex; align-items: center; gap: 10px;
+      font-family: var(--serif); font-size: 1.2rem; font-weight: 500;
+      border-bottom: 2px solid var(--ink); padding-bottom: 4px; margin-top: 6px;
+      transition: color 0.2s, border-color 0.2s;
+    }
+    .endcta .mailto:hover { color: var(--ember); border-color: var(--ember); }
+
+    /* ===== FOOTER ===== */
+    footer {
+      margin-top: 72px; border-top: 1px solid var(--line);
+      padding: 30px 0 48px; display: flex; align-items: center; justify-content: space-between;
+      flex-wrap: wrap; gap: 16px; font-size: 0.82rem; color: var(--muted);
+    }
+    footer .f-links { display: flex; gap: 22px; flex-wrap: wrap; }
+    footer .f-links a { transition: color 0.2s; }
+    footer .f-links a:hover { color: var(--ink); }
+
+    /* ===== REVEAL ===== */
+    .reveal { opacity: 0; transform: translateY(18px); transition: opacity 0.6s ease, transform 0.6s ease; }
+    .reveal.in { opacity: 1; transform: translateY(0); }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 900px) {
+      .toc .toc-inner { grid-template-columns: 1fr; gap: 20px; }
+    }
+    @media (max-width: 820px) {
+      .topnav { display: none; }
+      .wstep, .wstep:nth-child(even) { flex-direction: column; gap: 30px; align-items: flex-start; padding: 40px 0; }
+      .wshot { align-self: center; }
+    }
+    @media (max-width: 620px) {
+      .wrap { padding: 0 22px; }
+      .answer-card { grid-template-columns: 1fr; gap: 14px; }
+      .compare { grid-template-columns: 1fr; }
+      .product { grid-template-columns: 1fr; }
+      .source { grid-template-columns: 24px 1fr; }
+      .source .go { grid-column: 2; justify-self: start; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== TOP BAR ===== -->
+  <header class="site">
+    <div class="wrap bar">
+      <a class="wordmark" href="../../../../" aria-label="GrayForge Startseite">
+        <svg class="mark" viewBox="0 0 64 64" aria-hidden="true">
+          <rect width="64" height="64" rx="12" fill="#16181A"/>
+          <path d="M32 14 L38 32 L32 27 L26 32 Z" fill="#D9531E"/>
+          <circle cx="32" cy="42" r="6" fill="#E8743F"/>
+        </svg>
+        <span class="name">GrayForge</span>
+        <span class="sub">Journal</span>
+      </a>
+      <nav class="topnav" aria-label="Hauptnavigation">
+        <a href="../../">Blog</a>
+        <a href="../../../dashlog/">DashLog</a>
+        <a href="../../../noisyno/">NoisyNo</a>
+        <a href="#download">Herunterladen</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+      <div class="wrap">
+        <nav class="crumbs" aria-label="Brotkrümelnavigation">
+          <a href="../../../../">GrayForge</a>
+          <span class="sep">/</span>
+          <a href="../../">Blog</a>
+          <span class="sep">/</span>
+          <a href="../">DashLog</a>
+          <span class="sep">/</span>
+          <span class="here">Automatisch aufzeichnen mit Kurzbefehlen</span>
+        </nav>
+
+        <div class="kicker" style="margin-top:26px;">
+          <span class="tick"></span>
+          <span class="label">DashLog · iPhone-Kurzbefehle</span>
+        </div>
+
+        <h1>Für meine Fahrten drückt jetzt das iPhone auf Start<span class="spark">.</span></h1>
+
+        <p class="lede">„Sind wir vor der Brücke abgebogen oder danach?“ Du weißt noch genau, wie plötzlich das Meer vor dir lag. Aber wo war die Abzweigung zu dieser Straße? Du blätterst durch deine Fotos. Lauter Bilder vom Meer.</p>
+        <p class="route-summary">Damit du die Abzweigung wiederfindest, kannst du auf dem iPhone in der App Kurzbefehle zwei Automationen einrichten. Die erste startet die Routenaufzeichnung in DashLog, sobald sich dein iPhone per Bluetooth mit dem Auto verbindet. Die zweite gibt DashLog bei der Trennung das Signal zum Beenden. Die Route bleibt auf deinem iPhone. Ein Konto oder Abo brauchst du dafür nicht.</p>
+        <a class="skip" href="#before">Direkt zur Einrichtung in Kurzbefehle <span aria-hidden="true">↓</span></a>
+
+        <div class="metabar">
+          <span class="m">Veröffentlicht 2026.12.11</span>
+          <span class="dot"></span>
+          <span class="m">~6 Min. Lesezeit</span>
+          <span class="dot"></span>
+          <span class="m">iOS 27 · DashLog 1.4.10</span>
+          <span class="dot"></span>
+          <span class="m" data-lang-links style="display:inline-block;max-width:100%;line-height:1.8;">Auch auf: <a href="../../../../blog/dashlog/iphone-shortcuts-auto-record/" hreflang="en" lang="en" style="text-decoration:underline;text-underline-offset:3px;">English</a> · <a href="../../../../ko/blog/dashlog/iphone-shortcuts-auto-record/" hreflang="ko" lang="ko" style="text-decoration:underline;text-underline-offset:3px;">한국어</a> · <a href="../../../../ja/blog/dashlog/iphone-shortcuts-auto-record/" hreflang="ja" lang="ja" style="text-decoration:underline;text-underline-offset:3px;">日本語</a> · <a href="../../../../zh/blog/dashlog/iphone-shortcuts-auto-record/" hreflang="zh" lang="zh" style="text-decoration:underline;text-underline-offset:3px;">中文</a> · <a href="../../../../es/blog/dashlog/iphone-shortcuts-auto-record/" hreflang="es" lang="es" style="text-decoration:underline;text-underline-offset:3px;">Español</a> · <a href="../../../../pt/blog/dashlog/iphone-shortcuts-auto-record/" hreflang="pt" lang="pt" style="text-decoration:underline;text-underline-offset:3px;">Português</a> · <a href="../../../../fr/blog/dashlog/iphone-shortcuts-auto-record/" hreflang="fr" lang="fr" style="text-decoration:underline;text-underline-offset:3px;">Français</a></span>
+        </div>
+      </div>
+    </section>
+
+    <article>
+      <div class="wrap">
+        <section class="read">
+          <h2>Die schönsten Umwege plant man selten</h2>
+          <p>Hättest du eine Fahrt an der Küste geplant, hättest du vor der Abfahrt vielleicht an die Starttaste gedacht. Aber was, wenn du nur ein Lokal fürs Mittagessen gesucht hast? Bis jemand sagt „Hier müssen wir noch mal hin“, liegt die Abzweigung schon Kilometer hinter euch.</p>
+          <p>Bei der Entwicklung von DashLog hat mich an dieser Taste vor allem der Zeitpunkt gestört. Schon vor der Abfahrt soll ich wissen, welche Strecke ich später noch einmal sehen möchte. Das entscheide ich lieber, wenn ich wieder zu Hause bin.</p>
+          <p>Der Start war leicht zu bestimmen. Noch bevor das erste Lied läuft, verbindet sich das iPhone mit dem Auto. Schwieriger war die Frage: Wann ist eine Fahrt wirklich zu Ende?</p>
+
+          <h2 style="margin-top:40px;">Warum DashLog 12 Sekunden wartet</h2>
+          <p>Stell dir vor, Bluetooth fällt für fünf Sekunden aus und verbindet sich dann wieder. Für das iPhone sind das zwei Ereignisse: Verbindung getrennt, Verbindung hergestellt. Du fährst währenddessen einfach dieselbe Straße entlang. Würde die Aufzeichnung sofort enden, stünden im Fahrtenbuch zwei Fahrten statt einer.</p>
+          <p>Deshalb wartet DashLog nach dem Signal zum Beenden rund 12 Sekunden. Kommt die Verbindung in dieser Zeit zurück, läuft die Aufzeichnung als dieselbe Fahrt weiter. Bleibt die Verbindung weg und das Auto fährt noch, wartet DashLog, bis es steht.</p>
+          <p>Es geht auch andersherum. Du stellst das Auto eine Parklücke weiter und hast schon eine neue Fahrt im Buch. Ob solche kurzen Wege zählen sollen, kannst du nach Dauer oder Strecke entscheiden. Wo das geht, zeige ich dir im letzten Screenshot.</p>
+        </section>
+
+        <nav class="toc">
+          <div class="toc-inner">
+            <div>
+              <span class="label">In dieser Anleitung</span>
+              <p class="aside-note">Parke das Auto und geh die Schritte auf deinem iPhone durch.</p>
+            </div>
+            <ol>
+              <li><a href="#before"><span class="t">Bevor du anfängst</span></a></li>
+              <li><a href="#start"><span class="t">Automation 1: Start, sobald sich das Auto verbindet</span></a></li>
+              <li><a href="#stop"><span class="t">Automation 2: Stopp, wenn die Verbindung getrennt wird</span></a></li>
+              <li><a href="#dashlog"><span class="t">In DashLog fertig einrichten</span></a></li>
+              <li><a href="#next-drive"><span class="t">Die Abzweigung wiederfinden</span></a></li>
+              <li><a href="#fix"><span class="t">Wenn eine Fahrt nicht aufgezeichnet wurde</span></a></li>
+              <li><a href="#faq"><span class="t">Häufige Fragen</span></a></li>
+            </ol>
+          </div>
+        </nav>
+
+        <!-- BEFORE -->
+        <section id="before" class="read reveal">
+          <h2>Bevor du anfängst</h2>
+          <p>Installiere DashLog und kopple dein iPhone per Bluetooth mit dem Auto, damit es in der Geräteliste auftaucht. Öffne dann die App Kurzbefehle von Apple.</p>
+          <div class="answer-card">
+            <div class="q" aria-hidden="true">↳</div>
+            <div>
+              <div class="short">Die Einstellungen auf einen Blick</div>
+              <p>
+                Öffne in der App Kurzbefehle (Shortcuts) den Bereich <strong>Automation</strong> und lege zwei
+                Automationen mit dem Auslöser <strong>Bluetooth</strong> an: <strong>Wenn [dein Auto] verbunden ist →
+                DashLog: Fahrtaufzeichnung starten</strong> (Start Drive Log) und <strong>Wenn [dein Auto] getrennt ist →
+                DashLog: Fahrtaufzeichnung beenden</strong> (Stop Drive Log). Lass „Vor dem Ausführen bestätigen“
+                (Confirm Before Run) ausgeschaltet und stell den Standortzugriff von DashLog auf <strong>Immer</strong>
+                (Always).
+              </p>
+            </div>
+          </div>
+          <div class="callout">
+            <span class="label">Zu den Screenshots</span>
+            <p>
+              Sie stammen aus iOS 27 auf Englisch. Auf einem iPhone mit deutscher Sprache heißen die Einträge anders,
+              deshalb steht beim ersten Vorkommen der englische Name in Klammern. In älteren iOS-Versionen ist
+              Automation unter Umständen ein Tab unten in der Kurzbefehle-App, und die Liste der Auslöser bietet neben
+              Bluetooth eventuell auch CarPlay an. Statt eines Schalters „Vor dem Ausführen bestätigen“ (Confirm Before
+              Run) gibt es dort die Option „Sofort ausführen“ (Run Immediately), die du einschaltest. Die
+              DashLog-Aktionen sind dieselben.
+            </p>
+          </div>
+        </section>
+
+        <!-- START AUTOMATION -->
+        <section id="start" class="reveal">
+          <div class="read">
+            <h2>Automation 1: eine Fahrt starten, sobald sich das Auto verbindet</h2>
+            <p>Achte hier vor allem auf die Geräteauswahl. Du möchtest schließlich nicht jedes Mal eine Fahrt aufzeichnen, wenn du deine Kopfhörer aufsetzt.</p>
+          </div>
+
+          <div class="walk">
+
+            <div class="wstep" id="step-1">
+              <div class="wtext">
+                <div class="num">Schritt 01</div>
+                <h3>Kurzbefehle › Automation öffnen</h3>
+                <p>
+                  Öffne die App <strong>Kurzbefehle</strong>. Tippe in der Liste <strong>Mediathek</strong> (Library)
+                  auf <strong>Automation</strong> und dann unten auf dem Bildschirm auf die Taste <strong>+</strong>.
+                </p>
+              </div>
+              <div class="wshot">
+                <div class="phone">
+                  <div class="screen"><img src="../../../../dashlog/assets/screenshots/ios-shortcuts/01-library.webp" alt="Mediathek der Kurzbefehle-App mit dem Eintrag Automation und DashLog unter Apps" loading="lazy" width="660" height="1435" /></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="wstep" id="step-2">
+              <div class="wtext">
+                <div class="num">Schritt 02</div>
+                <h3>Einen Auslöser hinzufügen</h3>
+                <p>
+                  Ein neuer Kurzbefehl öffnet sich. Wenn du zuerst gebeten wirst, <em>einen Kurzbefehl zu
+                  beschreiben</em> (describe a shortcut), tippe oben rechts auf <strong>Bearbeiten</strong> (Edit), um
+                  ihn selbst zu bauen. Tippe dann im Bereich unten auf den Chip <strong>Automation</strong> — dort
+                  findest du die Auslöser.
+                </p>
+              </div>
+              <div class="wshot">
+                <div class="phone">
+                  <div class="screen"><img src="../../../../dashlog/assets/screenshots/ios-shortcuts/02-add-trigger.webp" alt="Editor eines neuen Kurzbefehls mit dem Chip Automation und weiteren Kategorien im unteren Bereich" loading="lazy" width="660" height="1435" /></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="wstep" id="step-3">
+              <div class="wtext">
+                <div class="num">Schritt 03</div>
+                <h3>Bluetooth wählen</h3>
+                <p>
+                  Scrolle zu <strong>Verbindungen</strong> (Connectivity) und tippe auf <strong>Bluetooth</strong>. Im
+                  Beispieltext geht es sogar um ein Gerät, das sich mit AirPods verbindet — wir richten den Auslöser
+                  stattdessen auf das Auto. Wenn dein iPhone einen Auslöser <strong>CarPlay</strong> anbietet, kannst du
+                  auch den nehmen; die restlichen Schritte sind gleich.
+                </p>
+              </div>
+              <div class="wshot">
+                <div class="phone">
+                  <div class="screen"><img src="../../../../dashlog/assets/screenshots/ios-shortcuts/03-bluetooth-trigger.webp" alt="Liste der Automationsauslöser mit Flugmodus, WLAN, Bluetooth und Tastatur unter Verbindungen" loading="lazy" width="660" height="1435" /></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="wstep" id="step-4">
+              <div class="wtext">
+                <div class="num">Schritt 04</div>
+                <h3>Auto auswählen und „Verbunden“ lassen</h3>
+                <p>
+                  Im Auslöser stehen jetzt <strong>Jedes Gerät</strong> (Any Device) und <strong>Verbunden</strong>
+                  (Connected). Tippe auf <strong>Jedes Gerät</strong> und wähle dein Auto aus; wenn du mehrere Autos
+                  fährst, wähle mehrere aus. Lass <strong>Verbunden</strong> so stehen. Der Schalter
+                  <strong>Automation</strong> bleibt an und <strong>Vor dem Ausführen bestätigen</strong> aus. So läuft
+                  die Automation, ohne dich während der Fahrt zu fragen.
+                </p>
+              </div>
+              <div class="wshot">
+                <div class="phone">
+                  <div class="screen"><img src="../../../../dashlog/assets/screenshots/ios-shortcuts/04-pick-car.webp" alt="Bluetooth-Auslöser mit Jedes Gerät und Verbunden, Automation eingeschaltet und Vor dem Ausführen bestätigen ausgeschaltet" loading="lazy" width="660" height="1435" /></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="wstep" id="step-5">
+              <div class="wtext">
+                <div class="num">Schritt 05</div>
+                <h3>DashLog-Aktion „Fahrtaufzeichnung starten“ hinzufügen</h3>
+                <p>
+                  Scrolle im Bereich unten zur App-Liste und tippe auf <strong>DashLog</strong> (oder such danach).
+                  Wähle <strong>Fahrtaufzeichnung starten</strong>. <em>Fahrt beenden</em> (End Drive) brauchst du
+                  nicht: Diese Aktion ist für die Steuerelemente auf dem Sperrbildschirm da und startet oder stoppt aus
+                  einer Automation heraus nichts. Tippe dann auf den Zurückpfeil — die Automation speichert sich von
+                  selbst.
+                </p>
+              </div>
+              <div class="wshot">
+                <div class="phone">
+                  <div class="screen"><img src="../../../../dashlog/assets/screenshots/ios-shortcuts/05-dashlog-actions.webp" alt="DashLog-Aktionen in Kurzbefehle: Fahrt beenden, Fahrtaufzeichnung starten und Fahrtaufzeichnung beenden" loading="lazy" width="660" height="1435" /></div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="read">
+            <div class="callout">
+              <span class="label">Nicht auf „Jedes Gerät“ lassen</span>
+              <p>
+                Mit Jedes Gerät würde auch das Verbinden von AirPods oder einem Bluetooth-Lautsprecher eine Fahrt
+                starten. Wähle nur das Auto aus. Falls trotzdem ein paar falsche Aufzeichnungen durchrutschen, sortieren
+                die Filter aus Schritt 10 sie aus.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- STOP AUTOMATION -->
+        <section id="stop" class="reveal">
+          <div class="read">
+            <h2>Automation 2: die Fahrt beenden, wenn die Verbindung getrennt wird</h2>
+            <p>Wenn nur der Start automatisch läuft, musst du zu Hause immer noch an die Stopptaste denken. Wähle dasselbe Auto noch einmal, diesmal für den Moment, in dem die Verbindung abbricht.</p>
+          </div>
+
+          <div class="walk">
+
+            <div class="wstep" id="step-6">
+              <div class="wtext">
+                <div class="num">Schritt 06</div>
+                <h3>Eine zweite anlegen und auf „getrennt“ umstellen</h3>
+                <p>
+                  Wiederhole die Schritte 1 bis 4: Automation, +, der Chip Automation, Bluetooth und dasselbe Auto.
+                  Tippe dann auf <strong>Verbunden</strong> und ändere es in <strong>getrennt</strong> (Disconnected).
+                </p>
+              </div>
+              <div class="wshot">
+                <div class="phone">
+                  <div class="screen"><img src="../../../../dashlog/assets/screenshots/ios-shortcuts/06-disconnected.webp" alt="Menü am Bluetooth-Auslöser mit Verbunden, getrennt sowie verbunden oder getrennt" loading="lazy" width="660" height="1435" /></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="wstep" id="step-7">
+              <div class="wtext">
+                <div class="num">Schritt 07</div>
+                <h3>„Fahrtaufzeichnung beenden“ hinzufügen</h3>
+                <p>
+                  Füge auf dieselbe Weise <strong>DashLog › Fahrtaufzeichnung beenden</strong> hinzu. Vor dem Ausführen
+                  bestätigen bleibt aus. Tippe zum Speichern auf den Zurückpfeil.
+                </p>
+              </div>
+              <div class="wshot">
+                <div class="phone">
+                  <div class="screen"><img src="../../../../dashlog/assets/screenshots/ios-shortcuts/07-stop-drive-log.webp" alt="Fertige Automation: Wenn Jedes Gerät getrennt ist, die DashLog-Aktion Fahrtaufzeichnung beenden ausführen" loading="lazy" width="660" height="1435" /></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="wstep" id="step-8">
+              <div class="wtext">
+                <div class="num">Schritt 08</div>
+                <h3>Prüfen, ob beide eingeschaltet sind</h3>
+                <p>
+                  Die Liste unter Automation zeigt jetzt zwei Einträge — einen, der beim Verbinden
+                  <strong>Fahrtaufzeichnung starten</strong> ausführt, und einen, der beim Trennen
+                  <strong>Fahrtaufzeichnung beenden</strong> ausführt —, jeweils mit eingeschaltetem Schalter. Bei dir
+                  steht dort der Name deines Autos; der Screenshot wurde mit Jedes Gerät gemacht. Mit diesen Schaltern
+                  pausierst du später auch die automatische Aufzeichnung.
+                </p>
+              </div>
+              <div class="wshot">
+                <div class="phone">
+                  <div class="screen"><img src="../../../../dashlog/assets/screenshots/ios-shortcuts/08-automation-list.webp" alt="Liste der Automationen mit zwei DashLog-Automationen, Fahrtaufzeichnung starten beim Verbinden und Fahrtaufzeichnung beenden beim Trennen, beide eingeschaltet" loading="lazy" width="660" height="1435" /></div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- DASHLOG -->
+        <section id="dashlog" class="reveal">
+          <div class="read">
+            <h2>In DashLog fertig einrichten</h2>
+            <p>Prüfe zuerst, ob DashLog die Strecke auch aufzeichnen kann, wenn das iPhone in deiner Tasche steckt. Die zweite Einstellung ist Geschmackssache: Soll das Umparken auch im Fahrtenbuch stehen?</p>
+          </div>
+
+          <div class="walk">
+
+            <div class="wstep" id="step-9">
+              <div class="wtext">
+                <div class="num">Schritt 09</div>
+                <h3>Standortzugriff auf „Immer“ stellen</h3>
+                <p>
+                  Öffne in DashLog <strong>Einstellungen › Automatisierung › Anleitung zur Auto-Aufzeichnung</strong>
+                  (Settings › Automation › Auto-record setup guide). Die Karte <strong>Standortberechtigung im
+                  Hintergrund</strong> (Background Location Permission) oben zeigt, ob der Standort auf Immer steht. Wenn
+                  nicht, tippe auf <strong>Standortzugriff erlauben</strong> (Allow location access) und wähle
+                  <strong>Immer</strong>. Automatische Fahrten starten, während die App geschlossen ist, und ohne Immer
+                  wird kein GPS aufgezeichnet. Auf demselben Bildschirm gibt es auch eine Taste <strong>Kurzbefehle-App
+                  öffnen</strong> (Open Shortcuts app).
+                </p>
+              </div>
+              <div class="wshot">
+                <div class="phone">
+                  <div class="screen"><img src="../../../../dashlog/assets/screenshots/ios-shortcuts/09-location-always.webp" alt="DashLog-Bildschirm Automatisches Fahrtenprotokoll mit dem Hinweis, dass der Standortzugriff nicht auf Immer steht, und der Taste Standortzugriff erlauben" loading="lazy" width="660" height="1435" /></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="wstep" id="step-10">
+              <div class="wtext">
+                <div class="num">Schritt 10</div>
+                <h3>Fehlaufzeichnungen aussortieren</h3>
+                <p>
+                  Unter <strong>Einstellungen › Automatisierung</strong> sortiert <strong>Kurze automatische Fahrten
+                  auslassen</strong> (Skip short auto drives) automatische Fahrten aus, die kürzer sind als die
+                  eingestellte Zeit (standardmäßig 30 Sekunden), und <strong>Mindeststrecke</strong> (Minimum drive
+                  distance) sortiert automatische Fahrten aus, bei denen sich das Auto kaum bewegt hat (standardmäßig
+                  aus). Praktisch, wenn du mit laufendem Motor im Auto sitzt oder es in der Einfahrt ein paar Meter
+                  umparkst. Fahrten, die du selbst startest, werden immer gespeichert.
+                </p>
+              </div>
+              <div class="wshot">
+                <div class="phone">
+                  <div class="screen"><img src="../../../../dashlog/assets/screenshots/ios-shortcuts/10-short-drive-filters.webp" alt="DashLog-Einstellungen, Bereich Automatisierung mit Anleitung zur Auto-Aufzeichnung, Kurze automatische Fahrten auslassen auf 30 Sekunden und Mindeststrecke aus" loading="lazy" width="660" height="1435" /></div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- NEXT DRIVE -->
+        <section id="next-drive" class="read reveal">
+          <h2>Die Abzweigung wiederfinden</h2>
+          <p>Probier es zuerst auf einer vertrauten Strecke aus. Sobald sich das iPhone mit dem Auto verbunden hat, schau vor der Abfahrt auf dem Sperrbildschirm nach, ob die Aufzeichnung läuft. Mit diesen Einstellungen siehst du das, ohne DashLog zu öffnen.</p>
+          <p>Ist die <em>Live-Aktivität</em> (Live Activity) eingeschaltet, erscheint der Status auf dem Sperrbildschirm und in der Dynamic Island; sind die <em>Start- und Endbenachrichtigungen</em> (Start &amp; end notifications) eingeschaltet, bekommst du zusätzlich eine Mitteilung. Beides findest du unter Einstellungen › Aufzeichnungsassistent (Recording helper).</p>
+          <p>Wenn du wieder zu Hause geparkt hast, öffne die Fahrt und spiele die Strecke auf der Karte ab. Auf den Fotos ist vielleicht nur das Meer zu sehen. Die Linie auf der Karte verrät dir, ob du vor oder nach der Brücke abgebogen bist.</p>
+          <p><a class="inline" href="../log-every-drive-automatically/">Die Strecke als GPX oder CSV exportieren</a></p>
+        </section>
+
+        <!-- TROUBLESHOOTING -->
+        <section id="fix" class="read reveal">
+          <h2>Wenn eine Fahrt nicht aufgezeichnet wurde</h2>
+          <ul>
+            <li><strong>Es startet gar nichts.</strong> Prüfe, ob der Standortzugriff von DashLog auf Immer steht (Schritt 9), ob beide Automationen eingeschaltet sind und ob Vor dem Ausführen bestätigen aus ist. Prüfe auch, ob sich das iPhone wirklich mit dem Bluetooth des Autos verbindet: Solange das Auto an ist, wird es unter Einstellungen › Bluetooth als verbunden angezeigt.</li>
+            <li><strong>Fahrten starten, wenn du Kopfhörer aufsetzt.</strong> Der Auslöser steht noch auf Jedes Gerät. Öffne die Automation und wähle nur das Auto aus (Schritt 4).</li>
+            <li><strong>Eine kurze Fahrt fehlt.</strong> Vielleicht war sie kürzer als bei Kurze automatische Fahrten auslassen oder Mindeststrecke eingestellt (Schritt 10). Senke diese Werte oder schalte die Einstellungen aus.</li>
+            <li><strong>Die Fahrt hat später geendet als erwartet.</strong> Wenn das Auto noch fährt, während die Verbindung abbricht, wartet DashLog, bis es steht.</li>
+          </ul>
+        </section>
+
+        <!-- FAQ -->
+        <section id="faq" class="read reveal">
+          <h2>Häufige Fragen</h2>
+          <div class="faq-list">
+            <details>
+              <summary>Muss DashLog geöffnet sein, damit die Automation funktioniert?</summary>
+              <p>Nein. „Fahrtaufzeichnung starten“ und „Fahrtaufzeichnung beenden“ laufen im Hintergrund, ohne dass sich die App öffnet. Der Standortzugriff für DashLog muss auf „Immer“ stehen, denn nur mit dieser Einstellung wird GPS im Hintergrund aufgezeichnet.</p>
+            </details>
+            <details>
+              <summary>Kann ich CarPlay statt Bluetooth verwenden?</summary>
+              <p>Ja, wenn dein iPhone in der Liste der Automationen einen CarPlay-Auslöser anbietet. Die Schritte sind dieselben: Bei der Start-Automation löst das Verbinden mit CarPlay aus, bei der Stopp-Automation das Trennen.</p>
+            </details>
+            <details>
+              <summary>Ich fahre mehr als ein Auto. Brauche ich mehr Automationen?</summary>
+              <p>Nicht unbedingt. In der Geräteliste des Bluetooth-Auslösers kannst du mehrere Geräte auswählen, sodass eine Start- und eine Stopp-Automation alle Autos abdecken. Ein eigenes Paar pro Auto funktioniert auch.</p>
+            </details>
+            <details>
+              <summary>Wann endet die Aufzeichnung, nachdem ich das Auto ausgeschaltet habe?</summary>
+              <p>Etwa 12 Sekunden, nachdem die Verbindung abgebrochen ist. Verbindet sich das iPhone in dieser Zeit wieder, läuft dieselbe Fahrt weiter. Fährt das Auto noch, endet die Fahrt, sobald es steht.</p>
+            </details>
+            <details>
+              <summary>Wie schalte ich die automatische Aufzeichnung aus?</summary>
+              <p>Schalte unter Kurzbefehle › Automation beide Automationen aus oder lösche sie. Fahrten kannst du in DashLog weiterhin selbst starten und beenden.</p>
+            </details>
+          </div>
+          <p style="margin-top:24px;">
+            Auf Android gibt es keinen Schritt mit Kurzbefehlen: Dort registrierst du das Bluetooth des Autos direkt in
+            DashLog unter Einstellungen › Automatisierung. Weitere Antworten stehen in den <a class="inline" href="../../../dashlog/faq/">DashLog-FAQ</a>.
+          </p>
+        </section>
+
+        <div class="read">
+          <div class="product" id="download">
+            <div class="icon"><img src="../../../../dashlog/assets/icons/favicon-180.png" alt="DashLog App-Icon" loading="lazy" width="180" height="180" /></div>
+            <div>
+              <h3>DashLog — GPS-Fahrten-Tracker</h3>
+              <p>
+                Zeichnet Route, Distanz, Tempo und Statistiken auf, automatisch per CarPlay oder Auto-Bluetooth. Die
+                Aufzeichnungen bleiben auf dem Gerät. Kein Konto, kein Abo.
+              </p>
+              <div class="actions">
+                <a class="primary" href="https://apps.apple.com/app/id6769706684" rel="noopener">App Store</a>
+                <a href="https://play.google.com/store/apps/details?id=com.grayforge.dashlog" rel="noopener">Google Play</a>
+                <a href="../../../dashlog/">Produktseite</a>
+                <a href="../../../dashlog/faq/">FAQ</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <section class="endcta read">
+          <h2>Welche Straße würdest du gern wiederfinden?</h2>
+          <p>Schreib mir von dieser Straße oder erzähl mir, wo du bei der Einrichtung nicht weiterkommst. Ich entwickle DashLog und beantworte die Mails selbst.</p>
+          <a class="mailto" href="mailto:grayforge.dev@gmail.com?subject=DashLog%20Shortcuts%20automation">grayforge.dev@gmail.com <span aria-hidden="true">↗</span></a>
+        </section>
+
+      </div>
+    </article>
+  </main>
+
+  <footer class="wrap">
+    <span>© 2026 GrayForge · Zuletzt aktualisiert 2026.12.12</span>
+    <div class="f-links">
+      <a href="../../">Blog</a>
+      <a href="../../../dashlog/">DashLog</a>
+      <a href="../../../noisyno/">NoisyNo</a>
+      <a href="../../../../dashlog/privacy_policy.html">Datenschutz</a>
+      <a href="mailto:grayforge.dev@gmail.com">Kontakt</a>
+    </div>
+  </footer>
+
+  <script>
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e, i) => {
+        if (e.isIntersecting) {
+          setTimeout(() => e.target.classList.add('in'), i * 60);
+          io.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  </script>
+
+  <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "f5af55d04e8f4922adb9e2283f789940"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
